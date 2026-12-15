@@ -2,7 +2,7 @@
 
 [![Verify MON-11](https://github.com/ofraMesseJ/GBA1-Chaperone-Discovery-Lab/actions/workflows/verify.yml/badge.svg)](https://github.com/ofraMesseJ/GBA1-Chaperone-Discovery-Lab/actions/workflows/verify.yml)
 
-Division: **Therapeutics & Biology** · Institutional Author: **ofraMesseJ**
+Division: **Therapeutics & Biology** · Institutional Author: **ofraMesseJ** · DOI: [10.5281/zenodo.25240962](https://doi.org/10.5281/zenodo.25240962)
 
 ## Falsification Architecture (5 Pre-Registered Gates)
 1. **Gate 1 — CNS BBB Chemistry & Synthetic Tractability (`>= 48` Candidates):** Screen 50 atom-conserved non-iminosugar allosteric scaffolds (quinazolines, pyrazolopyrimidines, spiro-indolinones, bicyclic lactams, salicylic amides) + 2 controls (`isofagomine`, `NCGC00188758`) in RDKit (`CNS MPO >= 4.5`, `LogBB >= -0.3`, `TPSA 40-90 A^2`, `0` PAINS/Brenk/arylamine CYP alerts, `SA <= 3.5`).
