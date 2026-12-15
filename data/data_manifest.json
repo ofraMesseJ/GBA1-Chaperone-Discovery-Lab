@@ -1,6 +1,6 @@
 {
   "mon_id": "MON-11",
-  "generated_utc": "2026-12-15T13:17:55Z",
+  "generated_utc": "2026-12-15T13:38:10Z",
   "targets": [
     {
       "symbol": "GBA1",
@@ -133,9 +133,9 @@
     "gtex/GBA3_median_tpm.json": "d924891ba9b41d4dc87cd748390354f07ae0de3e3444f9c011b189e90f1f28eb",
     "gtex/GLB1_gencode.json": "2381dd4c954b5d040c32eb183384ba42418f5a7d9f9ac1357d3b772260b7f7fe",
     "gtex/GLB1_median_tpm.json": "bcd3e1230d93d29374b5218980f563c033f7d0153e3640c20ee48a139919974a",
-    "novelty/chembl_exact.json": "e6a65493895ba09e9af0c44ceff6077d3ca0d90c59d13af05ace2e3206e85d77",
-    "novelty/europepmc_exact.json": "7c3923e7fb845da56c8a2b28f8239f70fbd339febea27476ec6354d62f66c2c3",
-    "novelty/pubchem_exact.json": "d122ce242ce2bb835eaa4606dd6197810632f007eea764d23b591e6a5a08e136",
+    "novelty/chembl_exact.json": "6af11edac4f6bb34017f581d147df457ddea46738e97bac7e2a23eae2a91f7b5",
+    "novelty/europepmc_exact.json": "d8a1f6e6828150dc145227c9a72608e2319bb5a5569024d0a1a6d75c72cdc432",
+    "novelty/pubchem_exact.json": "16eb6b3f4c4c35cc0a2570edcb9a67452d29b68351e562aad3d10ade0e0a9bc4",
     "novelty/survivor_novelty_audit.json": "c8fe3563e1386e83cd70cdd85bf86895d5f94b7e8504bebe31b505f8d4e44f9a",
     "pdb/2NSX.pdb": "de03dd8d15e02aef94b27b75a5a0b723c7a001df6f30c446b4c874bb4d79cb0f",
     "pdb/2NT1.pdb": "ef3a7c79601b68190dc93889f29781afcf04467b65d8eea71307c9300643258f",
@@ -451,16 +451,16 @@
       "bytes": 12265
     },
     "data/novelty/chembl_exact.json": {
-      "sha256": "e6a65493895ba09e9af0c44ceff6077d3ca0d90c59d13af05ace2e3206e85d77",
-      "bytes": 271
+      "sha256": "6af11edac4f6bb34017f581d147df457ddea46738e97bac7e2a23eae2a91f7b5",
+      "bytes": 260
     },
     "data/novelty/europepmc_exact.json": {
-      "sha256": "7c3923e7fb845da56c8a2b28f8239f70fbd339febea27476ec6354d62f66c2c3",
-      "bytes": 64
+      "sha256": "d8a1f6e6828150dc145227c9a72608e2319bb5a5569024d0a1a6d75c72cdc432",
+      "bytes": 60
     },
     "data/novelty/pubchem_exact.json": {
-      "sha256": "d122ce242ce2bb835eaa4606dd6197810632f007eea764d23b591e6a5a08e136",
-      "bytes": 227
+      "sha256": "16eb6b3f4c4c35cc0a2570edcb9a67452d29b68351e562aad3d10ade0e0a9bc4",
+      "bytes": 210
     },
     "data/novelty/survivor_novelty_audit.json": {
       "sha256": "c8fe3563e1386e83cd70cdd85bf86895d5f94b7e8504bebe31b505f8d4e44f9a",
