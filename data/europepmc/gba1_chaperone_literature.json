@@ -1,0 +1,3822 @@
+{
+  "hitCount": 228,
+  "nextCursorMark": "AoJWCCgzOTIwMzc2Ng==",
+  "results": [
+    {
+      "id": "31477883",
+      "source": "MED",
+      "pmid": "31477883",
+      "pmcid": "PMC7097195",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC7097195"
+        ]
+      },
+      "doi": "10.1038/s41573-019-0036-1",
+      "title": "Lysosomes as a therapeutic target.",
+      "authorString": "Bonam SR, Wang F, Muller S.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Bonam SR",
+            "lastName": "Bonam",
+            "firstName": "Srinivasa Reddy",
+            "initials": "SR",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2888-2418"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "CNRS-University of Strasbourg, Biotechnology and Cell Signalling, Illkirch, France."
+                },
+                {
+                  "affiliation": "Laboratory of Excellence Medalis, Team Neuroimmunology and Peptide Therapy, Institut de Science et d'Ing\u00e9nierie Supramol\u00e9culaire (ISIS), Strasbourg, France."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang F",
+            "lastName": "Wang",
+            "firstName": "Fengjuan",
+            "initials": "F",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "CNRS-University of Strasbourg, Biotechnology and Cell Signalling, Illkirch, France."
+                },
+                {
+                  "affiliation": "Laboratory of Excellence Medalis, Team Neuroimmunology and Peptide Therapy, Institut de Science et d'Ing\u00e9nierie Supramol\u00e9culaire (ISIS), Strasbourg, France."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Muller S",
+            "lastName": "Muller",
+            "firstName": "Sylviane",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-0481-0620"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "CNRS-University of Strasbourg, Biotechnology and Cell Signalling, Illkirch, France. sylviane.muller@unistra.fr."
+                },
+                {
+                  "affiliation": "Laboratory of Excellence Medalis, Team Neuroimmunology and Peptide Therapy, Institut de Science et d'Ing\u00e9nierie Supramol\u00e9culaire (ISIS), Strasbourg, France. sylviane.muller@unistra.fr."
+                },
+                {
+                  "affiliation": "University of Strasbourg Institute for Advanced Study, Strasbourg, France. sylviane.muller@unistra.fr."
+                },
+                {
+                  "affiliation": "F\u00e9d\u00e9ration Hospitalo-Universitaire OMICARE, F\u00e9d\u00e9ration de M\u00e9decine Translationnelle de Strasbourg, Strasbourg University, Strasbourg, France. sylviane.muller@unistra.fr."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0481-0620"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2888-2418"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "12",
+        "volume": "18",
+        "journalIssueId": 2885957,
+        "dateOfPublication": "2019 Dec",
+        "monthOfPublication": 12,
+        "yearOfPublication": 2019,
+        "journal": {
+          "medlineAbbreviation": "Nat Rev Drug Discov",
+          "title": "Nature reviews. Drug discovery",
+          "essn": "1474-1784",
+          "issn": "1474-1776",
+          "isoabbreviation": "Nat Rev Drug Discov",
+          "nlmid": "101124171"
+        },
+        "printPublicationDate": "2019-12-01"
+      },
+      "pubYear": "2019",
+      "pageInfo": "923-948",
+      "abstractText": "Lysosomes are membrane-bound organelles with roles in processes involved in degrading and recycling cellular waste, cellular signalling and energy metabolism. Defects in genes encoding lysosomal proteins cause lysosomal storage disorders, in which enzyme replacement therapy has proved successful. Growing evidence also implicates roles for lysosomal dysfunction in more common diseases including inflammatory and autoimmune disorders, neurodegenerative diseases, cancer and metabolic disorders. With a focus on lysosomal dysfunction in autoimmune disorders and neurodegenerative diseases - including lupus, rheumatoid arthritis, multiple sclerosis, Alzheimer disease and Parkinson disease - this Review critically analyses progress and opportunities for therapeutically targeting lysosomal proteins and processes, particularly with small molecules and peptide drugs.",
+      "affiliation": "CNRS-University of Strasbourg, Biotechnology and Cell Signalling, Illkirch, France.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Lysosomes",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Neurodegenerative Diseases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "TH",
+                  "qualifierName": "therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Lysosomal Storage Diseases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "TH",
+                  "qualifierName": "therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Proteins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Energy Metabolism"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Enzyme Replacement Therapy"
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "lysosomal proteins",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Proteins",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.nature.com/articles/s41573-019-0036-1.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41573-019-0036-1"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC7097195"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC7097195?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 624,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "gen",
+          "nct",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2020-02-06",
+      "dateOfCreation": "2019-09-04",
+      "dateOfRevision": "2023-11-03",
+      "electronicPublicationDate": "2019-09-02",
+      "firstPublicationDate": "2019-09-02",
+      "firstIndexDate": "2019-09-04",
+      "fullTextReceivedDate": "2025-02-05",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "36810524",
+      "source": "MED",
+      "pmid": "36810524",
+      "pmcid": "PMC9944326",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9944326"
+        ]
+      },
+      "doi": "10.1038/s41392-023-01353-3",
+      "title": "Signaling pathways in Parkinson's disease: molecular mechanisms and therapeutic interventions.",
+      "authorString": "Dong-Chen X, Yong C, Yang X, Chen-Yu S, Li-Hua P.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Dong-Chen X",
+            "lastName": "Dong-Chen",
+            "firstName": "Xu",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "College of Pharmaceutical Sciences, Zhejiang University, 310058, Hangzhou, P. R. China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yong C",
+            "lastName": "Yong",
+            "firstName": "Chen",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "College of Pharmaceutical Sciences, Zhejiang University, 310058, Hangzhou, P. R. China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yang X",
+            "lastName": "Yang",
+            "firstName": "Xu",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "College of Pharmaceutical Sciences, Zhejiang University, 310058, Hangzhou, P. R. China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chen-Yu S",
+            "lastName": "Chen-Yu",
+            "firstName": "ShenTu",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "College of Pharmaceutical Sciences, Zhejiang University, 310058, Hangzhou, P. R. China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li-Hua P",
+            "lastName": "Li-Hua",
+            "firstName": "Peng",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9763-383X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "College of Pharmaceutical Sciences, Zhejiang University, 310058, Hangzhou, P. R. China. lhpeng@zju.edu.cn."
+                },
+                {
+                  "affiliation": "State Key Laboratory of Quality Research in Chinese Medicine, Macau University of Science and Technology, Macau, P. R. China. lhpeng@zju.edu.cn."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9763-383X"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "8",
+        "journalIssueId": 3499527,
+        "dateOfPublication": "2023 Feb",
+        "monthOfPublication": 2,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Signal Transduct Target Ther",
+          "title": "Signal transduction and targeted therapy",
+          "essn": "2059-3635",
+          "issn": "2095-9907",
+          "isoabbreviation": "Signal Transduct Target Ther",
+          "nlmid": "101676423"
+        },
+        "printPublicationDate": "2023-02-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "73",
+      "abstractText": "Parkinson's disease (PD) is the second most common neurodegenerative disease worldwide, and its treatment remains a big challenge. The pathogenesis of PD may be related to environmental and genetic factors, and exposure to toxins and gene mutations may be the beginning of brain lesions. The identified mechanisms of PD include \u03b1-synuclein aggregation, oxidative stress, ferroptosis, mitochondrial dysfunction, neuroinflammation, and gut dysbiosis. The interactions among these molecular mechanisms complicate the pathogenesis of PD and pose great challenges to drug development. At the same time, the diagnosis and detection of PD are also one of obstacles to the treatment of PD due to its long latency and complex mechanism. Most conventional therapeutic interventions for PD possess limited effects and have serious side effects, heightening the need to develop novel treatments for this disease. In this review, we systematically summarized the pathogenesis, especially the molecular mechanisms of PD, the classical research models, clinical diagnostic criteria, and the reported drug therapy strategies, as well as the newly reported drug candidates in clinical trials. We also shed light on the components derived from medicinal plants that are newly identified for their effects in PD treatment, with the expectation to provide the summary and outlook for developing the next generation of drugs and preparations for PD therapy.",
+      "affiliation": "College of Pharmaceutical Sciences, Zhejiang University, 310058, Hangzhou, P. R. China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Parkinson Disease",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Neurodegenerative Diseases"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Signal Transduction"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Oxidative Stress"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mutation"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.nature.com/articles/s41392-023-01353-3.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41392-023-01353-3"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9944326"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9944326?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 359,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "nct",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2023-02-24",
+      "dateOfCreation": "2023-02-22",
+      "dateOfRevision": "2023-03-10",
+      "electronicPublicationDate": "2023-02-21",
+      "firstPublicationDate": "2023-02-21",
+      "firstIndexDate": "2023-02-23",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "37951933",
+      "source": "MED",
+      "pmid": "37951933",
+      "pmcid": "PMC10640762",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10640762"
+        ]
+      },
+      "doi": "10.1186/s13024-023-00676-7",
+      "title": "Mitochondrial dysfunction in Parkinson's disease - a key disease hallmark with therapeutic potential.",
+      "authorString": "Henrich MT, Oertel WH, Surmeier DJ, Geibl FF.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Henrich MT",
+            "lastName": "Henrich",
+            "firstName": "Martin T",
+            "initials": "MT",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8295-4884"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychiatry and Psychotherapy, Philipps University Marburg, 35039, Marburg, Germany."
+                },
+                {
+                  "affiliation": "Department of Neurology, Philipps University Marburg, 35043, Marburg, Germany."
+                },
+                {
+                  "affiliation": "Department of Neuroscience, Feinberg School of Medicine, Northwestern University, Chicago, IL, 60611, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Oertel WH",
+            "lastName": "Oertel",
+            "firstName": "Wolfgang H",
+            "initials": "WH",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology, Philipps University Marburg, 35043, Marburg, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Surmeier DJ",
+            "lastName": "Surmeier",
+            "firstName": "D James",
+            "initials": "DJ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neuroscience, Feinberg School of Medicine, Northwestern University, Chicago, IL, 60611, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Geibl FF",
+            "lastName": "Geibl",
+            "firstName": "Fanni F",
+            "initials": "FF",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5480-0463"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychiatry and Psychotherapy, Philipps University Marburg, 35039, Marburg, Germany. geibl@staff.uni-marburg.de."
+                },
+                {
+                  "affiliation": "Department of Neurology, Philipps University Marburg, 35043, Marburg, Germany. geibl@staff.uni-marburg.de."
+                },
+                {
+                  "affiliation": "Department of Neuroscience, Feinberg School of Medicine, Northwestern University, Chicago, IL, 60611, USA. geibl@staff.uni-marburg.de."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8295-4884"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5480-0463"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "18",
+        "journalIssueId": 3661770,
+        "dateOfPublication": "2023 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Mol Neurodegener",
+          "title": "Molecular neurodegeneration",
+          "essn": "1750-1326",
+          "issn": "1750-1326",
+          "isoabbreviation": "Mol Neurodegener",
+          "nlmid": "101266600"
+        },
+        "printPublicationDate": "2023-11-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "83",
+      "abstractText": "Mitochondrial dysfunction is strongly implicated in the etiology of idiopathic and genetic Parkinson's disease (PD). However, strategies aimed at ameliorating mitochondrial dysfunction, including antioxidants, antidiabetic drugs, and iron chelators, have failed in disease-modification clinical trials. In this review, we summarize the cellular determinants of mitochondrial dysfunction, including impairment of electron transport chain complex 1, increased oxidative stress, disturbed mitochondrial quality control mechanisms, and cellular bioenergetic deficiency. In addition, we outline mitochondrial pathways to neurodegeneration in the current context of PD pathogenesis, and review past and current treatment strategies in an attempt to better understand why translational efforts thus far have been unsuccessful.",
+      "affiliation": "Department of Psychiatry and Psychotherapy, Philipps University Marburg, 35039, Marburg, Germany.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Gemeinn\u00fctzige Hertie-Stiftung",
+            "orderIn": 0
+          },
+          {
+            "agency": "Stichting ParkinsonFonds",
+            "orderIn": 0
+          },
+          {
+            "agency": "ParkinsonFonds Deutschland",
+            "orderIn": 0
+          },
+          {
+            "agency": "Philipps-Universit\u00e4t Marburg",
+            "orderIn": 0
+          },
+          {
+            "agency": "Von-Behring-R\u00f6ntgen-Stiftung",
+            "orderIn": 0
+          },
+          {
+            "agency": "NINDS NIH HHS",
+            "acronym": "NS",
+            "grantId": "R01 NS121174",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mitochondria",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Parkinson Disease",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Antioxidants",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TU",
+                  "qualifierName": "therapeutic use"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Oxidative Stress"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Mitochondria",
+          "Antioxidants",
+          "Synuclein",
+          "MPTP",
+          "Parkinson\u2019s Disease",
+          "Mitochondrial Dysfunction",
+          "Electron Transport Chain",
+          "Neuroprotective Therapies"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Antioxidants",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/s13024-023-00676-7"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10640762"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10640762?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 352,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "nct",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2023-11-13",
+      "dateOfCreation": "2023-11-11",
+      "dateOfRevision": "2025-12-10",
+      "electronicPublicationDate": "2023-11-11",
+      "firstPublicationDate": "2023-11-11",
+      "firstIndexDate": "2023-11-13",
+      "fullTextReceivedDate": "2023-11-14",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "28401475",
+      "source": "MED",
+      "pmid": "28401475",
+      "pmcid": "PMC5636654",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC5636654"
+        ]
+      },
+      "doi": "10.1007/s12035-017-0503-9",
+      "title": "Mitochondrial Quality Control and Disease: Insights into Ischemia-Reperfusion Injury.",
+      "authorString": "Anzell AR, Maizy R, Przyklenk K, Sanderson TH.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Anzell AR",
+            "lastName": "Anzell",
+            "firstName": "Anthony R",
+            "initials": "AR",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Emergency Medicine, Wayne State University School of Medicine, Detroit, MI, 48201, USA."
+                },
+                {
+                  "affiliation": "Cardiovascular Research Institute, Wayne State University School of Medicine, Detroit, MI, 48201, USA."
+                },
+                {
+                  "affiliation": "Department of Physiology, Wayne State University School of Medicine, Detroit, MI, 48201, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Maizy R",
+            "lastName": "Maizy",
+            "firstName": "Rita",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Emergency Medicine, Wayne State University School of Medicine, Detroit, MI, 48201, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Przyklenk K",
+            "lastName": "Przyklenk",
+            "firstName": "Karin",
+            "initials": "K",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Emergency Medicine, Wayne State University School of Medicine, Detroit, MI, 48201, USA."
+                },
+                {
+                  "affiliation": "Cardiovascular Research Institute, Wayne State University School of Medicine, Detroit, MI, 48201, USA."
+                },
+                {
+                  "affiliation": "Department of Physiology, Wayne State University School of Medicine, Detroit, MI, 48201, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sanderson TH",
+            "lastName": "Sanderson",
+            "firstName": "Thomas H",
+            "initials": "TH",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0112-8164"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Emergency Medicine, Wayne State University School of Medicine, Detroit, MI, 48201, USA. tsanders@med.wayne.edu."
+                },
+                {
+                  "affiliation": "Cardiovascular Research Institute, Wayne State University School of Medicine, Detroit, MI, 48201, USA. tsanders@med.wayne.edu."
+                },
+                {
+                  "affiliation": "Department of Physiology, Wayne State University School of Medicine, Detroit, MI, 48201, USA. tsanders@med.wayne.edu."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0112-8164"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "3",
+        "volume": "55",
+        "journalIssueId": 2658657,
+        "dateOfPublication": "2018 Mar",
+        "monthOfPublication": 3,
+        "yearOfPublication": 2018,
+        "journal": {
+          "medlineAbbreviation": "Mol Neurobiol",
+          "title": "Molecular neurobiology",
+          "essn": "1559-1182",
+          "issn": "0893-7648",
+          "isoabbreviation": "Mol Neurobiol",
+          "nlmid": "8900963"
+        },
+        "printPublicationDate": "2018-03-01"
+      },
+      "pubYear": "2018",
+      "pageInfo": "2547-2564",
+      "abstractText": "Mitochondria are key regulators of cell fate during disease. They control cell survival via the production of ATP that fuels cellular processes and, conversely, cell death via the induction of apoptosis through release of pro-apoptotic factors such as cytochrome C. Therefore, it is essential to have stringent quality control mechanisms to ensure a healthy mitochondrial network. Quality control mechanisms are largely regulated by mitochondrial dynamics and mitophagy. The processes of mitochondrial fission (division) and fusion allow for damaged mitochondria to be segregated and facilitate the equilibration of mitochondrial components such as DNA, proteins, and metabolites. The process of mitophagy are responsible for the degradation and recycling of damaged mitochondria. These mitochondrial quality control mechanisms have been well studied in chronic and acute pathologies such as Parkinson's disease, Alzheimer's disease, stroke, and acute myocardial infarction, but less is known about how these two processes interact and contribute to specific pathophysiologic states. To date, evidence for the role of mitochondrial quality control in acute and chronic disease is divergent and suggests that mitochondrial quality control processes can serve both survival and death functions depending on the disease state. This review aims to provide a synopsis of the molecular mechanisms involved in mitochondrial quality control, to summarize our current understanding of the complex role that mitochondrial quality control plays in the progression of acute vs chronic diseases and, finally, to speculate on the possibility that targeted manipulation of mitochondrial quality control mechanisms may be exploited for the rationale design of novel therapeutic interventions.",
+      "affiliation": "Department of Emergency Medicine, Wayne State University School of Medicine, Detroit, MI, 48201, USA.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NINDS NIH HHS",
+            "acronym": "NS",
+            "grantId": "R01 NS076715",
+            "orderIn": 0
+          },
+          {
+            "agency": "NINDS NIH HHS",
+            "acronym": "NS",
+            "grantId": "R01NS076715",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institute of Neurological Disorders and Stroke",
+            "grantId": "R01NS076715",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mitochondria",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Neurodegenerative Diseases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Reperfusion Injury",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mitochondrial Proteins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "BI",
+                  "qualifierName": "biosynthesis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Apoptosis",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Survival",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Quality Control"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Mitochondria",
+          "Brain",
+          "Reperfusion",
+          "Ischemia",
+          "Mitochondrial Dynamics",
+          "Mitophagy"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Mitochondrial Proteins",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://link.springer.com/content/pdf/10.1007%2Fs12035-017-0503-9.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1007/s12035-017-0503-9"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5636654"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5636654?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 299,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "Y",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "Y",
+      "manuscriptId": "NIHMS873830",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2019-05-23",
+      "dateOfCreation": "2017-04-13",
+      "dateOfRevision": "2024-03-14",
+      "electronicPublicationDate": "2017-04-11",
+      "firstPublicationDate": "2017-04-11",
+      "firstIndexDate": "2017-04-12",
+      "fullTextReceivedDate": "2025-02-03",
+      "embargoDate": "2018-10-11",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "24574503",
+      "source": "MED",
+      "pmid": "24574503",
+      "pmcid": "PMC3999713",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC3999713"
+        ]
+      },
+      "doi": "10.1093/brain/awu020",
+      "title": "Ambroxol improves lysosomal biochemistry in glucocerebrosidase mutation-linked Parkinson disease cells.",
+      "authorString": "McNeill A, Magalhaes J, Shen C, Chau KY, Hughes D, Mehta A, Foltynie T, Cooper JM, Abramov AY, Gegg M, Schapira AH.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "McNeill A",
+            "lastName": "McNeill",
+            "firstName": "Alisdair",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5702-3631"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "1 Department of Clinical Neurosciences, Institute of Neurology, University College London, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Magalhaes J",
+            "lastName": "Magalhaes",
+            "firstName": "Joana",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1662-8498"
+            }
+          },
+          {
+            "fullName": "Shen C",
+            "lastName": "Shen",
+            "firstName": "Chengguo",
+            "initials": "C",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2813-8143"
+            }
+          },
+          {
+            "fullName": "Chau KY",
+            "lastName": "Chau",
+            "firstName": "Kai-Yin",
+            "initials": "KY",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5797-2922"
+            }
+          },
+          {
+            "fullName": "Hughes D",
+            "lastName": "Hughes",
+            "firstName": "Derralyn",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-4531-9173"
+            }
+          },
+          {
+            "fullName": "Mehta A",
+            "lastName": "Mehta",
+            "firstName": "Atul",
+            "initials": "A"
+          },
+          {
+            "fullName": "Foltynie T",
+            "lastName": "Foltynie",
+            "firstName": "Tom",
+            "initials": "T"
+          },
+          {
+            "fullName": "Cooper JM",
+            "lastName": "Cooper",
+            "firstName": "J Mark",
+            "initials": "JM"
+          },
+          {
+            "fullName": "Abramov AY",
+            "lastName": "Abramov",
+            "firstName": "Andrey Y",
+            "initials": "AY",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7646-7235"
+            }
+          },
+          {
+            "fullName": "Gegg M",
+            "lastName": "Gegg",
+            "firstName": "Matthew",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8093-0723"
+            }
+          },
+          {
+            "fullName": "Schapira AH",
+            "lastName": "Schapira",
+            "firstName": "Anthony H V",
+            "initials": "AH",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3018-3966"
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5702-3631"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8093-0723"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1662-8498"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3018-3966"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5797-2922"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7646-7235"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2813-8143"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4531-9173"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "wikipedia"
+        ]
+      },
+      "journalInfo": {
+        "issue": "Pt 5",
+        "volume": "137",
+        "journalIssueId": 2153040,
+        "dateOfPublication": "2014 May",
+        "monthOfPublication": 5,
+        "yearOfPublication": 2014,
+        "journal": {
+          "medlineAbbreviation": "Brain",
+          "title": "Brain : a journal of neurology",
+          "essn": "1460-2156",
+          "issn": "0006-8950",
+          "isoabbreviation": "Brain",
+          "nlmid": "0372537"
+        },
+        "printPublicationDate": "2014-05-01"
+      },
+      "pubYear": "2014",
+      "pageInfo": "1481-1495",
+      "abstractText": "Gaucher disease is caused by mutations in the glucocerebrosidase gene, which encodes the lysosomal hydrolase glucosylceramidase. Patients with Gaucher disease and heterozygous glucocerebrosidase mutation carriers are at increased risk of developing Parkinson's disease. Indeed, glucocerebrosidase mutations are the most frequent risk factor for Parkinson's disease in the general population. Therefore there is an urgent need to understand the mechanisms by which glucocerebrosidase mutations predispose to neurodegeneration to facilitate development of novel treatments. To study this we generated fibroblast lines from skin biopsies of five patients with Gaucher disease and six heterozygous glucocerebrosidase mutation carriers with and without Parkinson's disease. Glucosylceramidase protein and enzyme activity levels were assayed. Oxidative stress was assayed by single cell imaging of dihydroethidium. Glucosylceramidase enzyme activity was significantly reduced in fibroblasts from patients with Gaucher disease (median 5% of controls, P = 0.0001) and heterozygous mutation carriers with (median 59% of controls, P = 0.001) and without (56% of controls, P = 0.001) Parkinson's disease compared with controls. Glucosylceramidase protein levels, assessed by western blot, were significantly reduced in fibroblasts from Gaucher disease (median glucosylceramidase levels 42% of control, P < 0.001) and heterozygous mutation carriers with (median 59% of control, P < 0.001) and without (median 68% of control, P < 0.001) Parkinson's disease. Single cell imaging of dihydroethidium demonstrated increased production of cytosolic reactive oxygen species in fibroblasts from patients with Gaucher disease (dihydroethidium oxidation rate increased by a median of 62% compared to controls, P < 0.001) and heterozygous mutation carriers with (dihydroethidium oxidation rate increased by a median of 68% compared with controls, P < 0.001) and without (dihydroethidium oxidation rate increased by a median of 70% compared with controls, P < 0.001) Parkinson's disease. We hypothesized that treatment with the molecular chaperone ambroxol hydrochloride would improve these biochemical abnormalities. Treatment with ambroxol hydrochloride increased glucosylceramidase activity in fibroblasts from healthy controls, Gaucher disease and heterozygous glucocerebrosidase mutation carriers with and without Parkinson's disease. This was associated with a significant reduction in dihydroethidium oxidation rate of \u223c50% (P < 0.05) in fibroblasts from controls, Gaucher disease and heterozygous mutation carriers with and without Parkinson's disease. In conclusion, glucocerebrosidase mutations are associated with reductions in glucosylceramidase activity and evidence of oxidative stress. Ambroxol treatment significantly increases glucosylceramidase activity and reduces markers of oxidative stress in cells bearing glucocerebrosidase mutations. We propose that ambroxol hydrochloride should be further investigated as a potential treatment for Parkinson's disease.",
+      "affiliation": "1 Department of Clinical Neurosciences, Institute of Neurology, University College London, UK.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Parkinson's UK",
+            "acronym": "PUK_",
+            "grantId": "G-1104",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "G1001983",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "MC_G1000735",
+            "orderIn": 0
+          },
+          {
+            "agency": "Wellcome Trust",
+            "acronym": "WT_",
+            "grantId": "089698",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institute for Health Research (NIHR)",
+            "grantId": "NF-SI-0611-10237",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cells, Cultured"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Fibroblasts",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Neuroblastoma",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Parkinson Disease",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CO",
+                  "qualifierName": "complications"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Gaucher Disease",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CO",
+                  "qualifierName": "complications"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Ambroxol",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Glycoside Hydrolases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Glucosylceramidase",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Gene Expression Profiling"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Gene Expression Regulation",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Oxidative Stress",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mutation",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adult"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aged, 80 and over"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Middle Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Lysosome",
+          "Parkinson\u2019s Disease",
+          "Gaucher Disease",
+          "Glucocerebrosidase",
+          "ambroxol"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Glucosylceramidase",
+            "registryNumber": "EC 3.2.1.45"
+          },
+          {
+            "name": "Glycoside Hydrolases",
+            "registryNumber": "EC 3.2.1.-"
+          },
+          {
+            "name": "Ambroxol",
+            "registryNumber": "200168S0CL"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1093/brain/awu020"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC3999713"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC3999713?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "24771397",
+            "reference": "Brain. 2014 May;137(Pt 5):1274-5. doi: 10.1093/brain/awu076.",
+            "type": "Comment in",
+            "orderIn": 1
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 275,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2014-06-09",
+      "dateOfCreation": "2014-02-28",
+      "dateOfRevision": "2025-05-29",
+      "electronicPublicationDate": "2014-02-25",
+      "firstPublicationDate": "2014-02-25",
+      "firstIndexDate": "2014-03-03",
+      "fullTextReceivedDate": "2020-07-11",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "31464647",
+      "source": "MED",
+      "pmid": "31464647",
+      "pmcid": "PMC6716912",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC6716912"
+        ]
+      },
+      "doi": "10.1186/s13024-019-0336-2",
+      "title": "Glucocerebrosidase and its relevance to Parkinson disease.",
+      "authorString": "Do J, McKinney C, Sharma P, Sidransky E.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Do J",
+            "lastName": "Do",
+            "firstName": "Jenny",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3525-3337"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Section on Molecular Neurogenetics, Medical Genetics Branch, National Human Genome Research Institute, National Institutes of Health, Building 35A, Room 1E623, 35 Convent Drive, MSC 3708, Bethesda, MD, 20892-3708, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "McKinney C",
+            "lastName": "McKinney",
+            "firstName": "Cindy",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Section on Molecular Neurogenetics, Medical Genetics Branch, National Human Genome Research Institute, National Institutes of Health, Building 35A, Room 1E623, 35 Convent Drive, MSC 3708, Bethesda, MD, 20892-3708, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sharma P",
+            "lastName": "Sharma",
+            "firstName": "Pankaj",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9305-3926"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Section on Molecular Neurogenetics, Medical Genetics Branch, National Human Genome Research Institute, National Institutes of Health, Building 35A, Room 1E623, 35 Convent Drive, MSC 3708, Bethesda, MD, 20892-3708, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sidransky E",
+            "lastName": "Sidransky",
+            "firstName": "Ellen",
+            "initials": "E",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Section on Molecular Neurogenetics, Medical Genetics Branch, National Human Genome Research Institute, National Institutes of Health, Building 35A, Room 1E623, 35 Convent Drive, MSC 3708, Bethesda, MD, 20892-3708, USA. sidranse@mail.nih.gov."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9305-3926"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3525-3337"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "14",
+        "journalIssueId": 2844608,
+        "dateOfPublication": "2019 Aug",
+        "monthOfPublication": 8,
+        "yearOfPublication": 2019,
+        "journal": {
+          "medlineAbbreviation": "Mol Neurodegener",
+          "title": "Molecular neurodegeneration",
+          "essn": "1750-1326",
+          "issn": "1750-1326",
+          "isoabbreviation": "Mol Neurodegener",
+          "nlmid": "101266600"
+        },
+        "printPublicationDate": "2019-08-01"
+      },
+      "pubYear": "2019",
+      "pageInfo": "36",
+      "abstractText": "Mutations in GBA1, the gene encoding the lysosomal enzyme glucocerebrosidase, are among the most common known genetic risk factors for the development of Parkinson disease and related synucleinopathies. A great deal is known about GBA1, as mutations in GBA1 are causal for the rare autosomal storage disorder Gaucher disease. Over the past decades, significant progress has been made in understanding the genetics and cell biology of glucocerebrosidase. A least 495 different mutations, found throughout the 11 exons of the gene are reported, including both common and rare variants. Mutations in GBA1 may lead to degradation of the protein, disruptions in lysosomal targeting and diminished performance of the enzyme in the lysosome.Gaucher disease is phenotypically diverse and has both neuronopathic and non-neuronopathic forms. Both patients with Gaucher disease and heterozygous carriers are at increased risk of developing Parkinson disease and Dementia with Lewy Bodies, although our understanding of the mechanism for this association remains incomplete. There appears to be an inverse relationship between glucocerebrosidase and \u03b1-synuclein levels, and even patients with sporadic Parkinson disease have decreased glucocerebrosidase. Glucocerebrosidase may interact with \u03b1-synuclein to maintain basic cellular functions, or impaired glucocerebrosidase could contribute to Parkinson pathogenesis by disrupting lysosomal homeostasis, enhancing endoplasmic reticulum stress or contributing to mitochondrial impairment. However, the majority of patients with GBA1 mutations never develop parkinsonism, so clearly other risk factors play a role. Treatments for Gaucher disease have been developed that increase visceral glucocerebrosidase levels and decrease lipid storage, although they have yet to properly address the neurological defects associated with impaired glucocerebrosidase. Mouse and induced pluripotent stem cell derived models have improved our understanding of glucocerebrosidase function and the consequences of its deficiency. These models have been used to test novel therapies including chaperone proteins, histone deacetylase inhibitors, and gene therapy approaches that enhance glucocerebrosidase levels and could prove efficacious in the treatment of forms of parkinsonism. Consequently, this rare monogenic disorder, Gaucher disease, provides unique insights directly applicable to our understanding and treatment of Parkinson disease, a common and complex neurodegenerative disorder.",
+      "affiliation": "Section on Molecular Neurogenetics, Medical Genetics Branch, National Human Genome Research Institute, National Institutes of Health, Building 35A, Room 1E623, 35 Convent Drive, MSC 3708, Bethesda, MD, 20892-3708, USA.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, N.I.H., Intramural",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "National Human Genome Research Institute",
+            "grantId": "Intramural Research Program",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Lysosomes",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mitochondria",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Parkinsonian Disorders",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Parkinson Disease",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Glucosylceramidase",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Induced Pluripotent Stem Cells",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Lysosome",
+          "Parkinson disease",
+          "\u03b1-synuclein",
+          "Gaucher Disease",
+          "Glucocerebrosidase",
+          "Gba1"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Glucosylceramidase",
+            "registryNumber": "EC 3.2.1.45"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://molecularneurodegeneration.biomedcentral.com/track/pdf/10.1186/s13024-019-0336-2"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/s13024-019-0336-2"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC6716912"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC6716912?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 265,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2020-06-23",
+      "dateOfCreation": "2019-08-30",
+      "dateOfRevision": "2020-06-23",
+      "electronicPublicationDate": "2019-08-29",
+      "firstPublicationDate": "2019-08-29",
+      "firstIndexDate": "2019-08-30",
+      "fullTextReceivedDate": "2025-02-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "28122627",
+      "source": "MED",
+      "pmid": "28122627",
+      "pmcid": "PMC5267440",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC5267440"
+        ]
+      },
+      "doi": "10.1186/s13024-017-0154-3",
+      "title": "Therapeutic potential of autophagy-enhancing agents in Parkinson's disease.",
+      "authorString": "Moors TE, Hoozemans JJ, Ingrassia A, Beccari T, Parnetti L, Chartier-Harlin MC, van de Berg WD.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Moors TE",
+            "lastName": "Moors",
+            "firstName": "Tim E",
+            "initials": "TE",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2223-9947"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anatomy and Neurosciences, Section Clinical Neuroanatomy, Amsterdam Neuroscience, VU University Medical Center Amsterdam, Amsterdam, The Netherlands. t.moors@vumc.nl."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hoozemans JJ",
+            "lastName": "Hoozemans",
+            "firstName": "Jeroen J M",
+            "initials": "JJ",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2888-8967"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pathology, Amsterdam Neuroscience, VU University Medical Center Amsterdam, Amsterdam, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ingrassia A",
+            "lastName": "Ingrassia",
+            "firstName": "Angela",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anatomy and Neurosciences, Section Clinical Neuroanatomy, Amsterdam Neuroscience, VU University Medical Center Amsterdam, Amsterdam, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Beccari T",
+            "lastName": "Beccari",
+            "firstName": "Tommaso",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmaceutical Sciences, University of Perugia, Perugia, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Parnetti L",
+            "lastName": "Parnetti",
+            "firstName": "Lucilla",
+            "initials": "L",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5722-3967"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, Section of Neurology, University of Perugia, Perugia, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chartier-Harlin MC",
+            "lastName": "Chartier-Harlin",
+            "firstName": "Marie-Christine",
+            "initials": "MC",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-6416-6526"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "UMR-S 1172-JPArc-Centre de Recherche Jean-Pierre AUBERT Neurosciences et Cancer, University of Lille, Lille, F-59000, France."
+                },
+                {
+                  "affiliation": "Inserm, UMR-S 1172, Team \"Early stages of Parkinson's disease\", F-59000, Lille, France."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "van de Berg WD",
+            "lastName": "van de Berg",
+            "firstName": "Wilma D J",
+            "initials": "WD",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6175-5357"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anatomy and Neurosciences, Section Clinical Neuroanatomy, Amsterdam Neuroscience, VU University Medical Center Amsterdam, Amsterdam, The Netherlands."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5722-3967"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6416-6526"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2888-8967"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6175-5357"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2223-9947"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "12",
+        "journalIssueId": 2510873,
+        "dateOfPublication": "2017 Jan",
+        "monthOfPublication": 1,
+        "yearOfPublication": 2017,
+        "journal": {
+          "medlineAbbreviation": "Mol Neurodegener",
+          "title": "Molecular neurodegeneration",
+          "essn": "1750-1326",
+          "issn": "1750-1326",
+          "isoabbreviation": "Mol Neurodegener",
+          "nlmid": "101266600"
+        },
+        "printPublicationDate": "2017-01-01"
+      },
+      "pubYear": "2017",
+      "pageInfo": "11",
+      "abstractText": "Converging evidence from genetic, pathological and experimental studies have increasingly suggested an important role for autophagy impairment in Parkinson's Disease (PD). Genetic studies have identified mutations in genes encoding for components of the autophagy-lysosomal pathway (ALP), including glucosidase beta acid 1 (GBA1), that are associated with increased risk for developing PD. Observations in PD brain tissue suggest an aberrant regulation of autophagy associated with the aggregation of \u03b1-synuclein (\u03b1-syn). As autophagy is one of the main systems involved in the proteolytic degradation of \u03b1-syn, pharmacological enhancement of autophagy may be an attractive strategy to combat \u03b1-syn aggregation in PD. Here, we review the potential of autophagy enhancement as disease-modifying therapy in PD based on preclinical evidence. In particular, we provide an overview of the molecular regulation of autophagy and targets for pharmacological modulation within the ALP. In experimental models, beneficial effects on multiple pathological processes involved in PD, including \u03b1-syn aggregation, cell death, oxidative stress and mitochondrial dysfunction, have been demonstrated using the autophagy enhancers rapamycin and lithium. However, selectivity of these agents is limited, while upstream ALP signaling proteins are involved in many other pathways than autophagy. Broad stimulation of autophagy may therefore cause a wide spectrum of dose-dependent side-effects, suggesting that its clinical applicability is limited. However, recently developed agents selectively targeting core ALP components, including Transcription Factor EB (TFEB), lysosomes, GCase as well as chaperone-mediated autophagy regulators, exert more specific effects on molecular pathogenetic processes causing PD. To conclude, the targeted manipulation of downstream ALP components, rather than broad autophagy stimulation, may be an attractive strategy for the development of novel pharmacological therapies in PD. Further characterization of dysfunctional autophagy in different stages and molecular subtypes of PD in combination with the clinical translation of downstream autophagy regulation offers exciting new avenues for future drug development.",
+      "affiliation": "Department of Anatomy and Neurosciences, Section Clinical Neuroanatomy, Amsterdam Neuroscience, VU University Medical Center Amsterdam, Amsterdam, The Netherlands. t.moors@vumc.nl.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Ligue Europe\u00e9nne contre la Maladie d&apos;Alzheimer",
+            "orderIn": 0
+          },
+          {
+            "agency": "LECMA",
+            "grantId": "RD1507",
+            "orderIn": 0
+          },
+          {
+            "agency": "Michael J. Fox Foundation for Parkinson&apos;s Research",
+            "grantId": "ID 10609, ID 5244, ID 011215",
+            "orderIn": 0
+          },
+          {
+            "agency": "Internationale Stichting Alzheimer Onderzoek (ISAO)",
+            "orderIn": 0
+          },
+          {
+            "agency": "Minist\u00e8re des affaires sociales et de la sant\u00e9/CHR",
+            "grantId": "PHRC park de novo, and Bonus H, 2014",
+            "orderIn": 0
+          },
+          {
+            "agency": "ZonMw Memorabel",
+            "orderIn": 0
+          },
+          {
+            "agency": "Roche Innovation Center",
+            "orderIn": 0
+          },
+          {
+            "agency": "Association France Parkinson",
+            "grantId": "2015, R16008EE",
+            "orderIn": 0
+          },
+          {
+            "agency": "University of Lille-CNRS and Region Hauts de France",
+            "grantId": "PEPS 2016",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Parkinson Disease",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "DT",
+                  "qualifierName": "drug therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Neuroprotective Agents",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Autophagy",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Neuroprotective Agents",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://molecularneurodegeneration.biomedcentral.com/track/pdf/10.1186/s13024-017-0154-3"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/s13024-017-0154-3"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5267440"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5267440?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 235,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2017-11-09",
+      "dateOfCreation": "2017-01-27",
+      "dateOfRevision": "2018-11-13",
+      "electronicPublicationDate": "2017-01-25",
+      "firstPublicationDate": "2017-01-25",
+      "firstIndexDate": "2017-01-27",
+      "fullTextReceivedDate": "2020-07-10",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "20049730",
+      "source": "MED",
+      "pmid": "20049730",
+      "pmcid": "PMC3378140",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC3378140"
+        ]
+      },
+      "doi": "10.1002/emmm.200900036",
+      "title": "Treating lysosomal storage diseases with pharmacological chaperones: from concept to clinics.",
+      "authorString": "Parenti G.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Parenti G",
+            "lastName": "Parenti",
+            "firstName": "Giancarlo",
+            "initials": "G",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6287-5748"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Telethon Institute of Genetics and Medicine, Naples, Italy. parenti@tigem.it"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6287-5748"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "5",
+        "volume": "1",
+        "journalIssueId": 1663499,
+        "dateOfPublication": "2009 Aug",
+        "monthOfPublication": 8,
+        "yearOfPublication": 2009,
+        "journal": {
+          "medlineAbbreviation": "EMBO Mol Med",
+          "title": "EMBO molecular medicine",
+          "essn": "1757-4684",
+          "issn": "1757-4676",
+          "isoabbreviation": "EMBO Mol Med",
+          "nlmid": "101487380"
+        },
+        "printPublicationDate": "2009-08-01"
+      },
+      "pubYear": "2009",
+      "pageInfo": "268-279",
+      "abstractText": "Lysosomal storage diseases (LSDs) are a group of genetic disorders due to defects in any aspect of lysosomal biology. During the past two decades, different approaches have been introduced for the treatment of these conditions. Among them, enzyme replacement therapy (ERT) represented a major advance and is used successfully in the treatment of some of these disorders. However, ERT has limitations such as insufficient biodistribution of recombinant enzymes and high costs. An emerging strategy for the treatment of LSDs is pharmacological chaperone therapy (PCT), based on the use of chaperone molecules that assist the folding of mutated enzymes and improve their stability and lysosomal trafficking. After proof-of-concept studies, PCT is now being translated into clinical applications for Fabry, Gaucher and Pompe disease. This approach, however, can only be applied to patients carrying chaperone-responsive mutations. The recent demonstration of a synergistic effect of chaperones and ERT expands the applications of PCT and prompts a re-evaluation of their therapeutic use and potential. This review discusses the strengths and drawbacks of the potential therapies available for LSDs and proposes that future research should be directed towards the development of treatment protocols based on the combination of different therapies to improve the clinical outcome of LSD patients.",
+      "affiliation": "Telethon Institute of Genetics and Medicine, Naples, Italy. parenti@tigem.it",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Telethon",
+            "acronym": "TI_",
+            "grantId": "TGM06C05",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Lysosomal Storage Diseases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "DT",
+                  "qualifierName": "drug therapy"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Molecular Chaperones",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "TU",
+                  "qualifierName": "therapeutic use"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Drug Evaluation"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Drug Evaluation, Preclinical"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Clinical Trials as Topic"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Enzyme Replacement Therapy"
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Molecular Chaperones",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1002/emmm.200900036"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC3378140"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC3378140?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 193,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2010-02-23",
+      "dateOfCreation": "2010-01-06",
+      "dateOfRevision": "2025-05-29",
+      "firstPublicationDate": "2009-08-01",
+      "firstIndexDate": "2010-02-25",
+      "fullTextReceivedDate": "2025-02-05",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "32397599",
+      "source": "MED",
+      "pmid": "32397599",
+      "pmcid": "PMC7247013",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC7247013"
+        ]
+      },
+      "doi": "10.3390/ijms21093369",
+      "title": "Autophagy in Neurodegenerative Diseases: A Hunter for Aggregates.",
+      "authorString": "Park H, Kang JH, Lee S.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Park H",
+            "lastName": "Park",
+            "firstName": "Hyungsun",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anatomy, College of Medicine, Inha University, Incheon 22212, Korea."
+                },
+                {
+                  "affiliation": "Hypoxia-related Disease Research Center, College of Medicine, Inha University, Incheon 22212, Korea."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kang JH",
+            "lastName": "Kang",
+            "firstName": "Ju-Hee",
+            "initials": "JH",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5235-8993"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Hypoxia-related Disease Research Center, College of Medicine, Inha University, Incheon 22212, Korea."
+                },
+                {
+                  "affiliation": "Department of Pharmacology, College of Medicine, Inha University, Incheon 22212, Korea."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lee S",
+            "lastName": "Lee",
+            "firstName": "Seongju",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anatomy, College of Medicine, Inha University, Incheon 22212, Korea."
+                },
+                {
+                  "affiliation": "Hypoxia-related Disease Research Center, College of Medicine, Inha University, Incheon 22212, Korea."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5235-8993"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "9",
+        "volume": "21",
+        "journalIssueId": 2951458,
+        "dateOfPublication": "2020 May",
+        "monthOfPublication": 5,
+        "yearOfPublication": 2020,
+        "journal": {
+          "medlineAbbreviation": "Int J Mol Sci",
+          "title": "International journal of molecular sciences",
+          "essn": "1422-0067",
+          "issn": "1422-0067",
+          "isoabbreviation": "Int J Mol Sci",
+          "nlmid": "101092791"
+        },
+        "printPublicationDate": "2020-05-01"
+      },
+      "pubYear": "2020",
+      "pageInfo": "E3369",
+      "abstractText": "Cells have developed elaborate quality-control mechanisms for proteins and organelles to maintain cellular homeostasis. Such quality-control mechanisms are maintained by conformational folding via molecular chaperones and by degradation through the ubiquitin-proteasome or autophagy-lysosome system. Accumulating evidence suggests that impaired autophagy contributes to the accumulation of intracellular inclusion bodies consisting of misfolded proteins, which is a hallmark of most neurodegenerative diseases. In addition, genetic mutations in core autophagy-related genes have been reported to be linked to neurodegenerative diseases, such as Alzheimer's disease, Parkinson's disease, and Huntington's disease. Conversely, the pathogenic proteins, such as amyloid \u03b2 and \u03b1-synuclein, are detrimental to the autophagy pathway. Here, we review the recent advances in understanding the relationship between autophagic defects and the pathogenesis of neurodegenerative diseases and suggest autophagy induction as a promising strategy for the treatment of these conditions.",
+      "affiliation": "Department of Anatomy, College of Medicine, Inha University, Incheon 22212, Korea.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Neurons",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Lysosomes",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Neurodegenerative Diseases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DT",
+                  "qualifierName": "drug therapy"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Autophagy",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "alpha-Synuclein",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Amyloid beta-Peptides",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "TOR Serine-Threonine Kinases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Autophagosomes",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "EN",
+                  "qualifierName": "enzymology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Neurodegenerative disease",
+          "Autophagy",
+          "Protein Aggregates"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "alpha-Synuclein",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Amyloid beta-Peptides",
+            "registryNumber": "0"
+          },
+          {
+            "name": "TOR Serine-Threonine Kinases",
+            "registryNumber": "EC 2.7.11.1"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.mdpi.com/1422-0067/21/9/3369/pdf?version=1589205093"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/ijms21093369"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC7247013"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC7247013?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 156,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2021-02-08",
+      "dateOfCreation": "2020-05-14",
+      "dateOfRevision": "2021-12-04",
+      "electronicPublicationDate": "2020-05-10",
+      "firstPublicationDate": "2020-05-10",
+      "firstIndexDate": "2020-05-14",
+      "fullTextReceivedDate": "2025-02-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "30503143",
+      "source": "MED",
+      "pmid": "30503143",
+      "pmcid": "PMC6327112",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC6327112"
+        ]
+      },
+      "doi": "10.1016/j.stem.2018.10.023",
+      "title": "Single-Cell Sequencing of iPSC-Dopamine Neurons Reconstructs Disease Progression and Identifies HDAC4 as a Regulator of Parkinson Cell Phenotypes.",
+      "authorString": "Lang C, Campbell KR, Ryan BJ, Carling P, Attar M, Vowles J, Perestenko OV, Bowden R, Baig F, Kasten M, Hu MT, Cowley SA, Webber C, Wade-Martins R.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Lang C",
+            "lastName": "Lang",
+            "firstName": "Charmaine",
+            "initials": "C",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8190-4850"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Oxford Parkinson's Disease Centre, Department of Physiology, Anatomy and Genetics, University of Oxford, South Parks Road, Oxford, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Campbell KR",
+            "lastName": "Campbell",
+            "firstName": "Kieran R",
+            "initials": "KR",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1981-5763"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Oxford Parkinson's Disease Centre, Department of Physiology, Anatomy and Genetics, University of Oxford, South Parks Road, Oxford, UK; The Wellcome Centre for Human Genetics, University of Oxford, Oxford, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ryan BJ",
+            "lastName": "Ryan",
+            "firstName": "Brent J",
+            "initials": "BJ",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6703-3718"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Oxford Parkinson's Disease Centre, Department of Physiology, Anatomy and Genetics, University of Oxford, South Parks Road, Oxford, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Carling P",
+            "lastName": "Carling",
+            "firstName": "Phillippa",
+            "initials": "P",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Oxford Parkinson's Disease Centre, Department of Physiology, Anatomy and Genetics, University of Oxford, South Parks Road, Oxford, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Attar M",
+            "lastName": "Attar",
+            "firstName": "Moustafa",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "The Wellcome Centre for Human Genetics, University of Oxford, Oxford, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Vowles J",
+            "lastName": "Vowles",
+            "firstName": "Jane",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Sir William Dunn School of Pathology, University of Oxford, South Parks Road, Oxford OX1 3RE, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Perestenko OV",
+            "lastName": "Perestenko",
+            "firstName": "Olga V",
+            "initials": "OV",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Sir William Dunn School of Pathology, University of Oxford, South Parks Road, Oxford OX1 3RE, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bowden R",
+            "lastName": "Bowden",
+            "firstName": "Rory",
+            "initials": "R",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8596-0366"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "The Wellcome Centre for Human Genetics, University of Oxford, Oxford, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Baig F",
+            "lastName": "Baig",
+            "firstName": "Fahd",
+            "initials": "F",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3315-2698"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Oxford Parkinson's Disease Centre, Nuffield Department of Clinical Neurosciences, University of Oxford, Oxford, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kasten M",
+            "lastName": "Kasten",
+            "firstName": "Meike",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1910-6035"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Psychiatry and Psychotherapy and Institute of Neurogenetics, University of L\u00fcbeck, L\u00fcbeck, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hu MT",
+            "lastName": "Hu",
+            "firstName": "Michele T",
+            "initials": "MT",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-6382-5841"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Oxford Parkinson's Disease Centre, Nuffield Department of Clinical Neurosciences, University of Oxford, Oxford, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cowley SA",
+            "lastName": "Cowley",
+            "firstName": "Sally A",
+            "initials": "SA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0297-6675"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Sir William Dunn School of Pathology, University of Oxford, South Parks Road, Oxford OX1 3RE, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Webber C",
+            "lastName": "Webber",
+            "firstName": "Caleb",
+            "initials": "C",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8063-7674"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Oxford Parkinson's Disease Centre, Department of Physiology, Anatomy and Genetics, University of Oxford, South Parks Road, Oxford, UK. Electronic address: webberc4@cardiff.ac.uk."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wade-Martins R",
+            "lastName": "Wade-Martins",
+            "firstName": "Richard",
+            "initials": "R",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-6691-580X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Oxford Parkinson's Disease Centre, Department of Physiology, Anatomy and Genetics, University of Oxford, South Parks Road, Oxford, UK. Electronic address: richard.wade-martins@dpag.ox.ac.uk."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6382-5841"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6691-580X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8063-7674"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8190-4850"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8596-0366"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3315-2698"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6703-3718"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0297-6675"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1910-6035"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1981-5763"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data",
+          "related_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "24",
+        "journalIssueId": 2766942,
+        "dateOfPublication": "2019 Jan",
+        "monthOfPublication": 1,
+        "yearOfPublication": 2019,
+        "journal": {
+          "medlineAbbreviation": "Cell Stem Cell",
+          "title": "Cell stem cell",
+          "essn": "1875-9777",
+          "issn": "1934-5909",
+          "isoabbreviation": "Cell Stem Cell",
+          "nlmid": "101311472"
+        },
+        "printPublicationDate": "2019-01-01"
+      },
+      "pubYear": "2019",
+      "pageInfo": "93-106.e6",
+      "abstractText": "Induced pluripotent stem cell (iPSC)-derived dopamine neurons provide an opportunity to model Parkinson's disease (PD), but neuronal cultures are confounded by asynchronous and heterogeneous appearance of disease phenotypes in\u00a0vitro. Using high-resolution, single-cell transcriptomic analyses of iPSC-derived dopamine neurons carrying the GBA-N370S PD risk variant, we identified a progressive axis of gene expression variation leading to endoplasmic reticulum stress. Pseudotime analysis of genes differentially expressed (DE) along this axis identified the transcriptional repressor histone deacetylase 4 (HDAC4) as an upstream regulator of disease progression. HDAC4 was mislocalized to the nucleus in PD iPSC-derived dopamine neurons and repressed genes early in the disease axis, leading to late deficits in protein homeostasis. Treatment of iPSC-derived dopamine neurons with HDAC4-modulating compounds upregulated genes early in the DE axis and corrected PD-related cellular phenotypes. Our study demonstrates how single-cell transcriptomics can exploit cellular heterogeneity to reveal disease mechanisms and identify therapeutic targets.",
+      "affiliation": "Oxford Parkinson's Disease Centre, Department of Physiology, Anatomy and Genetics, University of Oxford, South Parks Road, Oxford, UK.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Wellcome Trust",
+            "acronym": "WT_",
+            "grantId": "090532/Z/09/Z",
+            "orderIn": 0
+          },
+          {
+            "agency": "Cancer Research UK",
+            "acronym": "CRUK_",
+            "grantId": "27723",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "MC_UU_12021/4",
+            "orderIn": 0
+          },
+          {
+            "agency": "Innovative Medicines Initiative Joint Undertaking",
+            "grantId": "n_115439",
+            "orderIn": 0
+          },
+          {
+            "agency": "Parkinson&apos;s UK",
+            "orderIn": 0
+          },
+          {
+            "agency": "Wellcome Trust",
+            "acronym": "WT",
+            "grantId": "092762/Z/10/Z",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "1377624",
+            "orderIn": 0
+          },
+          {
+            "agency": "Cancer Research UK",
+            "acronym": "CRUK_",
+            "grantId": "26988",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "MR/M00919X/1",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "UKDRI-3005",
+            "orderIn": 0
+          },
+          {
+            "agency": "Dementia and Neurodegenerative Diseases Research Network",
+            "orderIn": 0
+          },
+          {
+            "agency": "Cancer Research UK",
+            "acronym": "CRUK_",
+            "grantId": "27125",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "MC_PC_16034",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "MR/M024962/1",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "MC_UU_00016/15",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "MC_UU_12009/16",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institute for Health Research (NIHR)",
+            "acronym": "DH_",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "1523984",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "G84/6443",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "MR/L023784/1",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institute for Health Research (NIHR) Oxford Biomedical Research Centre",
+            "orderIn": 0
+          },
+          {
+            "agency": "Parkinson's UK",
+            "acronym": "PUK_",
+            "grantId": "J-1403",
+            "orderIn": 0
+          },
+          {
+            "agency": "Rosetrees",
+            "grantId": "M435",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "MC_UP_A320_1004",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "MR/L006340/1",
+            "orderIn": 0
+          },
+          {
+            "agency": "Wellcome Trust",
+            "acronym": "WT_",
+            "grantId": "WTISSF121302",
+            "orderIn": 0
+          },
+          {
+            "agency": "European Union\u2019s Seventh Framework Programme",
+            "grantId": "FP7/2007-2013",
+            "orderIn": 0
+          },
+          {
+            "agency": "Oxford Martin School",
+            "grantId": "LC0910-004",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "MC_EX_MR/N50192X/1",
+            "orderIn": 0
+          },
+          {
+            "agency": "EFPIA",
+            "orderIn": 0
+          },
+          {
+            "agency": "Wellcome Trust",
+            "acronym": "WT_",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "1378652",
+            "orderIn": 0
+          },
+          {
+            "agency": "Parkinson's UK",
+            "acronym": "PUK_",
+            "grantId": "J-0901",
+            "orderIn": 0
+          },
+          {
+            "agency": "Parkinson&apos;s UK",
+            "grantId": "J-1403",
+            "orderIn": 0
+          },
+          {
+            "agency": "Medical Research Council",
+            "acronym": "MRC_",
+            "grantId": "MR/L023784/2",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Parkinson Disease",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Disease Progression"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Dopamine",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Histone Deacetylases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Glucosylceramidase",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Repressor Proteins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Gene Expression Profiling"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Gene Expression Regulation"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Phenotype"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mutation"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Induced Pluripotent Stem Cells",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Single-Cell Analysis",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Transcriptome"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Endoplasmic Reticulum Stress"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Dopaminergic Neurons",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Parkinson\u2019s Disease",
+          "Induced Pluripotent Stem Cells",
+          "Histone Deacetylase 4",
+          "Single-cell Rna Sequencing"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Repressor Proteins",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Glucosylceramidase",
+            "registryNumber": "EC 3.2.1.45"
+          },
+          {
+            "name": "HDAC4 protein, human",
+            "registryNumber": "EC 3.5.1.98"
+          },
+          {
+            "name": "Histone Deacetylases",
+            "registryNumber": "EC 3.5.1.98"
+          },
+          {
+            "name": "Dopamine",
+            "registryNumber": "VTD58H1Z2X"
+          },
+          {
+            "name": "GBA protein, human",
+            "registryNumber": "EC 3.2.1.45"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1016/j.stem.2018.10.023"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC6327112"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 134,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "hPSCreg",
+          "gen",
+          "arrayexpress",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2020-03-03",
+      "dateOfCreation": "2018-12-04",
+      "dateOfRevision": "2025-05-30",
+      "electronicPublicationDate": "2018-11-29",
+      "firstPublicationDate": "2018-11-29",
+      "firstIndexDate": "2018-12-04",
+      "fullTextReceivedDate": "2025-02-03",
+      "hasEvaluations": "N"
+    }
+  ]
+}

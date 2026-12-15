@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        22607119
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 22607119,
+          "SMILES": "C1C2=C(C=CC(=C2)Br)C(=O)N1",
+          "ConnectivitySMILES": "C1C2=C(C=CC(=C2)Br)C(=O)N1",
+          "InChIKey": "WJNKJYJCWXMBNV-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        18435788
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 18435788,
+          "SMILES": "C1CNCCC12C3=CC=CC=C3NC2=O",
+          "ConnectivitySMILES": "C1CNCCC12C3=CC=CC=C3NC2=O",
+          "InChIKey": "SXOVJOBXZPCKRA-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

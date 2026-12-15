@@ -1,0 +1,80 @@
+{
+  "variant_id": "633239",
+  "allele_info": {
+    "chromosome": "1",
+    "position_start": "155234452",
+    "position_stop": "155244627",
+    "reference_allele": null,
+    "alternate_allele": null,
+    "cytogenetic_band": "1q22",
+    "dbsnp_rsid": "rs773409311"
+  },
+  "conditions": [
+    {
+      "name": "Adult Gaucher disease",
+      "medgen_cui": "C0017205",
+      "omim_id": null,
+      "orphanet_id": "355",
+      "hpo_terms": []
+    },
+    {
+      "name": "not provided",
+      "medgen_cui": "C3661900",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Gaucher disease",
+      "medgen_cui": "C0017205",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Unknown",
+      "medgen_cui": "CN517202",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    }
+  ],
+  "functional_consequences": [],
+  "structural_variant_details": null,
+  "citation_references": [
+    "11933202",
+    "16185907",
+    "16293621",
+    "32197197"
+  ],
+  "submissions": [
+    {
+      "submitter_name": "Women's Health and Genetics/Laboratory Corporation of America, LabCorp",
+      "classification": "Pathogenic",
+      "curator_notes": "Variant summary: GBA c.709A>G (p.Lys237Glu) results in a conservative amino acid change located in the Glycosyl hydrolase family 30, TIM-barrel domain (IPR033453) of the encoded protein sequence. Three of five in-silico tools predict a damaging effect of the variant on protein function. The variant allele was found at a frequency of 8.1e-06 in 246260 control chromosomes. This frequency is not higher than expected for a pathogenic variant in GBA causing Gaucher Disease (8.1e-06 vs 0.005), allowing no conclusion about variant significance. c.709A>G has been reported in the literature in individuals affected with Gaucher Disease, in one patient it was found in homozygosity and resulted in a type 2 disease (i.e. the neuropathic form) (Orvisky 2002), whereas in three patients it was found in trans with the variant c.1226A>G (p.N409S) resulting in type 1 form, without any neurological abnormality (Pomponio 2005). These data indicate that the variant is likely to be associated with disease. At least one publication reports experimental evidence evaluating an impact on protein function. The most pronounced variant effect results in <10% of normal activity (Liou 2006). No clinical diagnostic laboratories have submitted clinical-significance assessments for this variant to ClinVar after 2014. Based on the evidence outlined above, the variant was classified as pathogenic.",
+      "assertion_criteria": "LabCorp Variant Classification Summary - May 2015",
+      "date_last_evaluated": "2018-04-19"
+    },
+    {
+      "submitter_name": "Natera, Inc.",
+      "classification": "Likely pathogenic",
+      "curator_notes": "The c.709A>G variant in GBA1 is a missense variant predicted to cause substitution of lysine to glutamic acid at amino acid 237. This variant is rare in the general population with a frequency below the threshold expected for the associated phenotype(s). This variant has been observed in one or more individuals affected with the associated recessive disease, as either homozygous or compound heterozygous with a second variant (PMID: 11933202). Computational prediction algorithms indicate this variant is likely to affect gene or protein function. Given the available evidence, this variant is classified as Likely Pathogenic.",
+      "assertion_criteria": "Natera Variant Classification Schema (03/2026)",
+      "date_last_evaluated": "2025-09-22"
+    },
+    {
+      "submitter_name": "Revvity Omics, Revvity",
+      "classification": "Likely pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2022-09-08"
+    },
+    {
+      "submitter_name": "Labcorp Genetics (formerly Invitae), Labcorp",
+      "classification": "Likely pathogenic",
+      "curator_notes": "This sequence change replaces lysine, which is basic and polar, with glutamic acid, which is acidic and polar, at codon 237 of the GBA protein (p.Lys237Glu). The frequency data for this variant in the population databases (gnomAD) is considered unreliable due to the presence of homologous sequence, such as pseudogenes or paralogs, in the genome. This missense change has been observed in individual(s) with Gaucher disease and/or Parkinson disease (PMID: 11933202, 16185907, 32197197). This variant is also known as K198E. ClinVar contains an entry for this variant (Variation ID: 633239). Invitae Evidence Modeling of protein sequence and biophysical properties (such as structural, functional, and spatial information, amino acid conservation, physicochemical variation, residue mobility, and thermodynamic stability) indicates that this missense variant is not expected to disrupt GBA protein function with a negative predictive value of 80%. Experimental studies have shown that this missense change affects GBA function (PMID: 16293621). In summary, the currently available evidence indicates that the variant is pathogenic, but additional data are needed to prove that conclusively. Therefore, this variant has been classified as Likely Pathogenic.",
+      "assertion_criteria": "Invitae Variant Classification Sherloc (09022015)",
+      "date_last_evaluated": "2026-01-25"
+    }
+  ]
+}

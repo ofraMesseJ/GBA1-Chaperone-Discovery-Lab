@@ -1,0 +1,215 @@
+[
+  {
+    "variant_id": "242810",
+    "clinical_significance": "Conflicting classifications of pathogenicity; other",
+    "review_status": "criteria provided, conflicting classifications",
+    "last_evaluated": "2026/09/01 00:00",
+    "phenotypes": [
+      "Gaucher disease type I",
+      "Gaucher disease type II",
+      "Gaucher disease type III",
+      "Gaucher disease-ophthalmoplegia-cardiovascular calcification syndrome",
+      "Adult Gaucher disease",
+      "not specified",
+      "Perinatal lethal Gaucher disease",
+      "GBA1-related disorder",
+      "not provided"
+    ],
+    "title": "NM_000157.4(GBA1):c.882T>G (p.His294Gln)",
+    "genes": [
+      {
+        "gene_id": "2629",
+        "symbol": "GBA1",
+        "strand": "-"
+      },
+      {
+        "gene_id": "106627981",
+        "symbol": "LOC106627981",
+        "strand": "+"
+      }
+    ],
+    "variation_type": "single nucleotide variant",
+    "molecular_consequences": [
+      "missense variant"
+    ]
+  },
+  {
+    "variant_id": "93449",
+    "clinical_significance": "Pathogenic/Likely pathogenic",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/12/18 00:00",
+    "phenotypes": [
+      "Gaucher disease-ophthalmoplegia-cardiovascular calcification syndrome",
+      "Gaucher disease type I",
+      "Gaucher disease type II",
+      "Gaucher disease type III",
+      "not provided",
+      "GBA-related disorder",
+      "Adult Gaucher disease"
+    ],
+    "title": "NM_000157.4(GBA1):c.1448T>G (p.Leu483Arg)",
+    "genes": [
+      {
+        "gene_id": "2629",
+        "symbol": "GBA1",
+        "strand": "-"
+      },
+      {
+        "gene_id": "106627981",
+        "symbol": "LOC106627981",
+        "strand": "+"
+      }
+    ],
+    "variation_type": "single nucleotide variant",
+    "molecular_consequences": [
+      "missense variant"
+    ]
+  },
+  {
+    "variant_id": "65570",
+    "clinical_significance": "Pathogenic",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2025/12/15 00:00",
+    "phenotypes": [
+      "GBA1-related disorder",
+      "not provided",
+      "Adult Gaucher disease",
+      "Gaucher disease type II"
+    ],
+    "title": "NM_000157.4(GBA1):c.475C>T (p.Arg159Trp)",
+    "genes": [
+      {
+        "gene_id": "2629",
+        "symbol": "GBA1",
+        "strand": "-"
+      },
+      {
+        "gene_id": "106627981",
+        "symbol": "LOC106627981",
+        "strand": "+"
+      }
+    ],
+    "variation_type": "single nucleotide variant",
+    "molecular_consequences": [
+      "missense variant"
+    ]
+  },
+  {
+    "variant_id": "4313",
+    "clinical_significance": "Likely pathogenic",
+    "review_status": "criteria provided, single submitter",
+    "last_evaluated": "2025/10/21 00:00",
+    "phenotypes": [
+      "Adult Gaucher disease"
+    ],
+    "title": "NM_000157.4(GBA1):c.160G>T (p.Val54Leu)",
+    "genes": [
+      {
+        "gene_id": "2629",
+        "symbol": "GBA1",
+        "strand": "-"
+      },
+      {
+        "gene_id": "106627981",
+        "symbol": "LOC106627981",
+        "strand": "+"
+      }
+    ],
+    "variation_type": "single nucleotide variant",
+    "molecular_consequences": [
+      "missense variant",
+      "5 prime UTR variant"
+    ]
+  },
+  {
+    "variant_id": "4297",
+    "clinical_significance": "Pathogenic",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2022/09/15 00:00",
+    "phenotypes": [
+      "Parkinson disease, late-onset",
+      "not provided"
+    ],
+    "title": "NM_001005741.2(GBA1):c.[1448T>C;1483G>C;1497G>C]",
+    "genes": [
+      {
+        "gene_id": "2629",
+        "symbol": "GBA1",
+        "strand": "-"
+      },
+      {
+        "gene_id": "106627981",
+        "symbol": "LOC106627981",
+        "strand": "+"
+      },
+      {
+        "gene_id": "2629",
+        "symbol": "GBA1",
+        "strand": "-"
+      },
+      {
+        "gene_id": "106627981",
+        "symbol": "LOC106627981",
+        "strand": "+"
+      },
+      {
+        "gene_id": "2629",
+        "symbol": "GBA1",
+        "strand": "-"
+      },
+      {
+        "gene_id": "106627981",
+        "symbol": "LOC106627981",
+        "strand": "+"
+      }
+    ],
+    "variation_type": "Haplotype",
+    "molecular_consequences": [
+      "missense variant",
+      "synonymous variant"
+    ]
+  },
+  {
+    "variant_id": "4288",
+    "clinical_significance": "Pathogenic/Likely pathogenic; risk factor",
+    "review_status": "criteria provided, multiple submitters, no conflicts",
+    "last_evaluated": "2026/08/05 00:00",
+    "phenotypes": [
+      "GBA1-related disorders",
+      "GBA1-related disorder",
+      "GBA & GBA1-related disorders",
+      "Thoracolumbar scoliosis",
+      "Resting tremor",
+      "Parkinsonism",
+      "Movement disorder",
+      "Expressionless face",
+      "Parkinson disease, late-onset",
+      "Gaucher disease-ophthalmoplegia-cardiovascular calcification syndrome",
+      "Gaucher disease type I",
+      "Gaucher disease type II",
+      "Gaucher disease type III",
+      "Perinatal lethal Gaucher disease",
+      "Late onset dementia due to Lewy body disease",
+      "not specified",
+      "not provided",
+      "Adult Gaucher disease"
+    ],
+    "title": "NM_000157.4(GBA1):c.1448T>C (p.Leu483Pro)",
+    "genes": [
+      {
+        "gene_id": "2629",
+        "symbol": "GBA1",
+        "strand": "-"
+      },
+      {
+        "gene_id": "106627981",
+        "symbol": "LOC106627981",
+        "strand": "+"
+      }
+    ],
+    "variation_type": "single nucleotide variant",
+    "molecular_consequences": [
+      "missense variant"
+    ]
+  }
+]

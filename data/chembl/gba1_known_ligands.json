@@ -1,0 +1,2112 @@
+{
+  "count": 301,
+  "ligands": [
+    {
+      "canonical_smiles": "OCC1C(O)C(O)C2OC(Nc3ccccc3)=NC12",
+      "inchikey": "HVHMVEURTGZSLQ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL313375",
+      "standard_type": "IC50",
+      "standard_value_nM": "300000.0"
+    },
+    {
+      "canonical_smiles": "NC1C(O)C(O)C(O)C1O",
+      "inchikey": "LZCRRHQKPAEPKL-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL87120",
+      "standard_type": "IC50",
+      "standard_value_nM": "83800.0"
+    },
+    {
+      "canonical_smiles": "OCC12OC(Nc3ccccc3)=NC1C(O)C(O)C2O",
+      "inchikey": "PSFQMRKUJZUIRS-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL86772",
+      "standard_type": "IC50",
+      "standard_value_nM": "300000.0"
+    },
+    {
+      "canonical_smiles": "OCC1(O)C(O)C(O)C2N=C(Nc3ccccc3)OC21",
+      "inchikey": "WWMAKEJMUWTUCR-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL88408",
+      "standard_type": "IC50",
+      "standard_value_nM": "300000.0"
+    },
+    {
+      "canonical_smiles": "OC1C(O)C2N=C(Nc3ccccc3)OC2C1O",
+      "inchikey": "KKMTTWOORXFHAR-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL86865",
+      "standard_type": "IC50",
+      "standard_value_nM": "2160.0"
+    },
+    {
+      "canonical_smiles": "NC1C(O)C(O)C(O)C1(O)CO",
+      "inchikey": "FFHSAAAKCQFNFB-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL88413",
+      "standard_type": "IC50",
+      "standard_value_nM": "300000.0"
+    },
+    {
+      "canonical_smiles": "OCC1(O)C(O)C(O)C2(CO)OCC(Nc3ccccc3)=NC12",
+      "inchikey": "VCQTVMUCIZQHEV-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL314403",
+      "standard_type": "IC50",
+      "standard_value_nM": "211000.0"
+    },
+    {
+      "canonical_smiles": "OC[C@H]1NC[C@H](O)[C@@H](O)[C@@H]1O",
+      "inchikey": "LXBIFEVIBLOUGU-JGWLITMVSA-N",
+      "molecule_chembl_id": "CHEMBL307429",
+      "standard_type": "IC50",
+      "standard_value_nM": "118000.0"
+    },
+    {
+      "canonical_smiles": "COC1CNCC(O)C1O",
+      "inchikey": "CMFIEBJULIYBDQ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL414447",
+      "standard_type": "IC50",
+      "standard_value_nM": "1000000.0"
+    },
+    {
+      "canonical_smiles": "O[C@H]1[C@H](O)CNC[C@@H]1O",
+      "inchikey": "RMCNETIHECSPMZ-SCDXWVJYSA-N",
+      "molecule_chembl_id": "CHEMBL110830",
+      "standard_type": "IC50",
+      "standard_value_nM": "8800.0"
+    },
+    {
+      "canonical_smiles": "CC1CNCC(O)C1O",
+      "inchikey": "WPRCMXASRHJGNG-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL357108",
+      "standard_type": "IC50",
+      "standard_value_nM": "500000.0"
+    },
+    {
+      "canonical_smiles": "C=C1CNCC(O)C1O",
+      "inchikey": "WALZSKJCFVSNCO-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL150938",
+      "standard_type": "IC50",
+      "standard_value_nM": "1000000.0"
+    },
+    {
+      "canonical_smiles": "CCCCN1CC(C)C(O)C(O)C1",
+      "inchikey": "JKZOTXGKCQKAFC-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL356023",
+      "standard_type": "IC50",
+      "standard_value_nM": "80000.0"
+    },
+    {
+      "canonical_smiles": "CCCCN1CC(O)C(O)C(O)C1",
+      "inchikey": "HEYWGMZXBVJFJO-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL152232",
+      "standard_type": "IC50",
+      "standard_value_nM": "530000.0"
+    },
+    {
+      "canonical_smiles": "O=C1c2c(Cl)c(Cl)c(Cl)c(Cl)c2C(=O)N1CCc1ccccc1",
+      "inchikey": "OLHDFCBCGYRAKY-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL11766",
+      "standard_type": "IC50",
+      "standard_value_nM": "500000.0"
+    },
+    {
+      "canonical_smiles": "O=C1c2ccc(O)cc2C(=O)N1c1ccccc1",
+      "inchikey": "HCUAWJNHCZEMJS-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL276030",
+      "standard_type": "IC50",
+      "standard_value_nM": "500000.0"
+    },
+    {
+      "canonical_smiles": "O=C1c2c(Cl)c(Cl)c(Cl)c(Cl)c2C(=O)N1CCCc1ccccc1",
+      "inchikey": "OJTQZQWNFPOOPW-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL11216",
+      "standard_type": "IC50",
+      "standard_value_nM": "500000.0"
+    },
+    {
+      "canonical_smiles": "O=C1c2ccccc2C(=O)N1c1ccccc1",
+      "inchikey": "MFUPLJQNEXUUDW-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL9020",
+      "standard_type": "IC50",
+      "standard_value_nM": "500000.0"
+    },
+    {
+      "canonical_smiles": "O=C1c2cccc(O)c2C(=O)N1c1ccccc1",
+      "inchikey": "CXPJSDRRKGBSPZ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL11566",
+      "standard_type": "IC50",
+      "standard_value_nM": "500000.0"
+    },
+    {
+      "canonical_smiles": "O=C1c2c(Cl)c(Cl)c(Cl)c(Cl)c2C(=O)N1CCCCCc1ccccc1",
+      "inchikey": "WGJQRZJWAYSTCK-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL276643",
+      "standard_type": "IC50",
+      "standard_value_nM": "500000.0"
+    },
+    {
+      "canonical_smiles": "O=C1c2ccccc2C(=O)N1CCCc1ccccc1",
+      "inchikey": "VGFCDPFVPQOZJV-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL11322",
+      "standard_type": "IC50",
+      "standard_value_nM": "500000.0"
+    },
+    {
+      "canonical_smiles": "Nc1cccc2c1C(=O)N(c1ccccc1)C2=O",
+      "inchikey": "IYNXMRJUAJBGGM-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL269410",
+      "standard_type": "IC50",
+      "standard_value_nM": "500000.0"
+    },
+    {
+      "canonical_smiles": "O=C1c2ccc([N+](=O)[O-])cc2C(=O)N1c1ccccc1",
+      "inchikey": "HNNCFMUZZXJQLR-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL273605",
+      "standard_type": "IC50",
+      "standard_value_nM": "500000.0"
+    },
+    {
+      "canonical_smiles": "O=C1c2ccccc2C(=O)N1CCc1ccccc1",
+      "inchikey": "MBYLNRRTUYQZAW-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL11452",
+      "standard_type": "IC50",
+      "standard_value_nM": "500000.0"
+    },
+    {
+      "canonical_smiles": "O=C1c2cccc([N+](=O)[O-])c2C(=O)N1c1ccccc1",
+      "inchikey": "OMOHDUGKQSTKSR-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL11614",
+      "standard_type": "IC50",
+      "standard_value_nM": "500000.0"
+    },
+    {
+      "canonical_smiles": "O=C1c2ccccc2C(=O)N1Cc1ccccc1",
+      "inchikey": "WITXFYCLPDFRNM-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL416887",
+      "standard_type": "IC50",
+      "standard_value_nM": "500000.0"
+    },
+    {
+      "canonical_smiles": "O=C1c2c(Cl)c(Cl)c(Cl)c(Cl)c2C(=O)N1CCCCc1ccccc1",
+      "inchikey": "GFCXRTRECNWYEP-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL275285",
+      "standard_type": "IC50",
+      "standard_value_nM": "500000.0"
+    },
+    {
+      "canonical_smiles": "O=C1c2c(Cl)c(Cl)c(Cl)c(Cl)c2C(=O)N1Cc1ccccc1",
+      "inchikey": "MQFQHWBPMPPVNJ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL11516",
+      "standard_type": "IC50",
+      "standard_value_nM": "500000.0"
+    },
+    {
+      "canonical_smiles": "Nc1ccc2c(c1)C(=O)N(c1ccccc1)C2=O",
+      "inchikey": "NCBAEHTXQVTURB-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL11477",
+      "standard_type": "IC50",
+      "standard_value_nM": "500000.0"
+    },
+    {
+      "canonical_smiles": "O=C1c2c(Cl)c(Cl)c(Cl)c(Cl)c2C(=O)N1CCCCCCc1ccccc1",
+      "inchikey": "JDROLWMPHLZOJX-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL275509",
+      "standard_type": "IC50",
+      "standard_value_nM": "500000.0"
+    },
+    {
+      "canonical_smiles": "O=C(CCCCCN1C[C@H](CO)[C@@H](O)[C@H](O)C1)NC12CC3CC(CC(C3)C1)C2",
+      "inchikey": "LQTZUNLDYXOQAC-FEXWWOSASA-N",
+      "molecule_chembl_id": "CHEMBL375376",
+      "standard_type": "IC50",
+      "standard_value_nM": "94000.0"
+    },
+    {
+      "canonical_smiles": "O=C(CCCN1[C@H](CO)[C@@H](O)[C@H](O)[C@@H]1CO)NC12CC3CC(CC(C3)C1)C2",
+      "inchikey": "FKAZMCXZKPHPIL-CYLNEKRHSA-N",
+      "molecule_chembl_id": "CHEMBL219651",
+      "standard_type": "IC50",
+      "standard_value_nM": "507000.0"
+    },
+    {
+      "canonical_smiles": "O=C(CCCCN1C[C@H](CO)[C@@H](O)[C@H](O)C1)NC12CC3CC(CC(C3)C1)C2",
+      "inchikey": "LYKNIHQMNRSKTH-JNEOLXESSA-N",
+      "molecule_chembl_id": "CHEMBL219190",
+      "standard_type": "IC50",
+      "standard_value_nM": "11000.0"
+    },
+    {
+      "canonical_smiles": "O=C(CCCN1C[C@H](CO)[C@@H](O)[C@H](O)C1)NC12CC3CC(CC(C3)C1)C2",
+      "inchikey": "SOTQIIBUGHONKZ-WEUZRQAKSA-N",
+      "molecule_chembl_id": "CHEMBL413645",
+      "standard_type": "IC50",
+      "standard_value_nM": "18000.0"
+    },
+    {
+      "canonical_smiles": "O=C(CCCCN1[C@H](CO)[C@@H](O)[C@H](O)[C@@H]1CO)NC12CC3CC(CC(C3)C1)C2",
+      "inchikey": "ZFCATLYSHYBNHN-AKBIMTTGSA-N",
+      "molecule_chembl_id": "CHEMBL219813",
+      "standard_type": "IC50",
+      "standard_value_nM": "393000.0"
+    },
+    {
+      "canonical_smiles": "COc1ccc(Cl)cc1Nc1nc(NCCO)nc(N2CCCC2)n1",
+      "inchikey": "AQYDNGDNBIIYOX-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL429079",
+      "standard_type": "IC50",
+      "standard_value_nM": "700.0"
+    },
+    {
+      "canonical_smiles": "COc1ccccc1Nc1nc(NCC(C)O)nc(N2CCCC2)n1",
+      "inchikey": "LEFTURAFKSDISD-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL235415",
+      "standard_type": "IC50",
+      "standard_value_nM": "20700.0"
+    },
+    {
+      "canonical_smiles": "CCCCNc1nc(Nc2cc(Cl)ccc2OC)nc(N2CCCC2)n1",
+      "inchikey": "WFRPIZTYTLAABQ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL235197",
+      "standard_type": "IC50",
+      "standard_value_nM": "7770.0"
+    },
+    {
+      "canonical_smiles": "COc1ccccc1Nc1nc(NCC(O)Cc2ccccc2)nc(N2CCCC2)n1",
+      "inchikey": "YLPUAACXXUUVQP-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL235635",
+      "standard_type": "IC50",
+      "standard_value_nM": "6800.0"
+    },
+    {
+      "canonical_smiles": "COc1ccccc1Nc1nc(NCCO)nc(N2CCC2)n1",
+      "inchikey": "XOSQDTKJROFJAM-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL428551",
+      "standard_type": "IC50",
+      "standard_value_nM": "2310.0"
+    },
+    {
+      "canonical_smiles": "COc1ccccc1Nc1nc(NCCO)nc(N2CCC(F)(F)C2)n1",
+      "inchikey": "BBXZEECKMNPTIO-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL235845",
+      "standard_type": "IC50",
+      "standard_value_nM": "7750.0"
+    },
+    {
+      "canonical_smiles": "COc1ccccc1Nc1nc(NCCO)nc(NCc2ccccc2)n1",
+      "inchikey": "DTQBPPDWCDHMOI-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL235844",
+      "standard_type": "IC50",
+      "standard_value_nM": "18800.0"
+    },
+    {
+      "canonical_smiles": "CCCCNc1nc(NCCO)nc(Nc2ccccc2OC)n1",
+      "inchikey": "DWTQAMUCUCTLIA-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL235416",
+      "standard_type": "IC50",
+      "standard_value_nM": "6100.0"
+    },
+    {
+      "canonical_smiles": "COc1ccc(Cl)cc1Nc1nc(NCCO)nc(N2CCCCC2)n1",
+      "inchikey": "ZMPSLQHVIXWVTO-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL235843",
+      "standard_type": "IC50",
+      "standard_value_nM": "31100.0"
+    },
+    {
+      "canonical_smiles": "COc1ccc(Cl)cc1Nc1nc(NCCO)nc(N2CCOCC2)n1",
+      "inchikey": "PUICQVMUQPJIFY-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL235636",
+      "standard_type": "IC50",
+      "standard_value_nM": "12130.0"
+    },
+    {
+      "canonical_smiles": "OCCNc1nc(Nc2ccccc2Oc2ccccc2)nc(N2CCCC2)n1",
+      "inchikey": "SOJHGFJRAQRFOT-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL236484",
+      "standard_type": "IC50",
+      "standard_value_nM": "21670.0"
+    },
+    {
+      "canonical_smiles": "CCOc1ccccc1Nc1nc(NCCO)nc(N2CCCC2)n1",
+      "inchikey": "BKIZPCXJZRNQDH-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL441134",
+      "standard_type": "IC50",
+      "standard_value_nM": "770.0"
+    },
+    {
+      "canonical_smiles": "OCCNc1nc(Nc2ccccc2O)nc(N2CCCC2)n1",
+      "inchikey": "HPGFONOOSSVFJJ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL236483",
+      "standard_type": "IC50",
+      "standard_value_nM": "2000.0"
+    },
+    {
+      "canonical_smiles": "COc1ccc(Nc2nc(NCCO)nc(N3CCCC3)n2)cc1",
+      "inchikey": "QDGWCTLLQIUYEH-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL396565",
+      "standard_type": "IC50",
+      "standard_value_nM": "8800.0"
+    },
+    {
+      "canonical_smiles": "COc1cccc(Nc2nc(NCCO)nc(N3CCCC3)n2)c1",
+      "inchikey": "ZWMFEPYFXMGRTF-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL236482",
+      "standard_type": "IC50",
+      "standard_value_nM": "8250.0"
+    },
+    {
+      "canonical_smiles": "COc1ccccc1Nc1nc(NCCO)nc(N2CCCC2)n1",
+      "inchikey": "SZSULZUPSWDMKP-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL236276",
+      "standard_type": "IC50",
+      "standard_value_nM": "1080.0"
+    },
+    {
+      "canonical_smiles": "OCCNc1nc(Nc2ccc(Cl)cc2)nc(N2CCCC2)n1",
+      "inchikey": "XDVVBLXWYYYPSQ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL236275",
+      "standard_type": "IC50",
+      "standard_value_nM": "6340.0"
+    },
+    {
+      "canonical_smiles": "OCCNc1nc(Nc2cccc(Cl)c2)nc(N2CCCC2)n1",
+      "inchikey": "YGWBHVPEPQIPHJ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL392251",
+      "standard_type": "IC50",
+      "standard_value_nM": "6690.0"
+    },
+    {
+      "canonical_smiles": "OCCNc1nc(Nc2ccccc2Cl)nc(N2CCCC2)n1",
+      "inchikey": "GQGYXQXENCTJDT-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL236274",
+      "standard_type": "IC50",
+      "standard_value_nM": "28970.0"
+    },
+    {
+      "canonical_smiles": "Cc1ccc(Nc2nc(NCCO)nc(N3CCCC3)n2)cc1",
+      "inchikey": "YLHGSJGDPZGZRM-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL236273",
+      "standard_type": "IC50",
+      "standard_value_nM": "10040.0"
+    },
+    {
+      "canonical_smiles": "Cc1cccc(Nc2nc(NCCO)nc(N3CCCC3)n2)c1",
+      "inchikey": "DSLSXSSYABXXSB-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL236065",
+      "standard_type": "IC50",
+      "standard_value_nM": "6190.0"
+    },
+    {
+      "canonical_smiles": "Cc1ccccc1Nc1nc(NCCO)nc(N2CCCC2)n1",
+      "inchikey": "KKJWZAHKIMVCSB-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL392038",
+      "standard_type": "IC50",
+      "standard_value_nM": "3940.0"
+    },
+    {
+      "canonical_smiles": "COc1ccc(-c2ccccc2)cc1Nc1nc(NCCO)nc(N2CCCC2)n1",
+      "inchikey": "YKXOTVVZUFEPMC-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL237348",
+      "standard_type": "IC50",
+      "standard_value_nM": "2220.0"
+    },
+    {
+      "canonical_smiles": "COc1ccc(C(F)(F)F)cc1Nc1nc(NCCO)nc(N2CCCC2)n1",
+      "inchikey": "QMCHISMLXLNWOA-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL237132",
+      "standard_type": "IC50",
+      "standard_value_nM": "2650.0"
+    },
+    {
+      "canonical_smiles": "COc1ccc(Nc2nc(NCCO)nc(N3CCCC3)n2)c(OC)c1",
+      "inchikey": "BIMNJVGNERQUJO-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL394672",
+      "standard_type": "IC50",
+      "standard_value_nM": "4900.0"
+    },
+    {
+      "canonical_smiles": "COc1ccc(OC)c(Nc2nc(NCCO)nc(N3CCCC3)n2)c1",
+      "inchikey": "BDVNDOKOCNTPFX-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL237131",
+      "standard_type": "IC50",
+      "standard_value_nM": "1530.0"
+    },
+    {
+      "canonical_smiles": "CSc1ccccc1Nc1nc(NCCO)nc(N2CCCC2)n1",
+      "inchikey": "LOVNEHZOSOGCRZ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL394426",
+      "standard_type": "IC50",
+      "standard_value_nM": "2390.0"
+    },
+    {
+      "canonical_smiles": "OCCNc1nc(Nc2ccccc2OC(F)(F)F)nc(N2CCCC2)n1",
+      "inchikey": "DHTBCMKUVOXAGA-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL237130",
+      "standard_type": "IC50",
+      "standard_value_nM": "3340.0"
+    },
+    {
+      "canonical_smiles": "OCCNc1nc(Nc2ccccc2OCc2ccccc2)nc(N2CCCC2)n1",
+      "inchikey": "VXLLFCPIBDPYFW-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL236926",
+      "standard_type": "IC50",
+      "standard_value_nM": "31400.0"
+    },
+    {
+      "canonical_smiles": "CC(C)(C)Oc1ccccc1Nc1nc(NCCO)nc(N2CCCC2)n1",
+      "inchikey": "YLYZGVPSUIZOCY-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL236925",
+      "standard_type": "IC50",
+      "standard_value_nM": "330.0"
+    },
+    {
+      "canonical_smiles": "OCCNc1nc(Nc2ccccc2)nc(N2CCCC2)n1",
+      "inchikey": "NYKSPDHLZGHYMP-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL237562",
+      "standard_type": "IC50",
+      "standard_value_nM": "16470.0"
+    },
+    {
+      "canonical_smiles": "CC(C)(C)Oc1ccc(Cl)cc1Nc1nc(NCCO)nc(N2CCCC2)n1",
+      "inchikey": "SEVHBJITORTPFI-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL237779",
+      "standard_type": "IC50",
+      "standard_value_nM": "1040.0"
+    },
+    {
+      "canonical_smiles": "CC(C)Oc1ccc(Cl)cc1Nc1nc(NCCO)nc(N2CCCC2)n1",
+      "inchikey": "IYWLOUCQMHQNNE-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL237561",
+      "standard_type": "IC50",
+      "standard_value_nM": "3440.0"
+    },
+    {
+      "canonical_smiles": "CCOc1ccc(Cl)cc1Nc1nc(NCCO)nc(N2CCCC2)n1",
+      "inchikey": "QBTRNSWZTVNAIG-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL237560",
+      "standard_type": "IC50",
+      "standard_value_nM": "960.0"
+    },
+    {
+      "canonical_smiles": "OCCNc1nc(Nc2cc(-c3ccccc3)ccc2O)nc(N2CCCC2)n1",
+      "inchikey": "FEQNEXSELHWMTI-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL427852",
+      "standard_type": "IC50",
+      "standard_value_nM": "370.0"
+    },
+    {
+      "canonical_smiles": "OCCNc1nc(Nc2cc(Cl)ccc2O)nc(N2CCCC2)n1",
+      "inchikey": "YVHUOXWQVUSZKG-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL237350",
+      "standard_type": "IC50",
+      "standard_value_nM": "730.0"
+    },
+    {
+      "canonical_smiles": "Cc1cc(N2CCOCC2)nc2ccc(NC(=O)C3CCCCC3)cc12",
+      "inchikey": "BXVNPOBNVRBOOV-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL403714",
+      "standard_type": "IC50",
+      "standard_value_nM": "31.0"
+    },
+    {
+      "canonical_smiles": "OCCNc1nc(Nc2ccc(Cl)cc2)nc(N2CCOCC2)n1",
+      "inchikey": "RLTOZUBSQJGNAU-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL406884",
+      "standard_type": "IC50",
+      "standard_value_nM": "46500.0"
+    },
+    {
+      "canonical_smiles": "Cc1cccc(Nc2nc(NCCO)nc(N3CCOCC3)n2)c1",
+      "inchikey": "HWSDEDHTXCICDP-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL259717",
+      "standard_type": "IC50",
+      "standard_value_nM": "47700.0"
+    },
+    {
+      "canonical_smiles": "O=C(CCc1ccccc1)NC[C@@H]1N[C@H](CO)[C@H](O)[C@@H]1O",
+      "inchikey": "XXVVDFLXGRVOFK-MXYBEHONSA-N",
+      "molecule_chembl_id": "CHEMBL3350088",
+      "standard_type": "Ki",
+      "standard_value_nM": "150.0"
+    },
+    {
+      "canonical_smiles": "O=C(NC[C@H]1N[C@H](CO)[C@H](O)[C@@H]1O)c1cccc2ccccc12",
+      "inchikey": "PTVOZHMLKATFRC-FPCVCCKLSA-N",
+      "molecule_chembl_id": "CHEMBL3350093",
+      "standard_type": "Ki",
+      "standard_value_nM": "550.0"
+    },
+    {
+      "canonical_smiles": "NC[C@H]1N[C@H](CO)[C@H](O)[C@@H]1O",
+      "inchikey": "NJOZFAFEQVQFJI-KAZBKCHUSA-N",
+      "molecule_chembl_id": "CHEMBL3350086",
+      "standard_type": "Ki",
+      "standard_value_nM": "25.1"
+    },
+    {
+      "canonical_smiles": "O=S(=O)(NC[C@H]1N[C@H](CO)[C@H](O)[C@@H]1O)c1cccc2ccccc12",
+      "inchikey": "FYXOYENTWNJLGI-XOUADPBQSA-N",
+      "molecule_chembl_id": "CHEMBL3350089",
+      "standard_type": "Ki",
+      "standard_value_nM": "100.0"
+    },
+    {
+      "canonical_smiles": "CCN(CC)c1ccc2cc(C(=O)NC[C@H]3N[C@H](CO)[C@H](O)[C@@H]3O)c(=O)oc2c1",
+      "inchikey": "IITRDZNECDODIZ-AHCXZYCDSA-N",
+      "molecule_chembl_id": "CHEMBL3350092",
+      "standard_type": "Ki",
+      "standard_value_nM": "1.2"
+    },
+    {
+      "canonical_smiles": "OC[C@H]1N[C@H](CO)[C@@H](O)[C@H]1O",
+      "inchikey": "PFYHYHZGDNWFIF-KAZBKCHUSA-N",
+      "molecule_chembl_id": "CHEMBL469844",
+      "standard_type": "Ki",
+      "standard_value_nM": "200.0"
+    },
+    {
+      "canonical_smiles": "CCCCCCCCCCCC(=O)NC[C@H]1N[C@H](CO)[C@H](O)[C@@H]1O",
+      "inchikey": "DTRSDZHNDHKQMW-AHCXZYCDSA-N",
+      "molecule_chembl_id": "CHEMBL3350087",
+      "standard_type": "Ki",
+      "standard_value_nM": "100.0"
+    },
+    {
+      "canonical_smiles": "O[C@H]1[C@H](O)[C@@H](O)CNC[C@@H]1O",
+      "inchikey": "MRFFNLOQLBWKPJ-UNTFVMJOSA-N",
+      "molecule_chembl_id": "CHEMBL13922",
+      "standard_type": "Ki",
+      "standard_value_nM": "12800.0"
+    },
+    {
+      "canonical_smiles": "O[C@H]1[C@H](O)[C@H](O)CNC[C@H]1O",
+      "inchikey": "MRFFNLOQLBWKPJ-KVTDHHQDSA-N",
+      "molecule_chembl_id": "CHEMBL13924",
+      "standard_type": "Ki",
+      "standard_value_nM": null
+    },
+    {
+      "canonical_smiles": "C[C@H]1OC[C@H](O)[C@@H](O)[C@H]1O",
+      "inchikey": "KBVSUNBCTPQWJL-DPYQTVNSSA-N",
+      "molecule_chembl_id": "CHEMBL346964",
+      "standard_type": "Ki",
+      "standard_value_nM": "42000000.0"
+    },
+    {
+      "canonical_smiles": "CN(C)c1cccc2c(S(=O)(=O)NC[C@H]3N[C@H](CO)[C@H](O)[C@@H]3O)cccc12",
+      "inchikey": "YQDDYECBODRLCI-DTDBQYNISA-N",
+      "molecule_chembl_id": "CHEMBL3349996",
+      "standard_type": "Ki",
+      "standard_value_nM": "2.4"
+    },
+    {
+      "canonical_smiles": "CN(C)c1cccc2c(S(=O)(=O)NCCO)cccc12",
+      "inchikey": "OLNUFXNRCJFBMZ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL27943",
+      "standard_type": "Ki",
+      "standard_value_nM": "500.0"
+    },
+    {
+      "canonical_smiles": "CN(C)c1cccc2c(S(=O)(=O)NCCCCCC(=O)NC[C@H]3N[C@H](CO)[C@H](O)[C@@H]3O)cccc12",
+      "inchikey": "BPGCXGNVVKXISM-XUFREYRYSA-N",
+      "molecule_chembl_id": "CHEMBL3349997",
+      "standard_type": "Ki",
+      "standard_value_nM": "2.1"
+    },
+    {
+      "canonical_smiles": "O[C@H]1[C@H](O)[C@@H](CF)NC[C@@H]1O",
+      "inchikey": "GRCJBMPQQMMCPE-JGWLITMVSA-N",
+      "molecule_chembl_id": "CHEMBL111326",
+      "standard_type": "Ki",
+      "standard_value_nM": "380000.0"
+    },
+    {
+      "canonical_smiles": "C[C@H]1NC[C@H](O)[C@@H](O)[C@@H]1O",
+      "inchikey": "VYOCYWDJTQRZLC-JGWLITMVSA-N",
+      "molecule_chembl_id": "CHEMBL324632",
+      "standard_type": "Ki",
+      "standard_value_nM": "780000.0"
+    },
+    {
+      "canonical_smiles": "CCC(O)[C@H]1NC[C@H](O)[C@@H](O)[C@@H]1O",
+      "inchikey": "BBVGWVBGOXTUDE-XUQKIGAKSA-N",
+      "molecule_chembl_id": "CHEMBL108656",
+      "standard_type": "Ki",
+      "standard_value_nM": "42000.0"
+    },
+    {
+      "canonical_smiles": "OC1CCN2C[C@H](O)[C@@H](O)[C@H](O)C12",
+      "inchikey": "JDVVGAQPNNXQDW-SHIRPBDBSA-N",
+      "molecule_chembl_id": "CHEMBL421040",
+      "standard_type": "Ki",
+      "standard_value_nM": "900.0"
+    },
+    {
+      "canonical_smiles": "OC[C@@H]1CNC[C@@H](O)[C@@H]1O",
+      "inchikey": "QPYJXFZUIJOGNX-KVQBGUIXSA-N",
+      "molecule_chembl_id": "CHEMBL1818432",
+      "standard_type": "Ki",
+      "standard_value_nM": "110.0"
+    },
+    {
+      "canonical_smiles": "C[C@@H]1NC[C@@H](CO)[C@@H](O)[C@@H]1O",
+      "inchikey": "NZPKJUPKMZLFQP-VWDOSNQTSA-N",
+      "molecule_chembl_id": "CHEMBL3350914",
+      "standard_type": "Ki",
+      "standard_value_nM": "2100.0"
+    },
+    {
+      "canonical_smiles": "OC[C@@H]1CN[C@@H](CO)[C@@H](O)[C@@H]1O",
+      "inchikey": "QOCWZLBXKJTSDM-VWDOSNQTSA-N",
+      "molecule_chembl_id": "CHEMBL3350915",
+      "standard_type": "Ki",
+      "standard_value_nM": "66000.0"
+    },
+    {
+      "canonical_smiles": "CO[C@@H]1O[C@@H](CO)[C@@H](Oc2cccnc2S[C@H]2[C@H](O)[C@H](O)[C@H](OC)O[C@H]2CO)[C@H](O)[C@@H]1O",
+      "inchikey": "HROKSROBZYCPMH-QJSXMGQDSA-N",
+      "molecule_chembl_id": "CHEMBL2303777",
+      "standard_type": "Ki",
+      "standard_value_nM": "5500000.0"
+    },
+    {
+      "canonical_smiles": "COC1OC(CO)C(Sc2ncccc2O)C(O)C1O",
+      "inchikey": "WXFTVOSJVZFZEV-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL165565",
+      "standard_type": "Ki",
+      "standard_value_nM": "800000.0"
+    },
+    {
+      "canonical_smiles": "COC1OC(CO)C(Sc2nc(CN(C)C)ccc2O)C(O)C1O",
+      "inchikey": "VGGJSXAGNQPFGC-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL164849",
+      "standard_type": "Ki",
+      "standard_value_nM": "20000000.0"
+    },
+    {
+      "canonical_smiles": "COC1OC(CO)C(Sc2nc(CO)ccc2O)C(O)C1O",
+      "inchikey": "VQVMRFOLWDGUTA-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL164780",
+      "standard_type": "Ki",
+      "standard_value_nM": "4000000.0"
+    },
+    {
+      "canonical_smiles": "COC1OC(CO)C(Sc2nc(C)ccc2O)C(O)C1O",
+      "inchikey": "OKIMKIWJSJNMRK-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL348752",
+      "standard_type": "Ki",
+      "standard_value_nM": "4500000.0"
+    },
+    {
+      "canonical_smiles": "COC1OC(CO)C(Sc2ccccn2)C(O)C1O",
+      "inchikey": "YCATXUWYPZPSFW-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL165680",
+      "standard_type": "Ki",
+      "standard_value_nM": "8000000.0"
+    },
+    {
+      "canonical_smiles": "O=C(Nc1ccccc1)O/N=C1\\OC(CO)C(O)C(O)C1O",
+      "inchikey": "GPIOBIZYEXDBSE-QINSGFPZSA-N",
+      "molecule_chembl_id": "CHEMBL62552",
+      "standard_type": "Ki",
+      "standard_value_nM": "2500.0"
+    },
+    {
+      "canonical_smiles": "O=C1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O",
+      "inchikey": "PHOQVHQSTUBQQK-SQOUGZDYSA-N",
+      "molecule_chembl_id": "CHEMBL1200829",
+      "standard_type": "Ki",
+      "standard_value_nM": "30000.0"
+    },
+    {
+      "canonical_smiles": "C=CCNc1nc(NCCO)nc(N2CCCC2)n1",
+      "inchikey": "XPCGTGLUYKYDKX-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL259147",
+      "standard_type": "Ki",
+      "standard_value_nM": null
+    },
+    {
+      "canonical_smiles": "O=C(NCc1ccccc1)c1ccc(NS(=O)(=O)c2ccccc2)cc1",
+      "inchikey": "VOKGLVVIZQMQNF-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL259848",
+      "standard_type": "Ki",
+      "standard_value_nM": "50600.0"
+    },
+    {
+      "canonical_smiles": "O=C(Nc1ccccc1)c1ccc(NS(=O)(=O)c2ccccc2)cc1",
+      "inchikey": "IGYOTQOUZCVQGH-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL264146",
+      "standard_type": "Ki",
+      "standard_value_nM": "13400.0"
+    },
+    {
+      "canonical_smiles": "CN(c1ccc(C(=O)Nc2cccs2)cc1)S(=O)(=O)c1ccccc1",
+      "inchikey": "ZGFQBZJNUOODAM-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL264148",
+      "standard_type": "Ki",
+      "standard_value_nM": "23400.0"
+    },
+    {
+      "canonical_smiles": "O=C(Nc1cccs1)c1ccc(NS(=O)(=O)c2ccc(Cl)cc2)cc1",
+      "inchikey": "UFVKRSFIZOEYGJ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL264147",
+      "standard_type": "Ki",
+      "standard_value_nM": "556.0"
+    },
+    {
+      "canonical_smiles": "Cc1cc(NC(=O)c2ccc(N(C)S(=O)(=O)c3ccccc3)cc2)no1",
+      "inchikey": "RBQWPZZOSRJEKA-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL405616",
+      "standard_type": "Ki",
+      "standard_value_nM": "19200.0"
+    },
+    {
+      "canonical_smiles": "CCc1nnc(NC(=O)c2ccc(N(C)S(=O)(=O)c3ccccc3)cc2)s1",
+      "inchikey": "MPDJPMXCUKNYCN-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL262347",
+      "standard_type": "Ki",
+      "standard_value_nM": "8440.0"
+    },
+    {
+      "canonical_smiles": "CCCCNC(=O)c1ccc(NS(=O)(=O)c2ccccc2)cc1",
+      "inchikey": "KAKHSUSGOXHWSK-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL402477",
+      "standard_type": "Ki",
+      "standard_value_nM": "7150.0"
+    },
+    {
+      "canonical_smiles": "Cc1ccc(S(=O)(=O)Nc2ccc(C(=O)Nc3cc(C)on3)cc2)cc1",
+      "inchikey": "NPAUELDNSYIBKW-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL260582",
+      "standard_type": "Ki",
+      "standard_value_nM": "102.0"
+    },
+    {
+      "canonical_smiles": "CCc1nnc(NC(=O)c2ccc(NS(=O)(=O)c3ccccc3)cc2)s1",
+      "inchikey": "YMGXUJCEBOCIIT-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL406121",
+      "standard_type": "Ki",
+      "standard_value_nM": "52.0"
+    },
+    {
+      "canonical_smiles": "Cc1cc(Nc2cccc(Cl)c2)nc2ccc(NC(=O)C3CCC(C)CC3)cc12",
+      "inchikey": "MVXXUSSYNJCXBF-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL448107",
+      "standard_type": "Ki",
+      "standard_value_nM": "122000.0"
+    },
+    {
+      "canonical_smiles": "Cc1cc(N2CCN(c3ncccn3)CC2)nc2ccc(NC(=O)C3CCC(C)CC3)cc12",
+      "inchikey": "GDSJFNUFUQXAIP-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL259330",
+      "standard_type": "Ki",
+      "standard_value_nM": "975.0"
+    },
+    {
+      "canonical_smiles": "CCN(CC)c1cc(C)c2cc(NC(=O)C3CCC(C)CC3)ccc2n1",
+      "inchikey": "PHNMAUWYEMWSDZ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL258515",
+      "standard_type": "Ki",
+      "standard_value_nM": "514.0"
+    },
+    {
+      "canonical_smiles": "Cc1cc(N2CCCCC2)nc2ccc(NC(=O)C3CCC(C)CC3)cc12",
+      "inchikey": "RPWUBFVSFLXRCB-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL260290",
+      "standard_type": "Ki",
+      "standard_value_nM": "184.0"
+    },
+    {
+      "canonical_smiles": "Cc1cc(N2CCC(C)CC2)nc2ccc(NC(=O)C3CCC(C)CC3)cc12",
+      "inchikey": "LPXVCPVAKUZWGD-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL406704",
+      "standard_type": "Ki",
+      "standard_value_nM": "120.0"
+    },
+    {
+      "canonical_smiles": "Cc1cc(N2CCOCC2)nc2ccc(NC(=O)C3CC3)cc12",
+      "inchikey": "PGJIKOYRDPOIMG-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL260291",
+      "standard_type": "Ki",
+      "standard_value_nM": "121.0"
+    },
+    {
+      "canonical_smiles": "CCCC1CCC(C(=O)Nc2ccc3nc(N4CCOCC4)cc(C)c3c2)CC1",
+      "inchikey": "OUDZANWEQJRFFQ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL259854",
+      "standard_type": "Ki",
+      "standard_value_nM": "55.0"
+    },
+    {
+      "canonical_smiles": "Cc1cc(N2CCOCC2)nc2ccc(NC(=O)C3CCC(C)CC3)cc12",
+      "inchikey": "COHPEUUUDGXEPG-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL259853",
+      "standard_type": "Ki",
+      "standard_value_nM": "56.0"
+    },
+    {
+      "canonical_smiles": "Nc1nc(NO)nc(N2CCCC2)n1",
+      "inchikey": "CRQHGAAKTYSZBM-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL261133",
+      "standard_type": "Ki",
+      "standard_value_nM": null
+    },
+    {
+      "canonical_smiles": "CCCCCCCCC[C@H]1NC[C@@H](O)[C@H](O)[C@H]1O",
+      "inchikey": "WVYPOMDXOXCTJU-MQYQWHSLSA-N",
+      "molecule_chembl_id": "CHEMBL1091214",
+      "standard_type": "Ki",
+      "standard_value_nM": "2.2"
+    },
+    {
+      "canonical_smiles": "CCCCCCn1cc(CCCN[C@H]2[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O)nn1",
+      "inchikey": "SPFGFLKJRLUZKI-ZDVFKUJDSA-N",
+      "molecule_chembl_id": "CHEMBL1085859",
+      "standard_type": "Ki",
+      "standard_value_nM": null
+    },
+    {
+      "canonical_smiles": "CCCCCCCCCn1cc(CCN[C@H]2[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O)nn1",
+      "inchikey": "GJHJPNQJJDDGMK-OXHPVDPFSA-N",
+      "molecule_chembl_id": "CHEMBL1085632",
+      "standard_type": "Ki",
+      "standard_value_nM": null
+    },
+    {
+      "canonical_smiles": "CCCCCCCCn1cc(CCN[C@H]2[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O)nn1",
+      "inchikey": "DDVJOAOFJIEZRH-WKTMMLQWSA-N",
+      "molecule_chembl_id": "CHEMBL1085631",
+      "standard_type": "Ki",
+      "standard_value_nM": null
+    },
+    {
+      "canonical_smiles": "CCCCn1cc(CN[C@H]2[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O)nn1",
+      "inchikey": "NQRJFRVZMYWOAY-XESFAPMISA-N",
+      "molecule_chembl_id": "CHEMBL1085391",
+      "standard_type": "Ki",
+      "standard_value_nM": null
+    },
+    {
+      "canonical_smiles": "CCCCCCCCCCCn1cc(CCN[C@H]2[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O)nn1",
+      "inchikey": "HDMAMPJZZMETIV-XLGNRPJKSA-N",
+      "molecule_chembl_id": "CHEMBL1085633",
+      "standard_type": "Ki",
+      "standard_value_nM": "20200.0"
+    },
+    {
+      "canonical_smiles": "CCCCCCCCn1cc(CCCN[C@H]2[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O)nn1",
+      "inchikey": "WNRYFPGBHSMMSQ-OXHPVDPFSA-N",
+      "molecule_chembl_id": "CHEMBL1085130",
+      "standard_type": "Ki",
+      "standard_value_nM": "19900.0"
+    },
+    {
+      "canonical_smiles": "O[C@@H]1[C@@H](O)[C@H](O)[C@@H](NCc2cn(CCc3ccccc3)nn2)[C@H](O)[C@H]1O",
+      "inchikey": "YAYXNORBGXQXFG-ZDVFKUJDSA-N",
+      "molecule_chembl_id": "CHEMBL1082491",
+      "standard_type": "Ki",
+      "standard_value_nM": "19100.0"
+    },
+    {
+      "canonical_smiles": "CCCCCCCCCCn1cc(CCCN[C@H]2[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O)nn1",
+      "inchikey": "WESSLVVPBLSCJX-XLGNRPJKSA-N",
+      "molecule_chembl_id": "CHEMBL1083794",
+      "standard_type": "Ki",
+      "standard_value_nM": "7600.0"
+    },
+    {
+      "canonical_smiles": "CCCOCCCCCCn1cc(CN[C@H]2[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O)nn1",
+      "inchikey": "FLUOEQUIGPEGGG-WKTMMLQWSA-N",
+      "molecule_chembl_id": "CHEMBL1086533",
+      "standard_type": "Ki",
+      "standard_value_nM": "2400.0"
+    },
+    {
+      "canonical_smiles": "CCCCCCCCn1cc(CN[C@H]2[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O)nn1",
+      "inchikey": "GOWXONIFDQHALJ-ZDVFKUJDSA-N",
+      "molecule_chembl_id": "CHEMBL1085392",
+      "standard_type": "Ki",
+      "standard_value_nM": "1800.0"
+    },
+    {
+      "canonical_smiles": "CCCCCCCCCn1cc(CN[C@H]2[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O)nn1",
+      "inchikey": "HXLITFAGQOAVKE-WKTMMLQWSA-N",
+      "molecule_chembl_id": "CHEMBL1085393",
+      "standard_type": "Ki",
+      "standard_value_nM": "330.0"
+    },
+    {
+      "canonical_smiles": "CCCCCCCCCN1C[C@H](O)[C@@H](O)[C@H](O)[C@H]1CO",
+      "inchikey": "FTSCEGKYKXESFF-LXTVHRRPSA-N",
+      "molecule_chembl_id": "CHEMBL408500",
+      "standard_type": "Ki",
+      "standard_value_nM": "300.0"
+    },
+    {
+      "canonical_smiles": "CCCCCCCCCCN[C@H]1[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@@H]1O",
+      "inchikey": "VRJPTDKBAXVMJT-KUNQJQEJSA-N",
+      "molecule_chembl_id": "CHEMBL1083795",
+      "standard_type": "Ki",
+      "standard_value_nM": "300.0"
+    },
+    {
+      "canonical_smiles": "CCCCCCCCCCn1cc(CN[C@H]2[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O)nn1",
+      "inchikey": "DCJWZIGHKBTFDW-OXHPVDPFSA-N",
+      "molecule_chembl_id": "CHEMBL1082596",
+      "standard_type": "Ki",
+      "standard_value_nM": "90.0"
+    },
+    {
+      "canonical_smiles": "CCCCCCCCCCCCCCn1cc(CN[C@H]2[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O)nn1",
+      "inchikey": "NQJWAXBXRCRIRR-FPDSAVIVSA-N",
+      "molecule_chembl_id": "CHEMBL1086532",
+      "standard_type": "Ki",
+      "standard_value_nM": "80.0"
+    },
+    {
+      "canonical_smiles": "CCCCCCCCCCCCn1cc(CN[C@H]2[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O)nn1",
+      "inchikey": "BNEBWGRZFSZRAG-XLGNRPJKSA-N",
+      "molecule_chembl_id": "CHEMBL1084109",
+      "standard_type": "Ki",
+      "standard_value_nM": "60.0"
+    },
+    {
+      "canonical_smiles": "O[C@@H]1[C@@H](O)[C@H](O)[C@@H](NCc2cn(Cc3cc(OCc4ccccc4)cc(OCc4ccccc4)c3)nn2)[C@H](O)[C@H]1O",
+      "inchikey": "OIFZDLBPIABAJR-YCHSXSCJSA-N",
+      "molecule_chembl_id": "CHEMBL1766350",
+      "standard_type": "Ki",
+      "standard_value_nM": "50.0"
+    },
+    {
+      "canonical_smiles": "O[C@@H]1[C@@H](O)[C@H](O)[C@@H](NCc2cn(CCC(c3ccccc3)c3ccccc3)nn2)[C@H](O)[C@H]1O",
+      "inchikey": "HADXDSKDVGEUKQ-QJJHVYBSSA-N",
+      "molecule_chembl_id": "CHEMBL1766470",
+      "standard_type": "Ki",
+      "standard_value_nM": "770.0"
+    },
+    {
+      "canonical_smiles": "O[C@@H]1[C@@H](O)[C@H](O)[C@@H](NCc2cn(CC34CC5CC(CC(C5)C3)C4)nn2)[C@H](O)[C@H]1O",
+      "inchikey": "WUOWYKPGZRQBCX-ULOZQBBYSA-N",
+      "molecule_chembl_id": "CHEMBL1766473",
+      "standard_type": "Ki",
+      "standard_value_nM": "1050.0"
+    },
+    {
+      "canonical_smiles": "O[C@@H]1[C@@H](O)[C@H](O)[C@@H](NCc2cn(CCCCC3CCCCC3)nn2)[C@H](O)[C@H]1O",
+      "inchikey": "SCLOQUUDNGPMRM-OXHPVDPFSA-N",
+      "molecule_chembl_id": "CHEMBL1766474",
+      "standard_type": "Ki",
+      "standard_value_nM": "290.0"
+    },
+    {
+      "canonical_smiles": "CCCCCCCCCCCn1cc(CN[C@H]2[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O)nn1",
+      "inchikey": "YKRCVGFYAOXFRY-VYEXIYEWSA-N",
+      "molecule_chembl_id": "CHEMBL1766482",
+      "standard_type": "Ki",
+      "standard_value_nM": "50.0"
+    },
+    {
+      "canonical_smiles": "OCCCCCCCCCCn1cc(CN[C@H]2[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@@H]2O)nn1",
+      "inchikey": "JZEYDOMKWQQKCY-OXHPVDPFSA-N",
+      "molecule_chembl_id": "CHEMBL1766489",
+      "standard_type": "Ki",
+      "standard_value_nM": "890.0"
+    },
+    {
+      "canonical_smiles": "OCCN1CCOCC1",
+      "inchikey": "KKFDCBRMNNSAAW-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1821739",
+      "standard_type": "Ki",
+      "standard_value_nM": "620000.0"
+    },
+    {
+      "canonical_smiles": "OCCC(O)CN1CCOCC1",
+      "inchikey": "CFOHHMITBKLUEM-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1822915",
+      "standard_type": "Ki",
+      "standard_value_nM": "640000.0"
+    },
+    {
+      "canonical_smiles": "CCCCCCCCCO[C@@H]1[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@@H]1OCCCCCCCCC",
+      "inchikey": "FKYONDAKOXLCSE-WQRAYAPSSA-N",
+      "molecule_chembl_id": "CHEMBL2012659",
+      "standard_type": "Ki",
+      "standard_value_nM": null
+    },
+    {
+      "canonical_smiles": "N[C@]12NC(=O)N[C@H]1[C@H](O)[C@@H](O)[C@H](O)[C@H]2O",
+      "inchikey": "QSJOCUZQHBBNGJ-NVKKRIHQSA-N",
+      "molecule_chembl_id": "CHEMBL2012658",
+      "standard_type": "Ki",
+      "standard_value_nM": null
+    },
+    {
+      "canonical_smiles": "Cl.Cl.N[C@@H]1[C@H](N)[C@H](O)[C@@H](O)[C@H](O)[C@H]1O",
+      "inchikey": "QNLBUAOHFZRCKU-WMVHNKDRSA-N",
+      "molecule_chembl_id": "CHEMBL3216992",
+      "standard_type": "Ki",
+      "standard_value_nM": null
+    },
+    {
+      "canonical_smiles": "CCCCCCCCCN1C(=O)N(CCCCCCCCC)[C@H]2[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@H]21",
+      "inchikey": "VMWMAUABGMKKID-JGQJCFNXSA-N",
+      "molecule_chembl_id": "CHEMBL2012656",
+      "standard_type": "Ki",
+      "standard_value_nM": "700.0"
+    },
+    {
+      "canonical_smiles": "CCCCCCCCCN[C@@H]1[C@H](O)[C@@H](O)[C@H](O)[C@@H](O)[C@@H]1NCCCCCCCCC.Cl.Cl",
+      "inchikey": "VPYGDXYSDSDCCM-OPUMXUIRSA-N",
+      "molecule_chembl_id": "CHEMBL3216319",
+      "standard_type": "Ki",
+      "standard_value_nM": "26.0"
+    },
+    {
+      "canonical_smiles": "CCCCCCCCCN[C@@H]1[C@H](N)[C@H](O)[C@@H](O)[C@H](O)[C@H]1O.Cl.Cl",
+      "inchikey": "OKCXWJYVJDMPCV-XSFYTGLUSA-N",
+      "molecule_chembl_id": "CHEMBL3216774",
+      "standard_type": "Ki",
+      "standard_value_nM": "170.0"
+    },
+    {
+      "canonical_smiles": "Cl.O=C(CCCSCC[C@H]1NC[C@@H](O)[C@H](O)[C@H]1O)N1CCOCC1",
+      "inchikey": "QQKLSCBOOYIXHK-VBNDCXHJSA-N",
+      "molecule_chembl_id": "CHEMBL2029785",
+      "standard_type": "Ki",
+      "standard_value_nM": "450.0"
+    },
+    {
+      "canonical_smiles": "CCN(CC)C(=O)CCCSCC[C@H]1NC[C@@H](O)[C@H](O)[C@H]1O.Cl",
+      "inchikey": "SYWYNXJDQFZRAD-VBNDCXHJSA-N",
+      "molecule_chembl_id": "CHEMBL2029784",
+      "standard_type": "Ki",
+      "standard_value_nM": "250.0"
+    },
+    {
+      "canonical_smiles": "Cl.O=C(CSCC[C@H]1NC[C@@H](O)[C@H](O)[C@H]1O)NCc1ccccc1",
+      "inchikey": "CLMGBDMDYBCQIK-RQDLBJDXSA-N",
+      "molecule_chembl_id": "CHEMBL2029783",
+      "standard_type": "Ki",
+      "standard_value_nM": "30.0"
+    },
+    {
+      "canonical_smiles": "Cl.O=C(NCCSCC[C@H]1NC[C@@H](O)[C@H](O)[C@H]1O)Nc1ccccc1",
+      "inchikey": "NKCIBTATGWQPGQ-JMOBQWKXSA-N",
+      "molecule_chembl_id": "CHEMBL2029782",
+      "standard_type": "Ki",
+      "standard_value_nM": "12.0"
+    },
+    {
+      "canonical_smiles": "CCCC(=O)NCCSCC[C@H]1NC[C@@H](O)[C@H](O)[C@H]1O.Cl",
+      "inchikey": "TVXYTQZXXWMMGF-DJDZEJAQSA-N",
+      "molecule_chembl_id": "CHEMBL2029781",
+      "standard_type": "Ki",
+      "standard_value_nM": "200.0"
+    },
+    {
+      "canonical_smiles": "CCOc1ccccc1-n1c(SCC(N)=O)nnc1-c1ccc(O)cc1",
+      "inchikey": "NVWVYZVBCXOXMA-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1564654",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CC(C)(C)NC(=O)CSc1nncn1NCc1ccccc1",
+      "inchikey": "HTYMZKCBFICSDS-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1379217",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CCN(CC)S(=O)(=O)c1ccc(NC(=O)CN(c2cccc(F)c2)S(C)(=O)=O)cc1",
+      "inchikey": "NXUPZMKZPIKYFD-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1409146",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "Cc1ccn2cc(C(=O)Nc3ccccc3N3CCOCC3)nc2c1",
+      "inchikey": "OYNLSGVTEPQTEY-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1448445",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "Cc1ccnc(Nc2nc(-c3c(C)nc4sccn34)cs2)c1",
+      "inchikey": "IFAWIELOCTZGNZ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL597035",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "COc1cccc(-c2cc(C(F)(F)F)nc(NCc3ccco3)n2)c1",
+      "inchikey": "HFTRAKLGQHUFCD-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1369911",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CCOC(=O)C1CCN(C(=O)c2ccc(NC(=O)C3CCCO3)cc2)CC1",
+      "inchikey": "XHTRLCPNADNBMI-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1379887",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CC(C)CCn1nnnc1C(c1ccccc1)N1CCC(C(N)=O)CC1",
+      "inchikey": "GNLIJWXOLAWIKS-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1497841",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "CC(C)CC(c1nnnn1CC1CCCO1)N1CCN(C2CCCC2)CC1.Cl",
+      "inchikey": "SPCPHKWKHNJSJY-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1299993",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CCOC(=O)c1oc2c(C)c(O)ccc2c(=O)c1-c1nncn1-c1ccccc1",
+      "inchikey": "CMKBGPWAWMYNPK-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1419727",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CC1=C(C(N)=O)C(c2cccs2)n2nc(-c3cccc(C)c3)nc2N1",
+      "inchikey": "ZJASTOMMPNKWAR-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1448857",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CN(C)c1ccc(-c2nc3ccccc3n2C)cc1",
+      "inchikey": "UPHHTAKTKIWBHH-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1576166",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CCCCN(C)C(=O)CCCCn1c(=O)[nH]c2cc(OCC)c(OCC)cc2c1=O",
+      "inchikey": "YRSQJPGULPLBJK-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1380435",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "COC(=O)CN1CCN(C(=O)c2ccc(F)cc2)c2ccccc2C1",
+      "inchikey": "AKAHDSWAKABNAX-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1458895",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "COCc1nnc(NC(=O)c2ccc(S(=O)(=O)N(C)C3CCCCC3)cc2)o1",
+      "inchikey": "XJSRTQUZHVMKGP-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1595098",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "COc1ccc(S(=O)(=O)N(CC(=O)NCC2CCCO2)c2ccccc2)cc1OC",
+      "inchikey": "FUKOMMHZEZJDOZ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1330547",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "O=C(O)c1ccc2c(c1)C(c1ccccc1)OC2=O",
+      "inchikey": "LDNVHPNRWHQLFG-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1300877",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "CC(C)(C)NC(=O)CSc1nnc(-c2ccco2)n1Cc1ccco1",
+      "inchikey": "TVPPOVOXHDIISQ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1371090",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CC(=O)Nc1cccc(NC(=O)C2CCCN2C(=O)Nc2ccc(C)cc2)c1",
+      "inchikey": "VARDJHYZPHXUPT-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1595397",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "O=C(NCCCn1ccnc1)Nc1ccc(Cl)cc1",
+      "inchikey": "SNQYQRBZLIAPFA-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1331489",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "O=C(NCc1ccco1)c1ccc(S(=O)(=O)NCC2CCCO2)cc1",
+      "inchikey": "MCSIIFVISAGUFS-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1576895",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "Cc1nc(SCC(=O)Nc2ccc3c(c2)OCCO3)c2oc3ccccc3c2n1",
+      "inchikey": "FQBQPWNRPZORNL-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1420689",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CCOC(=O)CN1C(=O)CSc2ccccc21",
+      "inchikey": "SVCWFHUVHSQFAD-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1556904",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "CCOc1ccc(S(=O)(=O)NCC2CCCO2)c2cccnc12",
+      "inchikey": "HCPHVOHKWUYTAO-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1606186",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "COc1ccc(OC)c(Nc2nc(-c3sc(N)nc3C)cs2)c1",
+      "inchikey": "HRKHVNBKAKFINO-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1478742",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "Cc1ccccc1OCC(=O)N(Cc1cccs1)C1CCS(=O)(=O)C1",
+      "inchikey": "QBMMXPBKICXZMV-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1420972",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CCOC(=O)COc1ccc(-c2nnc(-c3ccccc3)o2)cc1",
+      "inchikey": "BZAQOWWLZDSWSH-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1538469",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "Cc1ccc(C)c(N(C)S(=O)(=O)c2cccc3nsnc23)c1",
+      "inchikey": "PLEKKJCSEZQOQM-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1439424",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "COC(=O)c1cn(NC(=O)c2ccncc2)c(=O)c2ccccc12",
+      "inchikey": "HWFOIJNQCSTWFJ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1439592",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "Cc1ccc(N2C(=O)Nc3ccc(Br)cc3C2(O)C(=O)NCCCN(C)C)cc1C",
+      "inchikey": "UNVZFPAVCQIWCI-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1499531",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CC1=C(C(=O)Nc2cccnc2)C(c2ccncc2)n2nnnc2N1",
+      "inchikey": "MVDHIDVDMAXJRY-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1301708",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CCC(C)n1cnc2c(c1=O)c1nc3ccccc3nc1n2Cc1ccc2c(c1)OCO2",
+      "inchikey": "QXTXPYIICNLTBY-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1421242",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "N#CCc1ccc(NC(=O)Nc2cccc(Cl)c2)cc1",
+      "inchikey": "FWYABNDIBQSDPB-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1411680",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "COc1ccc2c(c1)-c1ccccc1S(=O)(=O)N2C(C)=O",
+      "inchikey": "QWHQYEJDFKFBFC-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1301957",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CC(C)n1c(S)nc2c1c(=O)[nH]c(=O)n2C",
+      "inchikey": "BIPXEDYGKRHJHF-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1479059",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CC1(C)CC(=O)N(CC(=O)O)c2ccccc2S1",
+      "inchikey": "AKBNVAXNPUUJJF-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1499821",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "O=C(NCCCN1CCCC1=O)c1ccc2c(=O)n(Cc3ccco3)c(=S)[nH]c2c1",
+      "inchikey": "DVGXHXCVIQKHOH-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1421687",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "O=C(CSc1ncnc2c1oc1ccccc12)Nc1cccc(F)c1",
+      "inchikey": "RJJVVEZXWHAYPD-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1568508",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "CCN(CC)CCCNC(=O)c1cc(-c2cccc(Cl)c2)on1",
+      "inchikey": "RAOGOTKLNJUKFF-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1596295",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "Cc1ccc(C(C(=O)NC2CCCCC2)N2CCCC2)cc1",
+      "inchikey": "IWLNQHMTSAKSQU-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1440080",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CC(=O)c1ccc2c(c1)Nc1ccccc1S2",
+      "inchikey": "JWGBOHJGWOPYCL-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL407734",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "O=S(=O)(NCc1csc(-c2cccnc2)n1)c1ccc2c(c1)OCCO2",
+      "inchikey": "DNFASSXKWVVUKK-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1557909",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "COc1ccc(CNC(=O)CCCNS(=O)(=O)c2cccc3nonc23)cc1",
+      "inchikey": "IQDOVHXGXXVXLW-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1479531",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "COC(=O)c1sc(NC(=O)c2csc3c2CCCC3)nc1C",
+      "inchikey": "OILVDCAEQZNVRB-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1302741",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "COC(=O)c1cn(C(=O)c2cccs2)c2ccccc12",
+      "inchikey": "MUEWTXJMZDEHDX-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1491369",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CCN(CC)c1nc2cc(OC)ccc2cc1C#N",
+      "inchikey": "MZVWXJBRVLHBPD-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1440473",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "Nc1nonc1-c1noc(CCCCCN2C(=O)c3ccccc3C2=O)n1",
+      "inchikey": "YVJQRFCHXFATAO-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1343333",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "CCOc1ccccc1CNS(=O)(=O)c1ccc2nc(O)sc2c1",
+      "inchikey": "SHMPGIRVFRFQBK-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1608983",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "FC(F)(F)c1ccc(N2CCOCC2)c(Nc2nc3ccccc3n3cnnc23)c1",
+      "inchikey": "XJFJINZMGHGLPK-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1374260",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "O=C(O)c1cccnc1SCCc1ccccc1",
+      "inchikey": "UZERZZRWECLIKE-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1374135",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "Cc1cc(NS(=O)(=O)c2ccc(NC(=O)CCN3C(=O)c4ccccc4C3=O)cc2)no1",
+      "inchikey": "LIQPVKLDLTXVJS-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1330356",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CCCc1cc(O)nc(SCC(=O)CSc2nc(O)cc(CCC)n2)n1",
+      "inchikey": "RAFHALUWXUJNGM-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1492130",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "Cc1c(Cl)cccc1N(CC(=O)O)S(C)(=O)=O",
+      "inchikey": "GVGVHTCXGXVEFM-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1597212",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CC(C)OC(=O)CSc1nnc(-c2cccnc2)n1N",
+      "inchikey": "WHSZCOMPIJHMGX-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1480314",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "O=S(=O)(NC1c2cccc3cccc(c23)C1N1CCNCC1)c1ccccc1",
+      "inchikey": "DFHHBGRWPZJXGB-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1558692",
+      "standard_type": "EC50",
+      "standard_value_nM": "1665.0"
+    },
+    {
+      "canonical_smiles": "CC(C)Cn1c(N)c(C(=O)NCc2cccs2)c2nc3ccccc3nc21",
+      "inchikey": "QMIQLZBURIQOHA-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1531919",
+      "standard_type": "EC50",
+      "standard_value_nM": "2490.0"
+    },
+    {
+      "canonical_smiles": "CCn1c(CCNC(=O)c2ccc(Cl)cc2)nnc1SCC(=O)NC1CCCC1",
+      "inchikey": "RYVQRYUXUQZUPT-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1597543",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "N#Cc1c2n(c3c(=O)n(Cc4ccccc4Cl)cnc13)CCCCC2",
+      "inchikey": "BLKOYZFXPHZLKO-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1462767",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CCCCSc1nnc(-c2ccc(C)cc2)o1",
+      "inchikey": "JPAWHIGGTVOTJC-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1335130",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "NC(=NO)c1nc(N2CCCCC2)nc(N2CCCCC2)n1",
+      "inchikey": "DJTPXVULNONQRD-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1541279",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CN(CC1COc2ccccc2O1)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "JFOVNJQCUHRYOI-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1502259",
+      "standard_type": "EC50",
+      "standard_value_nM": "2649.0"
+    },
+    {
+      "canonical_smiles": "Cc1cccn2c(=O)c3cc(C(=O)NCCCn4ccnc4)n(C)c3nc12",
+      "inchikey": "RBIMOCNCXCOONR-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1453739",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "COC(=O)CN1C(=O)C2(OCCCO2)c2cc(Br)ccc21",
+      "inchikey": "MOBXWXRBAONHFS-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1541624",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "CC1CCC(C(=O)NC(C(=O)NCCCN2CCOCC2)C(C)C)CC1",
+      "inchikey": "DUKYVKPIHXPZSU-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1344925",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "OC(COCC1CC=CCC1)Cn1cnc2ccccc21",
+      "inchikey": "UEBKCGDQDVQRRE-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1481154",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CCOC(=O)C1(Cc2ccc(O)cc2)NC(c2ccccc2F)C2C(=O)N(C)C(=O)C21",
+      "inchikey": "CLJUXOSYNIMXSO-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1532602",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CCN1CCN(CCCNC(=O)c2cc3cc4ccc(OC)cc4nc3o2)CC1",
+      "inchikey": "NBLIKKSFJBCIBN-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1335319",
+      "standard_type": "EC50",
+      "standard_value_nM": "15890.0"
+    },
+    {
+      "canonical_smiles": "COc1cccc2cc(NC(=O)C3CCCCC3)c(=O)oc12",
+      "inchikey": "WVUQUXZEAUCRBK-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1610118",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CC(=O)N1CCc2cc(S(=O)(=O)CCC(=O)N3CCN(C(=O)c4ccco4)CC3)ccc21",
+      "inchikey": "JDBUMMXRGNSSDY-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1481691",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "Cc1cc2ccccc2c(=O)n1CC(=O)NCC(=O)N1CCN(c2ccccc2)CC1",
+      "inchikey": "KTPSKHJLDGYFCP-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1598700",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "COc1cccc(N2C(=O)Nc3ccccc3C2(O)C(=O)NCc2ccc3c(c2)OCO3)c1",
+      "inchikey": "JATGXQNRXIMVFM-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1598866",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "CCOC(=O)N1CCC2(CC1)C(C#N)=C(N)Oc1c2c(C)nn1-c1cccc(Cl)c1",
+      "inchikey": "LPTMZIPOOYNEGW-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1425108",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "COCCCNC(=O)Cn1cc(C(=O)C2CC2)c2ccccc21",
+      "inchikey": "XLXYRBAJDVPLEG-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1386000",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CC(OC(=O)c1nsc(Cl)c1Cl)C(=O)NCc1cccs1",
+      "inchikey": "CKTHRALBLNYWDD-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1346121",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "O=C1CC(=O)N(c2ccc3c(c2)OCO3)C(=O)N1",
+      "inchikey": "NBBXJYZBGRVZKU-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1598960",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "Cc1ccc(C)n1-c1ccc(C(=O)NCC2CCCO2)cc1",
+      "inchikey": "DHEPPVNJDMMDEU-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1415853",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "Cc1cc2c(C)cc(=O)oc2c2c1NCCC2",
+      "inchikey": "HNBLXGUKCHVXSO-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1442864",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "Cc1ccc(S(=O)(=O)Nc2cc(C(=O)O)ccc2N2CCCCC2)cc1",
+      "inchikey": "OFMWCZQKDYLGRA-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1581910",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "C/C(=N\\O)c1ccc2c3ccccc3n(C)c2c1",
+      "inchikey": "YXAMHJJLAKTZDQ-MHWRWJLKSA-N",
+      "molecule_chembl_id": "CHEMBL3195398",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "O=C(CSc1nnc2c(n1)[nH]c1ccc(F)cc12)OCc1ccccc1",
+      "inchikey": "OWABXZDBNZGBHE-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1533643",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CCc1ccc(NC(=O)Cn2c(SC)nc3ccccc32)cc1",
+      "inchikey": "YVTQQBUMRYYLDL-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1494440",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "Cc1oc(C(=O)Nc2ccc(O)cc2)cc1COc1ccccc1",
+      "inchikey": "ZJFWEPODJBPURP-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1567855",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "Cc1ccc2c(c1)[C@H]1OCC[C@H]1[C@@H](c1ccncc1)N2",
+      "inchikey": "YZFLWQYXBOQANK-XKQJLSEDSA-N",
+      "molecule_chembl_id": "CHEMBL1386608",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "COc1ccc(C(=O)N2CCC(C(=O)Nc3cccc(C)c3)CC2)cc1OC",
+      "inchikey": "DFMCOYJIVZURGA-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1336839",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "CC(CS(=O)(=O)c1cccc2cccnc12)N1CCCCC1",
+      "inchikey": "DNDGLAABZUMJHF-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1504507",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "Cc1cc(C)cc(N2CC(C(=O)O)CC2=O)c1",
+      "inchikey": "ZVYUEYJQRCOJDI-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1450580",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "Sc1nnc(Cc2ccccc2)n1Cc1ccco1",
+      "inchikey": "KXLVXORPOHNALY-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1426282",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CCC(Sc1nc(C)cc(O)n1)C(=O)Nc1nc2c(s1)CCCC2",
+      "inchikey": "JTDWUZNQNOVCKN-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1306942",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "COc1ccc(S(=O)(=O)NCC(=O)N(CC(=O)NCC2CCCO2)c2ccccc2C)cc1",
+      "inchikey": "FYANNMRFPSTTNG-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1544004",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "O=C(CCS(=O)(=O)c1ccc(Br)cc1)N1CCN(Cc2ccccc2)CC1",
+      "inchikey": "GPEYEMBWUWQEQE-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1443489",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CCOC(=O)NC(CC(=O)O)c1ccc(OCC)cc1",
+      "inchikey": "OCTNDBSGMSWZKY-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1465732",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "COC(=O)c1cn(-c2ccccc2)nc1-c1cccnc1",
+      "inchikey": "FHRFYYRLSIONME-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1404557",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "Cc1ccc(-n2c(=O)c(C#N)cc3c(=O)n4ccccc4nc32)cc1",
+      "inchikey": "GZLZCHMVYKPCEN-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1583049",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CC(=O)N1C(C(=O)O)CSC1c1cccc(C)c1",
+      "inchikey": "NSPMXKUWUQZFIF-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1573359",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CC1CCCCN1C(=O)CSc1nc2cc3c(cc2c(=O)n1Cc1ccc2c(c1)OCO2)OCO3",
+      "inchikey": "SUORGWHDGSHGDV-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1600096",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "[O-][N+]1=CC(c2ccc(Oc3ccccc3)cc2)=[N+]([O-])C2CCCCC21",
+      "inchikey": "QUQPREFMDUPVMG-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL607299",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CCOc1ccccc1C1C(C(=O)Nc2ccccc2OC)=C(C)Nc2nnnn21",
+      "inchikey": "XRADAPAZKRUCTG-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1426950",
+      "standard_type": "EC50",
+      "standard_value_nM": "10000.0"
+    },
+    {
+      "canonical_smiles": "C=CCNC(=O)CCCOc1cc(C)ccc1C",
+      "inchikey": "STYCGUFAPQLLLC-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1529773",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "COc1ccc(-c2c3c(nc4sc(C(=O)Nc5cc(C)on5)c(N)c24)CCC3)cc1",
+      "inchikey": "BEDLVVKLVDDSHO-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL1466443",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "Cn1c(/C(C#N)=C(\\O)c2ccc(S(=O)(=O)N3CCCCC3)cc2)nc2ccccc21",
+      "inchikey": "DWRAVFZEXVWHDO-UZYVYHOESA-N",
+      "molecule_chembl_id": "CHEMBL3192255",
+      "standard_type": "EC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CN(CCOc1ccccc1)c1nc(-c2ccoc2)nc2ccccc12",
+      "inchikey": "OEDJYSNEHYQMML-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4542235",
+      "standard_type": "AC50",
+      "standard_value_nM": "1680.0"
+    },
+    {
+      "canonical_smiles": "CN(CCOc1ccccc1)c1nc(-c2ccco2)nc2ccccc12",
+      "inchikey": "PVPHPHLCHCQZBF-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4461419",
+      "standard_type": "AC50",
+      "standard_value_nM": "21730.0"
+    },
+    {
+      "canonical_smiles": "CN(CCOc1ccccc1)c1nc(-c2cccs2)nc2ccccc12",
+      "inchikey": "XNVZWQRGSVRGDM-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4443318",
+      "standard_type": "AC50",
+      "standard_value_nM": null
+    },
+    {
+      "canonical_smiles": "CN(CCOc1ccccc1)c1nc(-c2ccsc2)nc2ccccc12",
+      "inchikey": "AXCCMSMIZPXVDQ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4557798",
+      "standard_type": "AC50",
+      "standard_value_nM": null
+    },
+    {
+      "canonical_smiles": "CN(CCOc1ccccc1)c1nc(-c2ccccc2)nc2ccccc12",
+      "inchikey": "CHBCGNAYWJJRTK-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4461867",
+      "standard_type": "AC50",
+      "standard_value_nM": null
+    },
+    {
+      "canonical_smiles": "CN(CCOc1ccccc1)c1nc(-c2cncnc2)nc2ccccc12",
+      "inchikey": "XWUVLZBOOOLDBW-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4557217",
+      "standard_type": "AC50",
+      "standard_value_nM": "890.0"
+    },
+    {
+      "canonical_smiles": "CN(CCOc1ccccc1)c1nc(-c2ccncc2)nc2ccccc12",
+      "inchikey": "UPJYMERFIKQLSP-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4447422",
+      "standard_type": "AC50",
+      "standard_value_nM": "2890.0"
+    },
+    {
+      "canonical_smiles": "CN(CCOc1ccccc1)c1nc(-c2ccccn2)nc2ccccc12",
+      "inchikey": "JFLVQQWOPBLWSZ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4593140",
+      "standard_type": "AC50",
+      "standard_value_nM": "50000.0"
+    },
+    {
+      "canonical_smiles": "CN(Cc1nc2ccccc2o1)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "MDEHKLPLPNRLJY-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4575085",
+      "standard_type": "AC50",
+      "standard_value_nM": "16070.0"
+    },
+    {
+      "canonical_smiles": "CN(Cc1nc2ccccc2[nH]1)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "YVYRTECTGBSHBB-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4437053",
+      "standard_type": "AC50",
+      "standard_value_nM": "7920.0"
+    },
+    {
+      "canonical_smiles": "CN(Cc1nc2ccccc2s1)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "BSBIGOHUKILDHL-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4453091",
+      "standard_type": "AC50",
+      "standard_value_nM": "6900.0"
+    },
+    {
+      "canonical_smiles": "CN(Cc1cnc2ccccc2n1)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "OOEISRKKKNEDPE-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4455578",
+      "standard_type": "AC50",
+      "standard_value_nM": "1630.0"
+    },
+    {
+      "canonical_smiles": "CN(C[C@@H]1COc2ccccc2O1)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "JFOVNJQCUHRYOI-QGZVFWFLSA-N",
+      "molecule_chembl_id": "CHEMBL4592003",
+      "standard_type": "AC50",
+      "standard_value_nM": "2370.0"
+    },
+    {
+      "canonical_smiles": "CN(C[C@H]1COc2ccccc2O1)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "JFOVNJQCUHRYOI-KRWDZBQOSA-N",
+      "molecule_chembl_id": "CHEMBL4570634",
+      "standard_type": "AC50",
+      "standard_value_nM": "1490.0"
+    },
+    {
+      "canonical_smiles": "CN(Cc1ccc2c(c1)OCCO2)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "QONSZJAECYJUQF-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4547594",
+      "standard_type": "AC50",
+      "standard_value_nM": "4880.0"
+    },
+    {
+      "canonical_smiles": "CN(Cc1ccc2c(c1)OCO2)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "KDTNSRXPGJKLNO-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4517117",
+      "standard_type": "AC50",
+      "standard_value_nM": "1630.0"
+    },
+    {
+      "canonical_smiles": "CN1Cc2ccc(CN(C)c3nc(-c4cccnc4)nc4ccccc34)cc2C1",
+      "inchikey": "ONRHOYFBYTXYIK-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4455269",
+      "standard_type": "AC50",
+      "standard_value_nM": "14910.0"
+    },
+    {
+      "canonical_smiles": "CN(Cc1ccc2nsnc2c1)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "JCJKHVGXFPLXMA-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4451175",
+      "standard_type": "AC50",
+      "standard_value_nM": "1840.0"
+    },
+    {
+      "canonical_smiles": "CN(Cc1ccc2ccccc2c1)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "CCDXJPISMIUJCN-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4532104",
+      "standard_type": "AC50",
+      "standard_value_nM": "3800.0"
+    },
+    {
+      "canonical_smiles": "c1cncc(-c2nc(N3CCOc4ccccc4C3)c3ccccc3n2)c1",
+      "inchikey": "IEHJLRNJUMTXCT-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4583990",
+      "standard_type": "AC50",
+      "standard_value_nM": "9740.0"
+    },
+    {
+      "canonical_smiles": "c1cncc(-c2nc(N3CCCOCC3)c3ccccc3n2)c1",
+      "inchikey": "UIWUCSICRPSVKK-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4546772",
+      "standard_type": "AC50",
+      "standard_value_nM": "44140.0"
+    },
+    {
+      "canonical_smiles": "c1cncc(-c2nc(N3CCc4c([nH]c5ccccc45)C3)c3ccccc3n2)c1",
+      "inchikey": "NFXDNLZXRXQIFM-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4467137",
+      "standard_type": "AC50",
+      "standard_value_nM": "4270.0"
+    },
+    {
+      "canonical_smiles": "c1cncc(-c2nc(N3CCc4[nH]c5ccccc5c4C3)c3ccccc3n2)c1",
+      "inchikey": "AVNFYQOUAKVMFG-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4530898",
+      "standard_type": "AC50",
+      "standard_value_nM": null
+    },
+    {
+      "canonical_smiles": "c1cncc(-c2nc(N3CCc4ccccc4C3)c3ccccc3n2)c1",
+      "inchikey": "JKPCEULHIROZLA-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4448717",
+      "standard_type": "AC50",
+      "standard_value_nM": "2230.0"
+    },
+    {
+      "canonical_smiles": "c1ccc(C2CCCN(c3nc(-c4cccnc4)nc4ccccc34)C2)cc1",
+      "inchikey": "ODIPALICXDLZFX-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4460612",
+      "standard_type": "AC50",
+      "standard_value_nM": "4660.0"
+    },
+    {
+      "canonical_smiles": "c1ccc(CC2CCCN(c3nc(-c4cccnc4)nc4ccccc34)C2)cc1",
+      "inchikey": "CHOMWNJGXVFLQV-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4445459",
+      "standard_type": "AC50",
+      "standard_value_nM": "5180.0"
+    },
+    {
+      "canonical_smiles": "c1ccc(CC2CCCCN2c2nc(-c3cccnc3)nc3ccccc23)cc1",
+      "inchikey": "QOKDUQAMXSDZIX-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4583218",
+      "standard_type": "AC50",
+      "standard_value_nM": "4470.0"
+    },
+    {
+      "canonical_smiles": "c1ccc(O[C@@H]2CCCN(c3nc(-c4cccnc4)nc4ccccc34)C2)cc1",
+      "inchikey": "WVMAGUMOQGLWNQ-HXUWFJFHSA-N",
+      "molecule_chembl_id": "CHEMBL4579079",
+      "standard_type": "AC50",
+      "standard_value_nM": "3650.0"
+    },
+    {
+      "canonical_smiles": "c1ccc(O[C@H]2CCCN(c3nc(-c4cccnc4)nc4ccccc34)C2)cc1",
+      "inchikey": "WVMAGUMOQGLWNQ-FQEVSTJZSA-N",
+      "molecule_chembl_id": "CHEMBL4439588",
+      "standard_type": "AC50",
+      "standard_value_nM": "4750.0"
+    },
+    {
+      "canonical_smiles": "c1ccc(OC2CCN(c3nc(-c4cccnc4)nc4ccccc34)C2)cc1",
+      "inchikey": "PEPXCFIXQHXQLV-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4593772",
+      "standard_type": "AC50",
+      "standard_value_nM": "1170.0"
+    },
+    {
+      "canonical_smiles": "c1ccc(OCCN(CC2CC2)c2nc(-c3cccnc3)nc3ccccc23)cc1",
+      "inchikey": "SEKAFJCWRCHALK-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4525467",
+      "standard_type": "AC50",
+      "standard_value_nM": null
+    },
+    {
+      "canonical_smiles": "CCCN(CCOc1ccccc1)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "QJTVHRVMPIWRCK-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4446541",
+      "standard_type": "AC50",
+      "standard_value_nM": "3180.0"
+    },
+    {
+      "canonical_smiles": "CCN(CCOc1ccccc1)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "CLKDYOBUWIOCRJ-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4450789",
+      "standard_type": "AC50",
+      "standard_value_nM": "5380.0"
+    },
+    {
+      "canonical_smiles": "CC(COc1ccccc1)N(C)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "NROINOAHJYRENU-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4535198",
+      "standard_type": "AC50",
+      "standard_value_nM": "7520.0"
+    },
+    {
+      "canonical_smiles": "CC(CN(C)c1nc(-c2cccnc2)nc2ccccc12)Oc1ccccc1",
+      "inchikey": "QMFLTXUCJGWEFN-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4530648",
+      "standard_type": "AC50",
+      "standard_value_nM": "8970.0"
+    },
+    {
+      "canonical_smiles": "CN(CCCOc1ccccc1)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "KVKCYJQCCLIGJK-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4483308",
+      "standard_type": "AC50",
+      "standard_value_nM": "6160.0"
+    },
+    {
+      "canonical_smiles": "CN(CCOCc1ccccc1)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "SIPGZEAUCVNPPT-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4470598",
+      "standard_type": "AC50",
+      "standard_value_nM": "16870.0"
+    },
+    {
+      "canonical_smiles": "CN(CCOc1ccccc1)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "BDZGGYJASKDYGV-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4438586",
+      "standard_type": "AC50",
+      "standard_value_nM": "2300.0"
+    },
+    {
+      "canonical_smiles": "c1ccc(OCCNc2nc(-c3cccnc3)nc3ccccc23)cc1",
+      "inchikey": "ZDCLEKOSUUOVQA-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4436598",
+      "standard_type": "AC50",
+      "standard_value_nM": "1560.0"
+    },
+    {
+      "canonical_smiles": "CN(c1nc(-c2cccnc2)nc2ccccc12)C1CCCCC1",
+      "inchikey": "XAEHVHAYPVMIGW-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4451289",
+      "standard_type": "AC50",
+      "standard_value_nM": "2360.0"
+    },
+    {
+      "canonical_smiles": "CN(c1nc(-c2cccnc2)nc2ccccc12)C1CCCC1",
+      "inchikey": "UUQMSTYSSCYCIV-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4576648",
+      "standard_type": "AC50",
+      "standard_value_nM": "6360.0"
+    },
+    {
+      "canonical_smiles": "CN(CCCCc1ccccc1)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "IJCHLSOUODSNEP-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4517520",
+      "standard_type": "AC50",
+      "standard_value_nM": "3990.0"
+    },
+    {
+      "canonical_smiles": "CN(CCc1ccccc1)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "ABGLNIBKKUQOIN-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4537615",
+      "standard_type": "AC50",
+      "standard_value_nM": "1390.0"
+    },
+    {
+      "canonical_smiles": "CN(CCCc1ccccc1)c1nc(-c2cccnc2)nc2ccccc12",
+      "inchikey": "XZRKSCSXGJXYFX-UHFFFAOYSA-N",
+      "molecule_chembl_id": "CHEMBL4441227",
+      "standard_type": "AC50",
+      "standard_value_nM": "5010.0"
+    }
+  ]
+}

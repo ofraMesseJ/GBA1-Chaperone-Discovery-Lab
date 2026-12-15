@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        2734364
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 2734364,
+          "SMILES": "B(C1=CC=C(C=C1)S(=O)(=O)C)(O)O",
+          "ConnectivitySMILES": "B(C1=CC=C(C=C1)S(=O)(=O)C)(O)O",
+          "InChIKey": "VDUKDQTYMWUSAC-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

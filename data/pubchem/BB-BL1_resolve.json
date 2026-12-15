@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        150896
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 150896,
+          "SMILES": "C1CNC(=O)C2=CC=CC=C21",
+          "ConnectivitySMILES": "C1CNC(=O)C2=CC=CC=C21",
+          "InChIKey": "YWPMKTWUFVOFPL-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

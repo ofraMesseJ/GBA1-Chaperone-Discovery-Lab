@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        11651197
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 11651197,
+          "SMILES": "C1CC1(C(F)(F)F)N",
+          "ConnectivitySMILES": "C1CC1(C(F)(F)F)N",
+          "InChIKey": "FBWOFVFUKXZXKT-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

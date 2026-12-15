@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        22500951
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 22500951,
+          "SMILES": "C1C(CC1(F)F)N",
+          "ConnectivitySMILES": "C1C(CC1(F)F)N",
+          "InChIKey": "RKATWUBDSJHPEV-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

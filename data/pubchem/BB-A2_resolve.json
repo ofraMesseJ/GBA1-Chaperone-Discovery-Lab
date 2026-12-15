@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        9731
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 9731,
+          "SMILES": "C1=CC(=CC=C1N)F",
+          "ConnectivitySMILES": "C1=CC(=CC=C1N)F",
+          "InChIKey": "KRZCOLNOCZKSDF-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

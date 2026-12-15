@@ -1,0 +1,1044 @@
+{
+  "variant_id": "4290",
+  "allele_info": {
+    "chromosome": "1",
+    "position_start": "155234452",
+    "position_stop": "155244627",
+    "reference_allele": null,
+    "alternate_allele": null,
+    "cytogenetic_band": "1q22",
+    "dbsnp_rsid": "rs76763715"
+  },
+  "conditions": [
+    {
+      "name": "autosomal dominant GBA1-related disorders",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "GBA1-related disorders",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "GBA1-related disorder",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Parkinson disease, late-onset",
+      "medgen_cui": "C3160718",
+      "omim_id": "168600",
+      "orphanet_id": "411602",
+      "hpo_terms": []
+    },
+    {
+      "name": "Late onset dementia due to Lewy body disease",
+      "medgen_cui": "C0752347",
+      "omim_id": "127750",
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "GBA-related disorder",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Gaucher disease-ophthalmoplegia-cardiovascular calcification syndrome",
+      "medgen_cui": "C1856476",
+      "omim_id": "231005",
+      "orphanet_id": "2072",
+      "hpo_terms": []
+    },
+    {
+      "name": "Gaucher disease type I",
+      "medgen_cui": "C1961835",
+      "omim_id": "230800",
+      "orphanet_id": "77259",
+      "hpo_terms": []
+    },
+    {
+      "name": "Gaucher disease type II",
+      "medgen_cui": "C0268250",
+      "omim_id": "230900",
+      "orphanet_id": "77260",
+      "hpo_terms": []
+    },
+    {
+      "name": "Gaucher disease type III",
+      "medgen_cui": "C0268251",
+      "omim_id": "231000",
+      "orphanet_id": "77261",
+      "hpo_terms": []
+    },
+    {
+      "name": "Perinatal lethal Gaucher disease",
+      "medgen_cui": "C1842704",
+      "omim_id": "608013",
+      "orphanet_id": "85212",
+      "hpo_terms": []
+    },
+    {
+      "name": "not specified",
+      "medgen_cui": "CN169374",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "not provided",
+      "medgen_cui": "C3661900",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Adult Gaucher disease",
+      "medgen_cui": "C0017205",
+      "omim_id": null,
+      "orphanet_id": "355",
+      "hpo_terms": []
+    },
+    {
+      "name": "Idiopathic Parkinsonism",
+      "medgen_cui": "C0030567",
+      "omim_id": "PS168600",
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Dementia, Lewy body, susceptibility to",
+      "medgen_cui": "C2676021",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Akinesia",
+      "medgen_cui": "C0085623",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0002304",
+        "HP:0002304"
+      ]
+    },
+    {
+      "name": "Muscle rigidity",
+      "medgen_cui": "C0026837",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0002063",
+        "HP:0002063"
+      ]
+    },
+    {
+      "name": "Thrombocytopenic disorder",
+      "medgen_cui": "C0040034",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0001873",
+        "HP:0001873",
+        "HP:0001906",
+        "HP:0004838",
+        "HP:0008175",
+        "HP:0008268",
+        "HP:0008302"
+      ]
+    },
+    {
+      "name": "Tendency to bleed",
+      "medgen_cui": "C1458140",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0001892",
+        "HP:0001892",
+        "HP:0004830",
+        "HP:0004834",
+        "HP:0004849",
+        "HP:0004862",
+        "HP:0004865",
+        "HP:0008183"
+      ]
+    },
+    {
+      "name": "Gaucher disease, type I",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Gaucher Disease",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Susceptibility to Parkinson's Disease",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Unknown",
+      "medgen_cui": "C0017205",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Gaucher disease",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Parkinson disease",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "GAUCHER DISEASE, TYPE I",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "PARKINSON DISEASE, LATE-ONSET SUSCEPTIBILITY TO",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "DEMENTIA, LEWY BODY, SUSCEPTIBILITY TO",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Not Provided",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Oral-pharyngeal dysphagia",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0200136"
+      ]
+    },
+    {
+      "name": "Abnormality of the skull",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0000929"
+      ]
+    },
+    {
+      "name": "Hypermetropia",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0000540"
+      ]
+    },
+    {
+      "name": "Seizures",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0001250"
+      ]
+    },
+    {
+      "name": "Abnormality of movement",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0100022"
+      ]
+    },
+    {
+      "name": "Generalized hypotonia",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0001290"
+      ]
+    },
+    {
+      "name": "Hypertonia",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0001276"
+      ]
+    },
+    {
+      "name": "Encephalopathy",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0001298"
+      ]
+    },
+    {
+      "name": "EEG abnormality",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0002353"
+      ]
+    },
+    {
+      "name": "Abnormality of coordination",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0011443"
+      ]
+    },
+    {
+      "name": "Cognitive impairment",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0100543"
+      ]
+    },
+    {
+      "name": "Cerebral palsy",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0100021"
+      ]
+    },
+    {
+      "name": "Abnormality of the curvature of the vertebral column",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0010674"
+      ]
+    },
+    {
+      "name": "Abnormality of the musculature of the pelvis",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0001469"
+      ]
+    },
+    {
+      "name": "Abnormality of the musculature of the thorax",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0009131"
+      ]
+    },
+    {
+      "name": "Abnormality of the musculature of the limbs",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0009127"
+      ]
+    },
+    {
+      "name": "Abnormality of muscle physiology",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0011804"
+      ]
+    },
+    {
+      "name": "Feeding difficulties",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0011968"
+      ]
+    },
+    {
+      "name": "Abnormality of the optic nerve",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0000587"
+      ]
+    },
+    {
+      "name": "Ptosis",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0000508"
+      ]
+    },
+    {
+      "name": "GBA1-related condition",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Not provided",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "GBA-related disorders",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    }
+  ],
+  "functional_consequences": [],
+  "structural_variant_details": null,
+  "citation_references": [
+    "10079102",
+    "10796875",
+    "11025794",
+    "12482401",
+    "1348297",
+    "14578207",
+    "14757438",
+    "15146461",
+    "15605411",
+    "15826241",
+    "16293621",
+    "17187079",
+    "17395504",
+    "17427031",
+    "17875915",
+    "18332251",
+    "18338393",
+    "18434642",
+    "1864608",
+    "1897529",
+    "18979180",
+    "18987351",
+    "1899336",
+    "19217815",
+    "19260119",
+    "19286695",
+    "1971142",
+    "19830760",
+    "19846850",
+    "19945510",
+    "20301446",
+    "20643691",
+    "20662857",
+    "20672374",
+    "20816920",
+    "20837833",
+    "20947659",
+    "20980259",
+    "20980263",
+    "2117855",
+    "21228398",
+    "21431620",
+    "21472771",
+    "21653695",
+    "21700325",
+    "21742527",
+    "21745757",
+    "22160715",
+    "22192918",
+    "22220748",
+    "22388998",
+    "22451204",
+    "22592100",
+    "22623374",
+    "22935721",
+    "22961873",
+    "22968580",
+    "22975760",
+    "22995991",
+    "2309702",
+    "23277556",
+    "23588557",
+    "23642305",
+    "23676350",
+    "24020503",
+    "24022302",
+    "24195576",
+    "24434810",
+    "24756352",
+    "25168325",
+    "25249066",
+    "25333069",
+    "25456120",
+    "25558695",
+    "25653295",
+    "2569551",
+    "26096741",
+    "26868973",
+    "26905200",
+    "27094865",
+    "27153395",
+    "27271787",
+    "27312774",
+    "27393345",
+    "27735925",
+    "27777137",
+    "27872820",
+    "28779532",
+    "28834018",
+    "28923368",
+    "28966932",
+    "29029963",
+    "29140481",
+    "29431110",
+    "29487000",
+    "29527153",
+    "29625627",
+    "29842932",
+    "29920646",
+    "30146349",
+    "30216542",
+    "30302829",
+    "30364808",
+    "30487145",
+    "30528841",
+    "30606667",
+    "30609409",
+    "31010158",
+    "31188768",
+    "31996268",
+    "32042592",
+    "32658388",
+    "32714263",
+    "33209983",
+    "33223529",
+    "33281709",
+    "33473340",
+    "3353383",
+    "35455941",
+    "38191580",
+    "7789963",
+    "8160756",
+    "8294487",
+    "8450045",
+    "8487270",
+    "8516282",
+    "9554746",
+    "9556036"
+  ],
+  "submissions": [
+    {
+      "submitter_name": "Genetic Services Laboratory, University of Chicago",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2015-02-12"
+    },
+    {
+      "submitter_name": "Illumina Laboratory Services, Illumina",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ICSL Variant Classification 20161018",
+      "date_last_evaluated": "2016-06-14"
+    },
+    {
+      "submitter_name": "Illumina Laboratory Services, Illumina",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ICSL Variant Classification 20161018",
+      "date_last_evaluated": "2016-06-14"
+    },
+    {
+      "submitter_name": "Women's Health and Genetics/Laboratory Corporation of America, LabCorp",
+      "classification": "Pathogenic",
+      "curator_notes": "Variant summary: c.1226A>G affects a conserved nucleotide, resulting in amino acid change from Asn to Ser. 2/3 in-silico tools predict this variant to be benign (SNPs&GO not captured due to low reliability index). This variant was found in 272/123472 control chromosomes at a frequency of 0.0022029, which does not significantly exceed maximal expected frequency of a pathogenic allele (0.005). This variant has been reported in multiple GD pts as well as in pts with Parkinson disease. Functional study showed variant with 13.3% of WT activity (Grace_1994). In addition, multiple clinical laboratories classified this variant as pathogenic. Taken together, this variant was classified as a Pathogenic.",
+      "assertion_criteria": "LabCorp Variant Classification Summary - May 2015",
+      "date_last_evaluated": "2016-01-18"
+    },
+    {
+      "submitter_name": "Genomic Research Center, Shahid Beheshti University of Medical Sciences",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2017-12-03"
+    },
+    {
+      "submitter_name": "Fulgent Genetics, Fulgent Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2021-05-03"
+    },
+    {
+      "submitter_name": "Clinical Genetics DNA and cytogenetics Diagnostics Lab, Erasmus MC, Erasmus Medical Center",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Fulgent Genetics, Fulgent Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2022-02-20"
+    },
+    {
+      "submitter_name": "Victorian Clinical Genetics Services, Murdoch Childrens Research Institute",
+      "classification": "Pathogenic",
+      "curator_notes": "Based on the classification scheme VCGS_Germline_v1.3.5, this variant is classified as Pathogenic. Following criteria are met: 0102 - Loss of function is a known mechanism of disease in this gene and is associated with Gaucher disease (MIM# 230800, 230900, 231000, 231005, 608013). (I) 0106 - This gene is associated with autosomal recessive disease. The different types of Gaucher disease are considered to fall within a spectrum, rather than distinct conditions, and are determined by age of disease onset and the presence and severity of neurologic function. Specific counselling about individual case prognosis is hindered by a significant overlap in the clinical features of individuals with various genotypes (OMIM, PMID: 20301446). (I) 0115 - Variants in this gene are known to have variable expressivity. Gaucher disease is associated with marked clinical variability, even within the same family (PMID: 31010158). (I) 0200 - Variant is predicted to result in a missense amino acid change from asparagine to serine. (I) 0251 - This variant is heterozygous. (I) 0305 - Variant is present in gnomAD >=0.01 and <0.03 for a recessive condition (v4) (3207 heterozygotes, 8 homozygotes). (I) 0309 - An alternative amino acid change at the same position has been observed in gnomAD (v4) (2 heterozygotes, 0 homozygotes). (I) 0502 - Missense variant with conflicting in silico predictions and uninformative conservation. (I) 0600 - Variant is located in the annotated glycosyl hydrolase family 30 TIM-barrel domain (DECIPHER). (I) 0801 - This variant has strong previous evidence of pathogenicity in unrelated individuals. This variant, also known as N370S due to alternate nomenclature, is a well-established pathogenic variant associated Gaucher disease Type 1. It is has been reported as a mild allele, where homozygous carriers my remain asymptomatic (ClinVar; PMID: 31010158, 20301446). Association studies have also shown that this variant, in the heterozygous state, may confer increased risk for Parkinson Disease (PMID: 25249066; 26868973, 31010158) (SP) 1205 - This variant has been shown to be maternally inherited (by trio analysis). (I) Legend: (SP) - Supporting pathogenic, (I) - Information, (SB) - Supporting benign",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-10-11"
+    },
+    {
+      "submitter_name": "Institute of Human Genetics, University of Leipzig Medical Center",
+      "classification": "Pathogenic",
+      "curator_notes": "Criteria applied: PM3_VSTR,PS3_SUP,PP3",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2023-11-20"
+    },
+    {
+      "submitter_name": "Department of Pathology and Laboratory Medicine, Sinai Health System",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2023-08-17"
+    },
+    {
+      "submitter_name": "Revvity Omics, Revvity",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2025-03-03"
+    },
+    {
+      "submitter_name": "Variantyx, Inc.",
+      "classification": "Pathogenic",
+      "curator_notes": "This is a nonsynonymous variant in the GBA1 gene (OMIM: 606463). Pathogenic variants in this gene have been associated with autosomal dominant GBA1-related disorders (rick factor). The frequency of this variant in affected individuals is significantly increased compared to controls (PMID: 23676350, 25249066, 28779532, 26096741) (PS4). Functional studies have shown that this variant alters GBA protein function (PMID: 22592100, 8294487, 22160715) (PS3), and multiple computational algorithms predict a deleterious effect for this variant (REVEL score: 0.673) (PP3). This variant has a 0.1728% maximum allele frequency in non-founder control populations (https://gnomad.broadinstitute.org/). Based on the current evidence, this variant is classified as pathogenic for autosomal dominant GBA1-related disorders (risk factor).",
+      "assertion_criteria": "Variantyx Assertion Criteria 2022",
+      "date_last_evaluated": "2026-01-20"
+    },
+    {
+      "submitter_name": "3billion",
+      "classification": "Pathogenic",
+      "curator_notes": "The variant is observed at an extremely low frequency in the gnomAD v4.1.0 dataset (total allele frequency: 0.200%). Predicted Consequence/Location: The variant is located in a mutational hot spot and/or well-established functional domain in which established pathogenic variants have been reported. Functional studies provide strong evidence of the variant having a damaging effect on the gene or gene product (PMID: 25456120, 26905200). In silico tool predictions suggest damaging effect of the variant on gene or gene product [REVEL: 0.67 (>=0.6, sensitivity 0.68 and specificity 0.92); 3Cnet: 0.99 (> 0.75, sensitivity 0.96 and precision 0.92)]. The same nucleotide change resulting in the same amino acid change has been previously reported as pathogenic/likely pathogenic with strong evidence (ClinVar ID: VCV000004290). The variant has been reported to be in trans with a pathogenic variant as either compound heterozygous or homozygous in at least one similarly affected unrelated individual (PMID: 26096741). Therefore, this variant is classified as Pathogenic according to the recommendation of ACMG/AMP guideline.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2025-05-11"
+    },
+    {
+      "submitter_name": "MVZ Medizinische Genetik Mainz",
+      "classification": "Pathogenic",
+      "curator_notes": "ACMG Criteria: PM3_VSTR,PS3_SUP,PM5_SUP,PP3",
+      "assertion_criteria": "UK Practice Guidelines For Variant Classification V4 01 2020",
+      "date_last_evaluated": "2024-05-22"
+    },
+    {
+      "submitter_name": "CeGaT Center for Human Genetics Tuebingen",
+      "classification": "Pathogenic",
+      "curator_notes": "GBA1: PM3:Strong, PP1:Strong, PS3, PM1, PM2:Supporting",
+      "assertion_criteria": "CeGaT Center For Human Genetics Tuebingen Variant Classification Criteria Version 2",
+      "date_last_evaluated": "2026-08-01"
+    },
+    {
+      "submitter_name": "Division of Human Genetics, Children's Hospital of Philadelphia",
+      "classification": "Pathogenic",
+      "curator_notes": "The GBA variant (c.1226A>G) was identified in many patients in the literature and is a well-known pathogenic variant with phenotypic variability (Tsuji et al. 1988, PMID: 3353383; Fairley et al. 2008, PMID: 18979180; Hruska et al. 2008, PMID: 18338393). The variant is more commonly known as \u201cN370S\u201d reflecting an older nomenclature. Approximately one quarter of all reported type 1 Gaucher disease cases in the International Collaborative Gaucher Group (ICGG) Gaucher Registry are homozygotes for this allele (Fairley et al. 2008, PMID: 18979180). Alleles with this mutation have been shown to have lower activity compared to the wildtype (Grace et al. 1994, PMID: 23510062; Montfort et al. 2004, PMID: 15146461).",
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2015-03-24"
+    },
+    {
+      "submitter_name": "Knight Diagnostic Laboratories, Oregon Health and Sciences University",
+      "classification": "Pathogenic",
+      "curator_notes": "The c.1226A>G (p.Asn409Ser) variant is a known missense variant in a gene where missense is a common mechanism of disease. This variant is very common in the Ashkenazi Jewish population (carrier frequency 41%, Tsuji et al. 1988), and this patient has indeed reported an Ashkenazi Jewish ancestry. In addition, several functional studies have shown this variant to have reduced catalytic activity (by 81-95%) (Babajani et al. 2012). It is found at a very low frequency in control population databases (1000 Genomes, ExAc, and Exome Sequencing Project [ESP]) and has been predicted deleterious by various computational algorithms. It has been reported pathogenic by reputable patient databases (ClinVar, Human Genetic Mutation Database [HGMD] and Emory Genetic Laboratory). In summary, the c.1226A>G (p.Asn409Ser) meets our criteria for a recessive pathogenic variant for Gaucher disease.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2015-07-10"
+    },
+    {
+      "submitter_name": "Baylor Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine",
+      "classification": "risk factor",
+      "curator_notes": "GBA c.1226A>G (p.Asn409Ser historically reported as p.Asn370Ser) is a well-established pathogenic variant for autosomal recessive Gaucher disease type I. This variant has been observed in multiple ethnic backgrounds with highest frequencies in individuals of Ashkenazi Jewish ancestry (2.7%, Genome Aggregation Database (gnomAD); rs76763715) and has been reported by clinical laboratories in ClinVar (Variation ID: 4290). Several studies have also reported an odds ratio of 3.08-3.96 for developing Parkinson disease in heterozygous carriers of this variant (OR=3.96 [95% CI 2.6-6.02] Sidransky 2009 PMID: 19846850, OR=3.08 [95% CI 2.32-4.09] Pankratz 2012 PMID: 22451204, OR=3.16 [95% CI 1.76-5.70] Zhao 2016 PMID: 26868973, OR=3.84 [95% CI 1.86-7.91] Zhang 2018 PMID: 29527153). In vitro functional studies suggest this variant results in reduced enzyme activity and increased levels of a-synuclein protein (Woodard 2014 PMID: 25456120, Fernandes 2016 PMID: 26905200). In summary, this variant is an established risk allele for Parkinson disease.",
+      "assertion_criteria": "LMM Criteria",
+      "date_last_evaluated": "2020-04-14"
+    },
+    {
+      "submitter_name": "OMIM",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2010-08-01"
+    },
+    {
+      "submitter_name": "OMIM",
+      "classification": "risk factor",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2010-08-01"
+    },
+    {
+      "submitter_name": "OMIM",
+      "classification": "risk factor",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2010-08-01"
+    },
+    {
+      "submitter_name": "Johns Hopkins Genomics, Johns Hopkins University",
+      "classification": "Pathogenic",
+      "curator_notes": "GBA c.1226A>G has been reported as the most common disease-causing variant in Gaucher disease, particularly among Ashkenazi Jewish patients. Numerous functional studies have demonstrated that this variant causes reduced enzyme activity compared to wild-type protein. This GBA variant (rs76763715) reaches polymorphic frequency (>1%) within the Ashkenazi Jewish subpopulation in a large population dataset (gnomAD: 279/10368 alleles; 2.7%, 2 homozygotes). This variant has been reported in ClinVar. We consider this variant to be pathogenic.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2020-10-15"
+    },
+    {
+      "submitter_name": "Baylor Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": "This variant was determined to be pathogenic according to ACMG Guidelines, 2015 [PMID:25741868].",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2019-03-04"
+    },
+    {
+      "submitter_name": "Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine",
+      "classification": "Pathogenic",
+      "curator_notes": "The p.Asn409Ser variant in GBA (previously known as p.Asn370Ser) is a well-established pathogenic variant for Gaucher disease (GD) type 1. It accounts for >50% of all pathogenic alleles identified in Caucasian patients with GD type 1 and has been associated with a milder course of disease without primary neurological disease (Koprivika 2000 PMID: 10796875, Erdos 2007 PMID: 17395504, Grabowski 2015 PMID: 26096741). It has also been reported by other clinical laboratories in ClinVar (Variation ID 4290). This variant has been detected in 2.7% (276/10150) of Ashkenazi Jewish chromosomes, including 2 homozygotes, and 2% (255/126662) of European chromosomes, including 2 homozygotes, by the Genome Aggregation Database (gnomAD, http://exac.broadinstitute.org). In summary, this variant is pathogenic for GD type I in an autosomal recessive manner. ACMG/AMP Criteria applied: PM3_Strong, PP1_Strong.",
+      "assertion_criteria": "LMM Criteria",
+      "date_last_evaluated": "2020-06-24"
+    },
+    {
+      "submitter_name": "GeneDx",
+      "classification": "Pathogenic",
+      "curator_notes": "Published functional studies demonstrate that the defective protein shows reduced activity compared to wildtype (Grace et al., 1994; Malini et al., 2014); Observed in 279/10,368 (2.7%) alleles from individuals of Ashkenazi Jewish background, including multiple unrelated homozygous individuals, in large population cohorts, which is consistent with the high carrier frequency of this pathogenic variant among Ashkenazi Jewish individuals (Lek et al. 2016; Diaz et al., 2000); This variant is associated with the following publications: (PMID: 31996268, 32042592, 8294487, 30146349, 28779532, 30216542, 30364808, 28966932, 21745757, 19260119, 22388998, 21472771, 20837833, 23642305, 21700325, 19830760, 22961873, 22220748, 24022302, 24434810, 22975760, 22995991, 20643691, 22623374, 23588557, 16293621, 20980259, 20980263, 21653695, 18979180, 25333069, 21742527, 19217815, 22592100, 23676350, 20816920, 19945510, 18987351, 25653295, 25168325, 24020503, 22160715, 23277556, 22192918, 25249066, 21228398, 15146461, 12022475, 10777718, 27393345, 27094865, 27312774, 26096741, 27271787, 27153395, 19846850, 25456120, 28834018, 29625627, 24195576, 29431110, 29140481, 14578207, 8160756, 30302829, 30528841, 30609409, 30487145, 29842932, 27735925, 29029963, 28218669, 29487000, 30606667, 31188768, 9556036, 33281709, 32658388)",
+      "assertion_criteria": "GeneDx Variant Classification Process June 2021",
+      "date_last_evaluated": "2020-01-10"
+    },
+    {
+      "submitter_name": "Joint Genome Diagnostic Labs from Nijmegen and Maastricht, Radboudumc and MUMC+",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Illumina Laboratory Services, Illumina",
+      "classification": "Pathogenic",
+      "curator_notes": "The GBA c.1226A>G (p.Asn409Ser) missense variant, also described in the literature as p.Asn370Ser or N370S, is a well-established pathogenic variant associated with Gaucher disease, type 1, with an increased prevalence in the affected Ashkenazi Jewish population. The variant accounts for approximately 77% of GBA variant alleles in the ICGG Gaucher registry cohort (Koprivica et al. 2000; Fairley et al. 2008; Grabowski et al. 2015; Pastores et al. 2018). Individuals who are homozygous for the p.Asn409Ser variant tend to have milder disease than those who are compound heterozygous, but the phenotype is variable and some may present with a moderate to severe disease phenotype (Fairly et al. 2008; Taddei et al. 2009). Additionally, two large meta-analyses (Mao et al. 2013; Gan-Or et al. 2015) and a multi-center case control study (Sidransky et al. 2009) have reported an increased risk of developing Parkinson disease in heterozygous carriers of the p.Asn409Ser variant. The p.Asn409Ser variant is reported at a frequency of 0.029120 in the Ashkenazi Jewish population of the Genome Aggregation Database (version 3.1.1), including three homozygous individuals in the Total population. This allele frequency is high but consistent with the carrier frequency in this population and variable phenotypic manifestations in homozygous individuals (Pastores et al. 2018). In vitro functional studies have demonstrated reduced enzymatic activity for p.Asn409Ser compared to wild-type protein (Montfort et al. 2004; Malini et al. 2014). Based on the evidence, the p.Asn409Ser variant is classified as pathogenic for Gaucher disease.",
+      "assertion_criteria": "ICSLVariantClassificationCriteria RUGD 01 April 2020",
+      "date_last_evaluated": "2021-10-05"
+    },
+    {
+      "submitter_name": "CENTOGENE GmbH and LLC - Guiding Precision Medicine",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2021-03-08"
+    },
+    {
+      "submitter_name": "Broad Center for Mendelian Genomics, Broad Institute of MIT and Harvard",
+      "classification": "Pathogenic",
+      "curator_notes": "The p.Asn409Ser variant in GBA has been reported in about 80% of all individuals with Gaucher disease with an increased prevalence in the affected Ashkenazi Jewish population, and has segregated with disease in 7 affected relatives from 3 families (PMID: 14757438, 17427031, 20301446). The variant has been identified in 2.691% (279/10368) of Ashkenazi Jewish chromosomes, including 2 homozygotes. Although this variant has been seen in the general population, its frequency is not high enough to rule out a pathogenic role due to the variable phenotypic presentation of this variant. This variant has also been reported in ClinVar (VariationID: 4290) as a VUS by Praxis fuer Humangenetik Tuebingen, as likely pathogenic by University Medical Centre Ljubljana, as Pathogenic by Genetic Services Laboratory, GeneDx, Illumina Clinical Services, Counsyl, Knight Diagnostic Laboratories, EGL Genetic Diagnostics, Fulgent Genetics, Integrated Genetics, Shahid Beheshti University of Medical Sciences, Mayo Clinic Genetic Testing Laboratories, Children's Hospital of Philadelphia, and OMIM. In vitro functional studies showing reduced enzymatic activity, increased a-synuclein concentration, restoration of enzymatic activity through molecular chaperones, and a shifted optimal pH for enzymatic activity provide some evidence that the p.Asn409Ser variant may impact protein function (PMID: 14757438, 21472771, 28923368, 20980259). However, these types of assays may not accurately represent biological function. Additionally, animal models in mice demonstrating enzyme properties comparable to those in human Gaucher patients have shown that this variant causes Gaucher disease (PMID: 16293621). Computational prediction tools and conservation analyses do not provide strong support for or against an impact to the protein. The phenotype of an individual homozygous or compound heterozygous for this variant is highly specific for Gaucher disease based on hepatomegaly, splenomegaly, and low residual enzyme activity consistent with disease (PMID: 14757438). The p.Asn409Ser variant is located in a region of GBA that is essential to protein folding and stability, suggesting that this variant is in a functional domain and supports pathogenicity (PMID: 20980259, 16293621, 14757438, 28923368). Additionally, the presence of this variant in at least 26 homozygotes and in combination with reported pathogenic variants in at least 65 individuals with Gaucher disease increases the likelihood that the p.Asn409Ser variant is pathogenic (VariationID: 4288, 93459; PMID: 17427031, 14757438). The p.Asn409Ser variant is pathogenic based off of our findings, multiple reports in ClinVar, and the literature. ACMG/AMP Criteria applied: PM3_very-strong, PS3, PM1, PP1_moderate, PP4 (Richards 2015).",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2020-01-22"
+    },
+    {
+      "submitter_name": "Mendelics",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "Mendelics Assertion Criteria 2019",
+      "date_last_evaluated": "2022-05-04"
+    },
+    {
+      "submitter_name": "Baylor Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2023-11-25"
+    },
+    {
+      "submitter_name": "Clinical Genomics Laboratory, Washington University in St. Louis",
+      "classification": "Likely pathogenic",
+      "curator_notes": "The GBA c.1226A>G (p.Asn409Ser) variant, historically described as p.Asn370Ser, is associated in the heterozygous state with increased risk for late-onset Parkinson\u201a\u00c4\u00f4s disease and dementia with Lewy bodies with an odds ratio reported to be around 3.08-3.96 (Mata IF et al., PMID: 18332251; Neumann J et al., PMID: 19286695; Sidransky E et al., PMID: 19846850; Zhao F et al., 26868973). The highest population minor allele frequency in the population database genome aggregation database (v.2.1.1) is 2.7% in Ashkenazi Jewish population. Functional studies show reduced enzyme activity and increased levels of alpha-synuclein protein, indicating that this variant impacts protein function (Fernandes HJR et al., PMID: 26905200; Woodard CM et al., PMID: 25456120). Computational predictors indicate that the variant is damaging, evidence that correlates with impact to GBA function. This variant has been reported in the ClinVar database as a pathogenic variant by six submitters, likely pathogenic by one submitter and a risk factor by one submitter for late-onset Parkinson\u201a\u00c4\u00f4s disease. Based on available information and the ACMG/AMP guidelines for variant interpretation (Richards S et al., PMID: 25741868), this variant is classified as likely pathogenic.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2023-11-08"
+    },
+    {
+      "submitter_name": "Laboratory of Medical Genetics, National & Kapodistrian University of Athens",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-02-01"
+    },
+    {
+      "submitter_name": "ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories",
+      "classification": "Pathogenic",
+      "curator_notes": "The GBA c.1226A>G; p.Asn409Ser variant (rs76763715, ClinVar Variation ID: 4290), also known as N370S, is a common pathogenic variant reported in the homozygous and compound heterozygous state in individuals with type I Gaucher disease (Fairley 2008, Grace 1994, Tsuji 1988). While this variant is found in the Ashkenazi Jewish population with an overall allele frequency of 2.7% (279/10368 alleles) in the Genome Aggregation Database, it is commonly associated with disease in individuals of Ashkenazi Jewish descent (Tsuji 1988). Functional studies demonstrate this variant has reduced enzymatic activity (Grace 1994, Tsuji 1988). Based on available information, this variant is considered to be pathogenic. References: Fairley C et al. Phenotypic heterogeneity of N370S homozygotes with type I Gaucher disease: an analysis of 798 patients from the ICGG Gaucher Registry. J Inherit Metab Dis. 2008;31(6):738-744. PMID: 18979180. Grace ME et al. Analysis of human acid beta-glucosidase by site-directed mutagenesis and heterologous expression. J Biol Chem. 1994;269(3):2283-2291. PMID: 8294487. Tsuji S et al. Genetic heterogeneity in type 1 Gaucher disease: multiple genotypes in Ashkenazic and non-Ashkenazic individuals. Proc Natl Acad Sci U S A. 1988;85(7):2349-2352. PMID: 3353383.",
+      "assertion_criteria": "ARUP Molecular Germline Variant Investigation Process 2024",
+      "date_last_evaluated": "2024-11-27"
+    },
+    {
+      "submitter_name": "Eurofins Ntd Llc (ga)",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "EGL Classification Definitions",
+      "date_last_evaluated": "2017-05-18"
+    },
+    {
+      "submitter_name": "GenomeConnect, ClinGen",
+      "classification": "not provided",
+      "curator_notes": "GenomeConnect assertions are reported exactly as they appear on the patient-provided report from the testing laboratory. GenomeConnect staff make no attempt to reinterpret the clinical significance of the variant.; Pathogenic",
+      "assertion_criteria": "no classification provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "GenomeConnect, ClinGen",
+      "classification": "not provided",
+      "curator_notes": "Variant interpretted as pathogenic and reported on 04/12/2017 by GTR ID MNG Laboratories. GenomeConnect assertions are reported exactly as they appear on the patient-provided report from the testing laboratory. GenomeConnect staff make no attempt to reinterpret the clinical significance of the variant.; Pathogenic",
+      "assertion_criteria": "no classification provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Dasa",
+      "classification": "Likely pathogenic",
+      "curator_notes": "Well-established in vitro or in vivo functional studies supportive of a damaging effect on the gene or gene product (PMID: 15826241; 16293621; 15605411) - PS3_moderate. The c.1226A>G;p.(Asn409Ser) missense change has been observed in affected individual(s) and ClinVar contains an entry for this variant (ClinVar ID: 4290; PMID: 26096741; PMID: 28779532; PMID: 25249066; PMID: 23676350) -PS4. The variant is located in a mutational hot spot - PM1. Missense variant in GBA that has a low rate of benign missense variation and in which missense variants are a common mechanism of disease - PP2. In summary, the currently available evidence indicates that the variant is likely pathogenic",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2022-03-25"
+    },
+    {
+      "submitter_name": "Laboratory of Genetics, Children's Clinical University Hospital Latvia",
+      "classification": "Likely pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2025-02-16"
+    },
+    {
+      "submitter_name": "Natera, Inc.",
+      "classification": "Pathogenic",
+      "curator_notes": "The c.1226A>G variant in GBA1 is a missense variant predicted to cause substitution of asparagine to serine at amino acid 409. This variant has been observed in one or more individuals affected with the associated recessive disease, as either homozygous or compound heterozygous with a second variant (PMID: 29920646). Additionally, this variant has been observed to segregate in affected family members (PMID: 29920646). Given the available evidence, this variant is classified as Pathogenic.",
+      "assertion_criteria": "Natera Variant Classification Schema (03/2026)",
+      "date_last_evaluated": "2025-10-27"
+    },
+    {
+      "submitter_name": "Medical Genetics, Faculty of Medicine, Dokuz Eyl\u00fcl University",
+      "classification": "Established risk allele",
+      "curator_notes": "The GBA1 p.Asn409Ser variant, previously referred to as N370S, is a well-established mild/non-neuronopathic Gaucher disease-associated variant and a recurrent Parkinson\u2019s disease risk variant. In this study, it was observed in a Turkish Parkinson\u2019s disease case, consistent with previous reports of N409S in Turkish and other populations. Overall, available evidence supports N409S as an established GBA1 variant associated with Gaucher disease and increased susceptibility to Parkinson\u2019s disease.",
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2026-06-03"
+    },
+    {
+      "submitter_name": "PreventionGenetics, part of Exact Sciences",
+      "classification": "Pathogenic",
+      "curator_notes": "The GBA1 c.1226A>G variant is predicted to result in the amino acid substitution p.Asn409Ser. This variant (also known as N370S) has been documented to be causative for Gaucher disease in numerous studies, occurring in the homozygous or compound heterozygous state. In vitro functional studies indicated that this variant results in loss of enzyme activity (see for example, Tsuji et al. 1988. PubMed ID: 3353383; Sidransky et al. 2009. PubMed ID: 19846850). This variant is reported in 2.72% of alleles in individuals of Ashkenazi Jewish descent in gnomAD, including four homozygous individuals. This variant is classified as pathogenic for Gaucher disease. Of note, several studies have also identified this variant as a risk factor for Parkinson disease (Sidransky et al. 2009. PubMed ID: 19846850).",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2026-09-24"
+    },
+    {
+      "submitter_name": "Kariminejad - Najmabadi Pathology & Genetics Center",
+      "classification": "Pathogenic",
+      "curator_notes": "This variant was identified through clinical carrier screening in an individual without a reported clinical phenotype associated with the condition.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Clinical Genetics Service, Universitary Hospital 12 de Octubre",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Courtagen Diagnostics Laboratory, Courtagen Life Sciences",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "Courtagen Life Sciences Classifications",
+      "date_last_evaluated": "2015-01-26"
+    },
+    {
+      "submitter_name": "Centre for Mendelian Genomics, University Medical Centre Ljubljana",
+      "classification": "Likely pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2014-02-19"
+    },
+    {
+      "submitter_name": "Myriad Genetics, Inc.",
+      "classification": "Pathogenic",
+      "curator_notes": "SCV000485246 was merged into SCV001194072 to remove duplication.; NM_001005741.2(GBA):c.1226A>G(N409S, aka N370S) is classified as pathogenic in the context of Gaucher disease and is associated with Type 1 form of disease. Sources cited for classification include the following: PMID 22220748, 19260119, 18979180, 16293621, 3353383, 10796875, 19217815, 15146461. Classification of NM_001005741.2(GBA):c.1226A>G(N409S, aka N370S) is based on the following criteria: This is a well-established pathogenic variant in the literature that has been observed more frequently in patients with clinical diagnoses than in healthy populations. Please note: this variant was assessed in the context of healthy population screening.",
+      "assertion_criteria": "Myriad Women's Health Autosomal Recessive and X-Linked Classification Criteria (2019)",
+      "date_last_evaluated": "2019-10-18"
+    },
+    {
+      "submitter_name": "Hadassah Hebrew University Medical Center",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2019-06-20"
+    },
+    {
+      "submitter_name": "Centre for Mendelian Genomics, University Medical Centre Ljubljana",
+      "classification": "Pathogenic",
+      "curator_notes": "This variant was classified as: Pathogenic. The following ACMG criteria were applied in classifying this variant: PS3,PS1,PM3,PP3,PP5.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2016-01-01"
+    },
+    {
+      "submitter_name": "Birmingham Platelet Group; University of Birmingham",
+      "classification": "Uncertain significance",
+      "curator_notes": "Notes: None; Reason: Outlier claim with insufficient supporting evidence",
+      "assertion_criteria": "flagged submission",
+      "date_last_evaluated": "2020-05-01"
+    },
+    {
+      "submitter_name": "Diagnostic Laboratory, Department of Genetics, University Medical Center Groningen",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Institute of Medical Genetics and Applied Genomics, University Hospital T\u00fcbingen",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2021-09-15"
+    },
+    {
+      "submitter_name": "AiLife Diagnostics, AiLife Diagnostics",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2022-03-23"
+    },
+    {
+      "submitter_name": "GeneReviews",
+      "classification": "not provided",
+      "curator_notes": null,
+      "assertion_criteria": "no classification provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Institute of Human Genetics Munich, TUM University Hospital",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "Classification criteria August 2017",
+      "date_last_evaluated": "2020-09-29"
+    },
+    {
+      "submitter_name": "Rady Children's Institute for Genomic Medicine, Rady Children's Hospital San Diego",
+      "classification": "Pathogenic",
+      "curator_notes": "This variant is also known in literature as p.Asn370Ser (PMID: 23588557), and is the most common cause of Gaucher disease (PMID: 3353383, 26096741, 12022475). It has also been reported in patients with Parkinson disease or Lewy body dementia (LBD) spectrum of disorders (PMID: 21745757, 25249066). Functional studies indicate that this variant reduces enzyme activity of the GBA protein (PMID: 22592100, 8294487, 22160715). The frequency data for variants in the GBA gene in population databases may be unreliable due to the presence of pseudogenes and paralogs (PMID: 20301446). In silico analyses support a deleterious effect of the c.1226A>G (p.Asn409Ser) variant on protein function. Based on the available evidence, the c.1226A>G (p.Asn409Ser) variant is classified as Pathogenic.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Ambry Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": "The c.1226A>G (p.N409S) alteration is located in exon 10 (coding exon 9) of the GBA gene. This alteration results from an A to G substitution at nucleotide position 1226, causing the asparagine (N) at amino acid position 409 to be replaced by a serine (S). Based on data from gnomAD, the G allele has an overall frequency of 0.22% (632/282786) total alleles studied. The highest observed frequency was 2.69% (279/10368) of Ashkenazi Jewish alleles. This is the most common pathogenic variant found in autosomal recessive Gaucher disease and is associated with type 1 (non-neuronopathic) disease (Tsuji, 1988). One study including 798 homozygotes and 1278 compound heterozygotes determined this variant can cause a range of phenotypes, from mild adult-onset to pediatric onset with severe complications. However, this variant was not observed to be associated with central nervous system involvement (Fairley, 2008). This variant, with or without a second GBA variant, has also been associated with an increased risk of developing late onset Parkinson disease in multiple, large case-control studies (Sidransky, 2009; Gan-Or, 2015; Smith, 2022; Pitz, 2024). This amino acid position is not well conserved in available vertebrate species. A functional study found that Sf9 cells containing this mutation expressed significantly less protein when compared to wild-type (Montfort, 2004). The in silico prediction for this alteration is inconclusive. Based on the available evidence, this alteration is classified as pathogenic.",
+      "assertion_criteria": "Ambry Variant Classification Scheme 2023",
+      "date_last_evaluated": "2024-06-27"
+    },
+    {
+      "submitter_name": "Molecular Genetics, Royal Melbourne Hospital",
+      "classification": "Pathogenic",
+      "curator_notes": "This sequence change in GBA is predicted to replace asparagine with serine at codon 409, p.(Asn409Ser) (also known as Asn370Ser or N370S). The asparagine residue is moderately conserved (100 vertebrates, UCSC), and is located in the glycosyl hydrolase family 30 TIM-barrel domain. There is a small physicochemical difference between asparagine and serine. The highest population minor allele frequency in gnomAD v2.1 is 2.7% (279/10,368 alleles, 2 homozygotes) in the Ashkenazi Jewish population, while the highest continental population minor allele frequency in gnomAD v2.1 is 0.2% (264/129,124 alleles, 2 homozygotes) in the European (non-Finnish) population. This variant is the most common allele reported in individuals with Gaucher disease, identified in both homozygous and compound heterozygous states (PMID: 11025794). Carriers of the variant have been found to have an increased risk of Parkinson's disease and Lewy body dementia (PMID: 18332251, 19286695, 20947659, 23588557, 33209983). At least one patient with this variant displayed deficient glucocerebrosidase (glucosylceramidase) enzyme activity in fibroblasts, which is highly specific for Gaucher disease (PMID: 8294487, 15826241). Reduced enzyme activity and abnormal protein function has also been demonstrated in heterologous expression systems indicating that this variant impacts protein function (PMID: 8294487, 22160715). Multiple lines of computational evidence have conflicting predictions for the missense substitution (3/6 algorithms predict deleterious). Based on the classification scheme RMH Modified ACMG Guidelines v1.5.1, this variant is classified as PATHOGENIC. Following criteria are met: PM3_VeryStrong, PS3_Supporting, PP4.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2023-03-30"
+    },
+    {
+      "submitter_name": "Equipe Genetique des Anomalies du Developpement, Universit\u00e9 de Bourgogne",
+      "classification": "Pathogenic",
+      "curator_notes": "This missense variant is situated the functional domain Glyco_Hydro_30 and involves a conserved nucleotide. It was found in a heterozygous state. In silico prediction scores for this alteration are discordant. This variant is reported in population databases (v4.1.0), with an allele count of 3223. This variant is reported multiple times in ClinVar as pathogenic (VCV000004290.118). Pathogenic missense variants in this gene have been reported in individuals with Gaucher disease and Parkinsons disease (PMID: 23676350, 25249066, 26096741, 28779532). According to the available evidence, this variant is considered to be pathogenic.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-08-27"
+    },
+    {
+      "submitter_name": "Greenwood Genetic Center Diagnostic Laboratories, Greenwood Genetic Center",
+      "classification": "Pathogenic",
+      "curator_notes": "PS3, PM3_Strong",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2025-06-05"
+    },
+    {
+      "submitter_name": "Mayo Clinic Laboratories, Mayo Clinic",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-04-29"
+    },
+    {
+      "submitter_name": "Labcorp Genetics (formerly Invitae), Labcorp",
+      "classification": "Pathogenic",
+      "curator_notes": "This sequence change replaces asparagine, which is neutral and polar, with serine, which is neutral and polar, at codon 409 of the GBA protein (p.Asn409Ser). This variant is present in population databases (rs76763715, gnomAD 2.7%), and has an allele count higher than expected for a pathogenic variant. This missense change has been observed in individuals with Gaucher disease or Parkinson disease (PMID: 23676350, 25249066, 26096741, 28779532). This variant is also known as p.Asn370Ser or N370S. ClinVar contains an entry for this variant (Variation ID: 4290). An algorithm developed to predict the effect of missense changes on protein structure and function (PolyPhen-2) suggests that this variant is likely to be tolerated. Experimental studies have shown that this missense change affects GBA function (PMID: 8294487, 22160715, 22592100). For these reasons, this variant has been classified as Pathogenic.",
+      "assertion_criteria": "Invitae Variant Classification Sherloc (09022015)",
+      "date_last_evaluated": "2026-01-26"
+    },
+    {
+      "submitter_name": "Rady Children's Institute for Genomic Medicine, Rady Children's Hospital San Diego",
+      "classification": "Pathogenic",
+      "curator_notes": "This variant is also known in literature as p.Asn370Ser (PMID: 23588557). The c.1226A>G (p.Asn409Ser) variant affects a moderately conserved amino acid and is predicted by multiple in silico tools to have a deleterious effect on protein. This variant has been previously reported as a homozygous and compound heterozygous change in patients with Gaucher disease and correlates with a non-neuropathic phenotype (PMID: 3353383, 26096741, 25558695). The variant has also been reported as a heterozygous change in individuals with Parkinson disease (PMID: 21745757, 25249066). Functional studies demonstrate that this variant leads to reduced glucosylceramidase activity (PMID: 22592100, 8294487, 22160715). The c.1226A>G (p.Asn409Ser) variant is present in the latest version of the gnomAD population database at an allele frequency of 0.2% (3223/1613914), including 8 homozygous individuals. The frequency data for variants in the GBA1 gene in population databases may be unreliable due to the presence of pseudogenes and paralogs (PMID: 20301446). Based on the available evidence, c.1226A>G (p.Asn409Ser) is classified as Pathogenic.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2025-08-01"
+    },
+    {
+      "submitter_name": "Blueprint Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-11-20"
+    }
+  ]
+}

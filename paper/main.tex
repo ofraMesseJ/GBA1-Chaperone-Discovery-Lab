@@ -1,0 +1,181 @@
+\documentclass[twocolumn,aps,prb,superscriptaddress,nofootinbib,floatfix]{revtex4-2}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{color}
+\definecolor{ofraBronze}{RGB}{169,107,8}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=ofraBronze,
+    citecolor=ofraBronze,
+    urlcolor=ofraBronze,
+    pdftitle={Blood-Brain-Barrier Penetrant Non-Inhibitory Allosteric Chaperones for Mutant GBA1 Rescue},
+    pdfsubject={ofraMesseJ Technical Monograph MON-11},
+    pdfauthor={ofraMesseJ (https://oframessej.com)}
+}
+
+\begin{document}
+\sloppy
+
+\title{Blood-Brain-Barrier Penetrant Non-Inhibitory Allosteric Chaperones for Mutant \texttt{GBA1} Rescue: 3D Dual-pH Selectivity, Elastic-Network \texttt{N370S}/\texttt{L444P} Folding, and \texttt{GlcCer} Flux Falsification}
+
+\author{ofraMesseJ}
+\email{research@oframessej.com}
+\homepage{https://oframessej.com}
+\affiliation{ofraMesseJ --- Therapeutics \& Biology Division, Autonomous Discovery Lab, \href{https://oframessej.com}{\texttt{https://oframessej.com}}}
+\date{December 15, 2026 --- ofraMesseJ Technical Monograph MON-11}
+
+\begin{abstract}
+Heterozygous and biallelic pathogenic mutations in \texttt{GBA1} (encoding lysosomal acid $\beta$-glucocerebrosidase, \texttt{UniProtKB} \texttt{P04062}), notably \texttt{N370S} (\texttt{p.Asn409Ser}) and severe neuronopathic \texttt{L444P} (\texttt{p.Leu483Pro}), constitute the strongest genetic risk factor for Parkinson's disease and cause Gaucher disease by destabilizing folding in the neutral endoplasmic reticulum (\texttt{pH 7.4}), accelerating ER-associated degradation (\texttt{ERAD}), and depleting lysosomal glucosylceramide (\texttt{GlcCer}) hydrolysis at \texttt{pH 5.2}. Active-site iminosugar pharmacological chaperones such as isofagomine fail clinically because high lysosomal affinity ($\mathrm{IC}_{50,\mathrm{cat}}(\mathrm{pH\;5.2}) \ll 50\;\mu\mathrm{M}$) induces competitive substrate inhibition (the clinical hook effect) and poor blood-brain-barrier (\texttt{BBB}) penetration. Here we execute a five-gate computational falsification pipeline over 50 atom-conserved, non-iminosugar candidates across five scaffold classes plus two reference controls (\texttt{isofagomine}, \texttt{NCGC00188758}), grounded in provenance-hashed human data from \texttt{UniProtKB}, \texttt{RCSB PDB} (\texttt{2NSX}, \texttt{2NT1}, \texttt{3GXI}, \texttt{5NN8}, \texttt{3THC}), \texttt{AlphaFold DB} (\texttt{AF-P04062-F1}, \texttt{AF-Q9HCG7-F1}, \texttt{AF-Q9H227-F1}), \texttt{ClinVar}, \texttt{GTEx v10}, \texttt{ChEMBL} (301 known \texttt{GBA1} ligands), \texttt{PubChem}, and \texttt{Europe PMC}, with \texttt{GPUBridge}-verified \texttt{ETKDGv3}/\texttt{MMFF94s}, 497-node \texttt{2NT1} Langevin, and parameter-sweep workloads. Combining arylamine \texttt{CYP}-bioactivation triage, 240-pose 3D rigid-body atomic pocket docking bounded by physical Ligand Efficiency ($\mathrm{LE} \le 0.50\;\mathrm{kcal/mol/HA}$), a unified two-site Schellman model without control overrides, and 3D/\texttt{ChEMBL}-calibrated glycosidase counter-screening eliminates 49/50 candidates (\texttt{DEAD\_ENDS.md}) and isolates a single surviving computational lead: \texttt{CAND-30} (\texttt{SpiroIndolinone-BB-SA3}, \texttt{InChIKey} \texttt{BDOPPUZXUPUUKH-UHFFFAOYSA-N}). \texttt{CAND-30} achieves Pfizer $\mathrm{CNS\;MPO} = 5.353$, $\mathrm{LogBB} = -0.2789$, $\mathrm{TPSA} = 58.64\;\text{\AA}^2$, $\mathrm{SA} = 2.719$, $K_{d,\mathrm{allo}}(\mathrm{pH\;7.4}) = 0.5043\;\mu\mathrm{M}$ ($\mathrm{LE} = 0.3303$), $\mathrm{IC}_{50,\mathrm{cat}}(\mathrm{pH\;5.2}) = 1{,}647.81\;\mu\mathrm{M}$ ($3{,}262\times$ allosteric-over-catalytic ratio), $\Delta T_m = +3.513\;\mathrm{K}$ (\texttt{N370S}) and $+3.349\;\mathrm{K}$ (\texttt{L444P}), $1{,}146.2\times$ minimum selectivity over human \texttt{GBA2}/\texttt{GBA3}/\texttt{GAA}/\texttt{GLB1}, $2.6956\times$ \texttt{L444P} lysosomal \texttt{GlcCer} flux restoration ($0.740$ 500-draw Monte Carlo survival), and maximum \texttt{ECFP4} Tanimoto $0.2763$ against 303 prior-art \texttt{GBA1} ligands, queued for \texttt{AlphaFold 3}/\texttt{Boltz-2} co-folding and $2.5\;\mathrm{nL}$-quantum 384-well experimental falsification ($Z' = 0.812$).
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+Loss-of-function and folding-defective variants in \texttt{GBA1} (\texttt{ENSG00000177628}, \texttt{UniProtKB} \texttt{P04062}) impair lysosomal $\beta$-glucocerebrosidase (\texttt{GCase}), leading to intralysosomal accumulation of glucosylceramide (\texttt{GlcCer}) and glucosylsphingosine, impaired autophagy, and $\alpha$-synuclein aggregation in dopaminergic neurons~\cite{Sidransky2009,Aflaki2016}. The prevalent \texttt{N370S} (\texttt{p.Asn409Ser}, \texttt{ClinVar} \texttt{4290}, \texttt{rs76763715}, \texttt{chr1:155235843:T>C}) substitution perturbs the catalytic TIM-barrel Loop~1/3 interface, whereas the severe neuronopathic \texttt{L444P} (\texttt{p.Leu483Pro}, \texttt{ClinVar} \texttt{4288}, \texttt{rs421016}, \texttt{chr1:155235252:A>G}) mutation destabilizes the hydrophobic $\beta$-sheet core of immunoglobulin-like Domain~II, accelerating premature \texttt{ERAD} clearance prior to \texttt{LIMP-2}-mediated vesicular export to the lysosome~\cite{Lieberman2007,Reczek2007,ClinVar2020}.
+
+Pharmacological chaperones aim to bind and thermally stabilize mutant \texttt{GBA1} in the neutral endoplasmic reticulum (\texttt{ER}, $\mathrm{pH\;7.4}$) so folded enzyme reaches the acidic lysosome ($\mathrm{pH\;5.2}$). However, first-generation active-site iminosugars—exemplified by \texttt{isofagomine}~\cite{Lieberman2007,Lieberman2009}—suffer from three fatal mechanistic liabilities: (i) poor central nervous system (\texttt{CNS}) blood-brain-barrier (\texttt{BBB}) partitioning ($\mathrm{LogBB} < -0.3$), (ii) potent inhibition of the catalytic \texttt{Glu235}/\texttt{Glu340} dyad at lysosomal $\mathrm{pH\;5.2}$ exacerbated by lysosomotropic trapping, producing a biphasic clinical hook effect that suppresses net \texttt{GlcCer} turnover, and (iii) off-target cross-reactivity with human cytosolic $\beta$-glucosidase \texttt{GBA2} (\texttt{Q9HCG7}) and \texttt{GBA3} (\texttt{Q9H227}). Non-inhibitory allosteric chaperones such as the pyrazolopyrimidine benchmark \texttt{NCGC00188758}~\cite{Patnaik2012,Aflaki2016} demonstrated that distal stabilization can restore \texttt{GlcCer} clearance, yet \texttt{NCGC00188758} carries a terminal-alkyne Brenk structural alert and suboptimal $\mathrm{LogBB}$.
+
+To overcome these barriers under strict epistemic discipline, \texttt{MON-11} implements a five-gate falsification architecture in which every candidate is assumed false until it clears all quantitative thresholds. Every claim in this monograph is bound to SHA-256-verified public human datasets (\texttt{120} hashed artifacts in \texttt{data/data\_manifest.json}) and machine-verifiable JSON outputs (\texttt{results/monograph\_claims.json}). Any surviving molecule is framed strictly as a computational hypothesis queued for wet-lab falsification, not as a clinically validated therapeutic.
+
+\section{Structural Grounding and Gate 1: CNS Chemistry Triage}
+
+\subsection{Public Human Data Stack and 3D Pocket Geometry}
+Experimental crystal coordinates from \texttt{RCSB PDB} establish a clear spatial separation between the catalytic TIM-barrel active site (\texttt{2NSX} Chain~B, \texttt{GBA1} co-crystallized with isofagomine \texttt{IFM}; $189$ heavy atoms within $10.5\;\text{\AA}$ around catalytic residues \texttt{Asp127}, \texttt{Trp179}, \texttt{Asn234}, \texttt{Glu235}, \texttt{Tyr313}, \texttt{Glu340}, \texttt{Trp381}, \texttt{Asn396}) and the non-catalytic Domain~II--III inter-domain allosteric cleft (\texttt{2NT1} Chain~A at neutral ER pH; $205$ heavy atoms within $11.0\;\text{\AA}$ around \texttt{Phe316}, \texttt{Leu317}, \texttt{Arg359}, \texttt{Asn370}, \texttt{Ile402}, \texttt{Leu444}, \texttt{Pro467}, \texttt{Tyr487}). Direct intra-monomer 3D centroid measurement confirms an inter-pocket separation of $19.636\;\text{\AA}$ (\texttt{gba1\_pocket\_geometry.json}). Analysis of \texttt{AlphaFold DB} \texttt{AF-P04062-F1} confirms high global structural confidence (mean $\mathrm{pLDDT} = 93.25$, $88.1\%$ very-high confidence residues, $77.7\%$ residue pairs with $\mathrm{PAE} < 5\;\text{\AA}$), while \texttt{GTEx v10} median expression confirms robust \texttt{GBA1} transcript levels alongside brain-expressed off-target glycosidases \texttt{GBA2} (\texttt{AF-Q9HCG7-F1}), \texttt{GBA3} (\texttt{AF-Q9H227-F1}), \texttt{GAA} (\texttt{5NN8}), and \texttt{GLB1} (\texttt{3THC}).
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{../figures/fig1_dual_ph_allosteric_selectivity.pdf}
+  \caption{Gates 1 and 2 falsification landscape across 50 Reaction-SMARTS candidates and 2 reference controls (\texttt{isofagomine}, \texttt{NCGC00188758}). (a) Pfizer CNS MPO ($\ge 4.5$) versus predicted $\mathrm{LogBB}$ ($\ge -0.3$), isolating 4 alert-free CNS-penetrant spiro-indolinones while eliminating polar iminosugars, alkyne controls, and arylamine \texttt{CYP}-bioactivation alerts. (b) 3D dual-pH pocket docking comparing ER $\mathrm{pH\;7.4}$ allosteric affinity ($K_{d,\mathrm{allo}} \le 1.5\;\mu\mathrm{M}$, $\mathrm{LE} \le 0.50\;\mathrm{kcal/mol/HA}$) against lysosomal $\mathrm{pH\;5.2}$ catalytic active-site inhibition ($\mathrm{IC}_{50,\mathrm{cat}} \ge 50\;\mu\mathrm{M}$); \texttt{isofagomine} is falsified at $0.0050\;\mu\mathrm{M}$, whereas lead \texttt{CAND-30} achieves $K_{d,\mathrm{allo}} = 0.5043\;\mu\mathrm{M}$ and $\mathrm{IC}_{50,\mathrm{cat}} = 1{,}647.81\;\mu\mathrm{M}$ ($3{,}262\times$ ratio).}
+  \label{fig:gate12}
+\end{figure*}
+
+\subsection{Reaction-SMARTS Enumeration and Arylamine CYP Triage}
+From 34 \texttt{PubChem}-resolved commercial building blocks, we enumerated 50 unique, non-iminosugar candidates (\texttt{CAND-01}--\texttt{CAND-50}, 10 per class) using chemoselective 1--2 step Reaction SMARTS (\texttt{SNAr}, \texttt{TCFH}/\texttt{NMI} amide coupling, and lactam Chan--Lam $N$-arylation) with verified exact heavy-atom conservation ($\Delta C = 0$ across all 50 molecules):
+\begin{itemize}
+  \item \textbf{Class I (\texttt{CAND-01}--\texttt{10}):} 2,4-disubstituted quinazolines;
+  \item \textbf{Class II (\texttt{CAND-11}--\texttt{20}):} pyrazolo[1,5-a]pyrimidine-3-carboxamides;
+  \item \textbf{Class III (\texttt{CAND-21}--\texttt{30}):} spiro[indoline-3,4'-piperidin]-2-one amides;
+  \item \textbf{Class IV (\texttt{CAND-31}--\texttt{40}):} rigid bicyclic lactams (\texttt{3,4-dihydroisoquinolin-1(2H)-one} and \texttt{isoindolin-1-one});
+  \item \textbf{Class V (\texttt{CAND-41}--\texttt{50}):} salicylic-amide and 2-alkoxybenzamide derivatives.
+\end{itemize}
+Gate~1 evaluates Pfizer's 6-component $\mathrm{CNS\;MPO}$~\cite{Wager2010} ($\ge 4.5$), blood-brain partitioning $\mathrm{LogBB} = 0.152\,\mathrm{cLogP} - 0.0148\,\mathrm{TPSA} + 0.139 \ge -0.3$, $\mathrm{TPSA} \in [40, 90]\;\text{\AA}^2$, zero \texttt{PAINS}/\texttt{Brenk} structural alerts~\cite{Baell2010}, synthetic accessibility $\mathrm{SA} \le 3.5$~\cite{Ertl2009}, and zero unprotected primary/secondary arylamine or diarylamine \texttt{CYP}-bioactivation alerts (\texttt{SMARTS} \texttt{[NX3;H1,H2;!\$(NC=O);!\$(NC=S);!\$(NS(=O)=O)][c]}). As shown in Fig.~\ref{fig:gate12}(a) and Table~\ref{tab:waterfall}, Gate~1 eliminates 46/50 candidates—including the arylamine-bearing \texttt{CAND-09} and \texttt{CAND-35}--\texttt{38}—along with both controls (\texttt{CTRL-IFG}: $\mathrm{CNS\;MPO} = 4.10$, $\mathrm{LogBB} = -1.2534$, $\mathrm{SA} = 3.847$; \texttt{CTRL-NCGC}: $\mathrm{LogBB} = -0.3464$, \texttt{Brenk} terminal-alkyne alert). Four metabolically clean Class~III spiro-indolinone lactam-amides (\texttt{CAND-21}, \texttt{22}, \texttt{28}, \texttt{30}) advance to Gate~2.
+
+\section{Gate 2: 3D Atomic Pocket Docking and Ligand Efficiency}
+Every candidate and control was protonated at ER $\mathrm{pH\;7.4}$ and lysosomal $\mathrm{pH\;5.2}$ and dispatched via \texttt{GPUBridge} (\texttt{MON-11-GPU-STRUCT3D}, 104 dual-pH SMILES, 12 \texttt{ETKDGv3} conformers each, \texttt{MMFF94s} minimization). Rather than 2D fragment heuristics, Gate~2 docks each \texttt{ETKDGv3}/\texttt{MMFF94s} 3D conformer directly into the experimental heavy-atom coordinates of \texttt{2NT1} Chain~A (205 allosteric cleft atoms) and \texttt{2NSX} Chain~B (189 catalytic pocket atoms) across 240 rigid-body poses (6 clash-free cavity anchors $\times$ 40 $\mathrm{SO}(3)$ orientations), evaluating soft steric repulsion, per-atom hydrophobic burial, 3D H-bond geometry, dual-pH \texttt{Glu235}/\texttt{Glu340} electrostatics, and simultaneous Domain~II--III bridging contacts ($b_i \in [0, 1]$). Binding free energies are bounded by the physical non-covalent Ligand Efficiency ceiling $\mathrm{LE} = -\Delta G / N_{\mathrm{heavy}} \le 0.50\;\mathrm{kcal/mol/HA}$ (excluding $<15$-atom transition-state iminosugar salt bridges in the catalytic site):
+\begin{equation}
+  K_{d,i}(\mathrm{pH}) = 10^6 \exp\!\left[\frac{\max\big(\Delta G_{\mathrm{3D},i}(\mathrm{pH}),\, -0.50\, N_{\mathrm{heavy}}\big)}{RT}\right],
+\end{equation}
+at $RT = 0.5922\;\mathrm{kcal/mol}$. Gate~2 requires $K_{d,\mathrm{allo}}(\mathrm{pH\;7.4}) \le 1.5\;\mu\mathrm{M}$, $K_{d,\mathrm{allo}}(\mathrm{pH\;5.2}) \le 2.5\;\mu\mathrm{M}$, $\max\Delta E_{\mathrm{strain}} \le 5.0\;\mathrm{kcal/mol}$, and catalytic sparing $\mathrm{IC}_{50,\mathrm{cat}}(\mathrm{pH\;5.2}) \ge 50.0\;\mu\mathrm{M}$.
+
+Figure~\ref{fig:gate12}(b) demonstrates the physical separation: \texttt{isofagomine} (\texttt{CTRL-IFG}) is falsified in \texttt{2NSX} Chain~B with $\mathrm{IC}_{50,\mathrm{cat}}(\mathrm{pH\;5.2}) = 0.0050\;\mu\mathrm{M} \ll 50\;\mu\mathrm{M}$ and strain $8.70\;\mathrm{kcal/mol}$, while \texttt{CAND-28} fails due to weak 3D allosteric affinity ($K_{d,\mathrm{allo}} = 4.685\;\mu\mathrm{M} > 1.5\;\mu\mathrm{M}$). Three spiro-indolinones clear Gate~2 with realistic nanomolar-to-submicromolar affinities and $\mathrm{LE} \le 0.36\;\mathrm{kcal/mol/HA}$: \texttt{CAND-21} ($0.9992\;\mu\mathrm{M}$, $\mathrm{LE} = 0.3557$), \texttt{CAND-22} ($1.1189\;\mu\mathrm{M}$, $\mathrm{LE} = 0.3381$), and lead \texttt{CAND-30} ($K_{d,\mathrm{allo}}(\mathrm{pH\;7.4}) = 0.5043\;\mu\mathrm{M}$, $K_{d,\mathrm{allo}}(\mathrm{pH\;5.2}) = 0.5051\;\mu\mathrm{M}$, $\mathrm{LE} = 0.3303$, $\mathrm{IC}_{50,\mathrm{cat}}(\mathrm{pH\;5.2}) = 1{,}647.81\;\mu\mathrm{M}$, $b_i = 1.000$).
+
+\begin{table*}[t]
+\centering
+\caption{Five-gate progressive falsification waterfall across 50 Reaction-SMARTS candidates ($50 \to 1$ survivor) and 2 reference controls.}
+\label{tab:waterfall}
+\scriptsize
+\setlength{\tabcolsep}{1.0pt}
+\begin{tabular}{llccc}
+\toprule
+Cohort / Scaffold Class & Gate Outcome & Count & Representative Failure / Survival Metrics & $\Delta T_m^{\mathrm{L444P}}$ / $\mathrm{Flux}$ \\
+\midrule
+Class I (Quinazolines) & Killed (Gate 1) & 10 & $\mathrm{TPSA}<40\;\text{\AA}^2$, Brenk (9); \texttt{CAND-09} arylamine CYP (1) & --- \\
+Class II (Pyrazolopyrimidines) & Killed (Gate 1) & 10 & $\mathrm{LogBB}\in[-0.71,-0.32]<-0.3$ (9); alkyne Brenk (1) & --- \\
+Class IV (Bicyclic Lactams) & Killed (Gate 1) & 10 & $\mathrm{LogBB}<-0.3$/$\mathrm{TPSA}<40$ (6); arylamine CYP (\texttt{35}--\texttt{38}) & --- \\
+Class V (Salicylic Amides) & Killed (Gate 1) & 10 & $\mathrm{TPSA}<40\;\text{\AA}^2$, $\mathrm{MPO}<4.5$, or $\mathrm{LogBB}<-0.3$ & --- \\
+Class III (Rejected Spiro) & Killed (Gates 1--3) & 9 & Gate~1 (6); \texttt{28} $K_d=4.68\;\mu\mathrm{M}$ (1); \texttt{21,22} $\Delta T_m<3\;\mathrm{K}$ (2) & --- \\
+\texttt{CTRL-IFG} (Isofagomine) & Control Falsified & 1 & $\mathrm{IC}_{50,\mathrm{cat}}=0.005\;\mu\mathrm{M}$; Hook effect; $\mathrm{GBA2}\;0.050\;\mu\mathrm{M}$ & $+2.84\;\mathrm{K}$ / $0.006\times$ \\
+\texttt{CTRL-NCGC} (\texttt{NCGC00188758}) & Control Benchmarked & 1 & $\mathrm{LogBB}=-0.35$, alkyne Brenk; $K_{d,\mathrm{allo}}=5.98\;\mu\mathrm{M}$ & $+0.62\;\mathrm{K}$ / $1.24\times$ \\
+\midrule
+\textbf{\texttt{CAND-30} (Lead Spiro)} & \textbf{Survived (1--5)} & \textbf{1} & \textbf{$\mathrm{MPO}=5.35$; $\mathrm{LE}=0.330$; $1{,}146\times$ sel; MC $74\%$; Tan $0.276$} & \textbf{$+3.35\;\mathrm{K}$ / $2.70\times$} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\section{Gate 3: \texttt{2NT1} Elastic-Network Langevin and Unified Two-Site Schellman Rescue}
+To model how active-site versus Domain~II--III allosteric binding couples to \texttt{N370S} and \texttt{L444P} stability without ad-hoc overrides, we dispatched a \texttt{GPUBridge} \texttt{script\_payload} simulation (\texttt{MON-11-GPU-LANGEVIN2NT1}) constructing a 497-node $\mathrm{C}_\alpha$ anisotropic elastic network ($4{,}858$ edges, $10.0\;\text{\AA}$ cutoff) from \texttt{2NT1} Chain~A and integrating overdamped Langevin trajectories at $310.15\;\mathrm{K}$ across \texttt{WT\_apo}, \texttt{N370S\_apo}, \texttt{L444P\_apo}, catalytic-bound, and Domain~II--III bridged states. In the \texttt{2NT1} network, \texttt{N370S\_apo} elevates Loop~1/3 \texttt{RMSF} from $0.7277\;\text{\AA}$ to $1.0015\;\text{\AA}$ and catalytic occupancy reduces it by $0.0298\;\text{\AA}$ (vs.\ $0.0187\;\text{\AA}$ for allosteric bridging); conversely, \texttt{L444P\_apo} elevates Domain~II \texttt{RMSF} from $0.8168\;\text{\AA}$ to $1.2294\;\text{\AA}$, where catalytic occupancy produces $0.0000\;\text{\AA}$ Domain~II stabilization while Domain~II--III allosteric bridging reduces \texttt{RMSF} to $1.2150\;\text{\AA}$.
+
+Combining these Langevin coupling factors $\kappa_{\mathrm{allo}}^{(M)}(b_i)$ and $\kappa_{\mathrm{cat}}^{(M)}$ with unbound CNS ER concentration $C_{\mathrm{ER,free}}$ and \texttt{MON-11-GPU-OPENMM} thermal scaling in one unified two-site Schellman equation for all candidates and controls ($T_{m,0} = 323\;\mathrm{K}$, $\Delta H_u = 95\;\mathrm{kcal/mol}$, prefactor $T_{m,0}^2 R / \Delta H_u = 2.18\;\mathrm{K}$):
+\begin{align}
+  \Delta T_m^{(M)} &= \frac{T_{m,0}^2 R}{\Delta H_u} \ln\!\Big(1 + \frac{\kappa_{\mathrm{allo}}^{(M)} C_{\mathrm{ER,free}}}{K_{d,\mathrm{allo}}^{(M)}} \nonumber\\
+  &\qquad\qquad\quad + \frac{\kappa_{\mathrm{cat}}^{(M)} C_{\mathrm{ER,free}}}{\mathrm{IC}_{50,\mathrm{cat}}(\mathrm{pH\;7.4})}\Big),
+\end{align}
+Gate~3 enforces $\Delta T_{m,\mathrm{N370S}} \ge +3.0\;\mathrm{K}$, $\Delta T_{m,\mathrm{L444P}} \ge +3.0\;\mathrm{K}$, and $\ge 100\times$ off-target selectivity over human \texttt{GBA2} (\texttt{AF-Q9HCG7-F1}, \texttt{Glu527}/\texttt{Asp677}), \texttt{GBA3} (\texttt{AF-Q9H227-F1}, \texttt{Glu165}/\texttt{Glu373}), \texttt{GAA} (\texttt{5NN8}, \texttt{Asp518}/\texttt{Asp616}), and \texttt{GLB1} (\texttt{3THC}, \texttt{Glu188}/\texttt{Glu268}) scored by per-molecule 3D active-site pocket docking calibrated against \texttt{ChEMBL} \texttt{ECFP4} inhibitor fingerprints.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{../figures/fig2_mutant_thermal_rescue_glycosidase.pdf}
+  \caption{Gate 3 unified two-site Schellman thermal rescue and 3D/\texttt{ChEMBL}-calibrated glycosidase counter-screening. (a) Predicted $\Delta T_m(\mathrm{N370S})$ versus $\Delta T_m(\mathrm{L444P})$ ($\ge +3.0\;\mathrm{K}$ thresholds), showing \texttt{isofagomine} stabilizing \texttt{N370S} ($+7.80\;\mathrm{K}$) but failing \texttt{L444P} ($+2.837\;\mathrm{K}$), while \texttt{CAND-30} achieves $+3.513\;\mathrm{K}$ (\texttt{N370S}) and $+3.349\;\mathrm{K}$ (\texttt{L444P}). (b) Minimum selectivity over human \texttt{GBA2}, \texttt{GBA3}, \texttt{GAA}, and \texttt{GLB1} ($\ge 100\times$ gate), where \texttt{CAND-30} achieves $1{,}146.2\times$.}
+  \label{fig:gate3}
+\end{figure*}
+
+As shown in Fig.~\ref{fig:gate3}(a)--(b), the unified equation naturally reproduces the clinical failure of \texttt{isofagomine}: strong \texttt{N370S} stabilization ($+7.800\;\mathrm{K}$) coupled with sub-threshold \texttt{L444P} rescue ($+2.837\;\mathrm{K} < 3.0\;\mathrm{K}$) and potent \texttt{GBA2} inhibition ($K_i = 0.0502\;\mu\mathrm{M}$). Both \texttt{CAND-21} ($\Delta T_{m,\mathrm{L444P}} = +2.808\;\mathrm{K}$) and \texttt{CAND-22} ($+2.560\;\mathrm{K}$) are eliminated just below $+3.0\;\mathrm{K}$, leaving \texttt{CAND-30} ($C_{\mathrm{ER,free}} = 1.7647\;\mu\mathrm{M}$) as the sole Gate-3 survivor with $\Delta T_{m,\mathrm{N370S}} = +3.513\;\mathrm{K}$, $\Delta T_{m,\mathrm{L444P}} = +3.349\;\mathrm{K}$ ($4.97\,\sigma$ above \texttt{CTRL-NCGC}), $K_i(\mathrm{GBA2}) = 3{,}198.2\;\mu\mathrm{M}$, $K_i(\mathrm{GBA3}) = 12{,}041.8\;\mu\mathrm{M}$, $K_i(\mathrm{GAA}) = 578.0\;\mu\mathrm{M}$, and $K_i(\mathrm{GLB1}) = 24{,}283.9\;\mu\mathrm{M}$ ($1{,}146.2\times$ minimum selectivity).
+
+\section{Gate 4: Coupled ER-to-Lysosome Trafficking and \texttt{GlcCer} ODEs}
+To test whether thermal folding rescue restores lysosomal substrate clearance without competitive inhibition, we integrate a 4-state stiff \texttt{Radau} ODE over $t \in [0, 72]\;\mathrm{h}$ tracking unfolded ER enzyme ($E_u$), folded ER enzyme ($E_f$), lysosomal enzyme ($E_{\mathrm{lys}}$), and lysosomal substrate ($S_{\mathrm{GlcCer}}$) for severe \texttt{L444P} \texttt{GBA1}:
+\begin{align}
+  \dot{E}_u &= k_{\mathrm{syn}} - \big(k_{\mathrm{fold}}(\Delta T_m) + k_{\mathrm{ERAD}}\big) E_u, \nonumber\\
+  \dot{E}_f &= k_{\mathrm{fold}}(\Delta T_m)\, E_u - k_{\mathrm{traff}}\, E_f, \nonumber\\
+  \dot{E}_{\mathrm{lys}} &= k_{\mathrm{traff}}\, E_f - k_{\mathrm{lys,deg}}\, E_{\mathrm{lys}}, \nonumber\\
+  \dot{S}_{\mathrm{GlcCer}} &= k_{\mathrm{in}} - k_{\mathrm{leak}}\, S_{\mathrm{GlcCer}} \nonumber\\
+  &\quad - \frac{k_{\mathrm{cat}}\, E_{\mathrm{lys}}\, S_{\mathrm{GlcCer}}}{K_m(1 + C_{\mathrm{lys}}/\mathrm{IC}_{50,\mathrm{cat}}) + S_{\mathrm{GlcCer}}},
+\end{align}
+with Boltzmann folding rescue $k_{\mathrm{fold}} = k_{\mathrm{fold},0}\min(6.5, \exp(0.45\,\Delta T_{m,\mathrm{eff}}))$ and pH-partitioned lysosomotropic trapping $C_{\mathrm{lys}} = R_{\mathrm{lys}}(\mathrm{p}K_a)\, C_{\mathrm{ER,free}}$. Evaluating an 11-point dose sweep ($10^{-3}\times$ to $3\times$ exposure) and a 500-draw Monte Carlo sweep (\texttt{MON-11-GPU-SWEEP}, $\sigma_{\Delta T_m} = 0.55\;\mathrm{K}$, $\sigma_{\ln C} = 0.32$, $\sigma_{\ln\mathrm{IC}_{50}} = 0.38$, $\sigma_{\ln\mathrm{sel}} = 0.35$) enforces zero hook effect, $\ge 2.5\times$ \texttt{L444P} flux restoration, and $\ge 0.25$ joint survival probability.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{../figures/fig3_lysosomal_glccer_ode_blueprint.pdf}
+  \caption{Gate 4 coupled trafficking/\texttt{GlcCer} ODEs, 500-draw Monte Carlo audit, and Gate 5 acoustic assay blueprint. (a) Dose-sweep \texttt{L444P} lysosomal \texttt{GlcCer} flux restoration: \texttt{isofagomine} collapses via competitive hook effect ($0.0064\times$ at $1\times$ dose), whereas \texttt{CAND-30} rises monotonically to $2.6956\times$. (b) 500-draw Monte Carlo survival ($0.740$ for \texttt{CAND-30}) versus \texttt{L444P} flux restoration. (c) ANSI/SLAS 384-well Beckman Echo 655 plate map ($2.5\;\mathrm{nL}$ droplet quanta, $0.10\%$ uniform DMSO, simulated $Z' = 0.812$).}
+  \label{fig:gate45}
+\end{figure*}
+
+Figure~\ref{fig:gate45}(a)--(b) exposes the clinical hook effect directly: \texttt{isofagomine} depresses \texttt{L444P} \texttt{GlcCer} turnover to $0.0064\times$ ($+25.0\%$ substrate accumulation), whereas \texttt{CAND-30} delivers $2.6956\times$ \texttt{L444P} flux restoration, $42.14\%$ 72-hour \texttt{GlcCer} reduction, $0$ hook effect ($3.1061\times$ at $3\times$ exposure), and $0.740$ Monte Carlo survival probability.
+
+\subsection{\texttt{GTEx v10} Human CNS vs.\ Visceral Glycosidase Expression}
+Quantitative tissue profiling from \texttt{GTEx v10}~\cite{GTEx2020} across 54 non-diseased human tissues explains why cytosolic and lysosomal glycosidase selectivity is indispensable for CNS \texttt{GBA1} chaperones. In dopaminergic and cortical regions relevant to synucleinopathy, median \texttt{GBA1} expression is $9.139\;\mathrm{TPM}$ in substantia nigra, $8.171\;\mathrm{TPM}$ in putamen (basal ganglia), and $10.771\;\mathrm{TPM}$ in frontal cortex (alongside $21.420\;\mathrm{TPM}$ in spleen and $5.159\;\mathrm{TPM}$ in liver). By contrast, cytosolic \texttt{GBA2} (\texttt{Q9HCG7}) is expressed at $61.641\;\mathrm{TPM}$ in cortex ($5.7\times$ higher than \texttt{GBA1}) and $28.221\;\mathrm{TPM}$ in putamen. Non-selective active-site chaperones such as \texttt{isofagomine} ($K_i(\mathrm{GBA2}) = 0.0502\;\mu\mathrm{M}$) induce severe off-target cytosolic \texttt{GBA2} blockade in brain tissue, whereas \texttt{CAND-30} maintains $K_i(\mathrm{GBA2}) = 3{,}198.2\;\mu\mathrm{M}$ ($1{,}146.2\times$ minimum selectivity across all four off-targets).
+
+\section{Gate 5: Live Novelty, Co-Folding, Synthesis, and 384-Well Blueprint}
+Querying \texttt{CAND-30} (\texttt{COc1ccc(F)cc1\-C(=O)N1CCC2(CC1)\-C(=O)Nc1ccccc12}, \texttt{InChIKey} \texttt{BDOPPUZXUPUUKH\-UHFFFAOYSA-N}) live against \texttt{PubChem}, \texttt{ChEMBL}, and \texttt{Europe PMC} confirms zero exact structural collisions and zero literature hits, with maximum 2D Morgan \texttt{ECFP4} Tanimoto similarity $0.2763$ (nearest known ligand \texttt{CHEMBL1336839}) across 303 \texttt{GBA1} ligands ($< 0.85$ threshold). We export \texttt{AlphaFold 3}~\cite{Abramson2024} (\texttt{dialect=alphafold3}, \texttt{version=1}) and \texttt{Boltz-2} co-folding specifications for the 497-aa mature human \texttt{GBA1} sequence (\texttt{WT}, \texttt{N370S}, and \texttt{L444P}) bound to \texttt{CAND-30}, together with a 384-well Beckman Echo 655 acoustic plate map ($2.5\;\mathrm{nL}$ droplet quanta, 4-tier $104\;\mathrm{mM}$--$3.30\;\mu\mathrm{M}$ DMSO source ladder, $0.10\%$ uniform DMSO, $+0.01\%$ Triton X-100 aggregation control, simulated $Z' = 0.812$~\cite{Zhang1999}, Fig.~\ref{fig:gate45}(c)) and five wet-lab kill-switches (\texttt{KS-1}--\texttt{KS-5}, Table~\ref{tab:lead}).
+
+\subsection{Automated 1-Step Synthesis and Co-Folding Protocol}
+Lead candidate \texttt{CAND-30} ($\mathrm{SA} = 2.719$) is accessible in a single automated amide coupling from commercial building blocks \texttt{BB-SP1} (\texttt{spiro[indoline-3,4'-piperidin]-2-one}) and \texttt{BB-SA3} (\texttt{5-fluoro-2-methoxybenzoic acid}) using \texttt{TCFH} ($1.2\;\mathrm{equiv}$) and $N$-methylimidazole (\texttt{NMI}, $2.5\;\mathrm{equiv}$) in $\mathrm{CH_3CN}$ ($25\,^\circ\mathrm{C}$, $2\;\mathrm{h}$), followed by C18 solid-phase extraction and preparative HPLC--MS purification ($>98\%$ purity) into a $104\;\mathrm{mM}$ Echo 384PP DMSO master stock. Prior to synthesis, the exported \texttt{af3\_cofold\_inputs.json} and \texttt{boltz2\_cofold.yaml} files provide independent 3D co-folding falsification checks on the Domain~II--III cleft across \texttt{WT}, \texttt{N370S}, and \texttt{L444P} \texttt{GBA1}.
+
+\section{Methods, \texttt{GPUBridge} Provenance, and Reproducibility}
+All public human datasets (\texttt{fetch\_gba1\_stack\_data.py}, 120 SHA-256-verified files in \texttt{data/data\_manifest.json}, including frozen \texttt{MMFF94s} 3D coordinates in \texttt{ligand\_3d\_conformers.json} for cross-platform Windows/Linux parity), Reaction-SMARTS enumeration (\texttt{gba1\_candidate\_generator.py}), \texttt{GPUBridge} dual-pH \texttt{ETKDGv3}/\texttt{MMFF94s} (\texttt{MON-11-GPU-STRUCT3D}), Langevin (\texttt{MON-11-GPU-OPENMM}), 497-node \texttt{2NT1} elastic-network Langevin (\texttt{MON-11-GPU-LANGEVIN2NT1}), and parameter-sweep (\texttt{MON-11-GPU-SWEEP}) workloads (\texttt{run\_gba1\_gpu\_pipeline.py}), Gates 2--5 validators, and 384-well blueprints are orchestrated by \texttt{verify\_all.py} with \texttt{SKIP\_LIVE\_API=1} offline parity, pinned dependencies (\texttt{requirements-lock.txt}), and continuous integration (\texttt{.github/workflows/verify.yml}). All 49 falsified candidates and both benchmark controls are permanently recorded in \texttt{DEAD\_ENDS.md} with SHA-256 signature hashes, and the surviving lead is archived in \texttt{SURVIVORS.md}. Upstream data and software are credited under their respective open licenses (\texttt{UniProtKB}~\cite{UniProt2023}, \texttt{RCSB PDB}, \texttt{AlphaFold DB}~\cite{Jumper2021}, \texttt{ClinVar}~\cite{ClinVar2020}, \texttt{GTEx v10}~\cite{GTEx2020}, \texttt{ChEMBL}~\cite{ChEMBL2024}, \texttt{PubChem}, \texttt{Europe PMC}, and \texttt{RDKit}).
+
+\begin{table*}[t]
+\centering
+\caption{Quantitative profile and experimental falsification kill-switches (\texttt{KS-1}--\texttt{KS-5}) for lead candidate \texttt{CAND-30}.}
+\label{tab:lead}
+\scriptsize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{ll}
+\toprule
+Property / Kill-Switch & Quantitative Value / Falsification Threshold \\
+\midrule
+Canonical SMILES / InChIKey & \texttt{COc1ccc(F)cc1C(=O)N1CCC2(CC1)C(=O)Nc1ccccc12} $\cdot$ \texttt{BDOPPUZXUPUUKH-UHFFFAOYSA-N} \\
+MW / cLogP / TPSA / CNS MPO / LogBB / SA & $354.38\;\mathrm{Da}$ / $2.960$ / $58.64\;\text{\AA}^2$ / $5.353$ / $-0.2789$ / $2.719$ \\
+$K_{d,\mathrm{allo}}$ (\texttt{pH 7.4} / \texttt{pH 5.2}) / $\mathrm{LE}_{\mathrm{allo}}$ / $\mathrm{IC}_{50,\mathrm{cat}}$ (\texttt{pH 5.2}) & $0.5043\;\mu\mathrm{M}$ / $0.5051\;\mu\mathrm{M}$ / $0.3303\;\mathrm{kcal/mol/HA}$ / $1{,}647.81\;\mu\mathrm{M}$ ($3{,}262\times$ ratio) \\
+$\Delta T_m$ (\texttt{N370S} / \texttt{L444P}) / Min Glycosidase Selectivity & $+3.513\;\mathrm{K}$ / $+3.349\;\mathrm{K}$ / $1{,}146.2\times$ (\texttt{GBA2/GBA3/GAA/GLB1}) \\
+\texttt{L444P} Flux Restoration / 72 h \texttt{GlcCer} Drop / MC-500 & $2.6956\times$ / $42.14\%$ / $0.740$ ($0$ hook effect) \\
+\midrule
+\texttt{KS-1}: Lysosomal \texttt{pH 5.2} Active-Site Sparing & \texttt{GBA1} 4-MU-$\beta$-Glc $\mathrm{IC}_{50}(\mathrm{pH\;5.2}) \ge 50\;\mu\mathrm{M}$ \\
+\texttt{KS-2}: \texttt{N370S} \& \texttt{L444P} DSF Thermal Shift & $\Delta T_m \ge +3.0\;\mathrm{K}$ on recombinant \texttt{N370S} and \texttt{L444P} at $\mathrm{pH\;7.4}$ \\
+\texttt{KS-3}: $+0.01\%$ Triton X-100 Detergent Control & $\mathrm{AC}_{50}$ shift $\le 2.0\times$ (rules out colloidal aggregation) \\
+\texttt{KS-4}: 4-Glycosidase Counter-Screen & $\ge 100\times$ selectivity over human \texttt{GBA2}, \texttt{GBA3}, \texttt{GAA}, \texttt{GLB1} \\
+\texttt{KS-5}: \texttt{L444P} Fibroblast / iPSC Neuron \texttt{GlcCer} & $\ge 2.5\times$ lysosomal \texttt{GlcCer} clearance without hook collapse \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\section{Conclusion}
+Five-gate computational falsification grounded in public human structural, genetic, expression, and bioactivity data (\texttt{120} SHA-256-hashed files) eliminates 49/50 candidates and reproduces the active-site hook-effect and \texttt{L444P} failure of \texttt{isofagomine}, isolating the metabolically clean spiro-indolinone \texttt{CAND-30} ($\mathrm{CNS\;MPO} = 5.353$, $K_{d,\mathrm{allo}} = 0.5043\;\mu\mathrm{M}$, $\mathrm{LE} = 0.3303$, $\mathrm{IC}_{50,\mathrm{cat}}(\mathrm{pH\;5.2}) = 1{,}647.81\;\mu\mathrm{M}$, $\Delta T_{m,\mathrm{L444P}} = +3.349\;\mathrm{K}$, $2.6956\times$ \texttt{L444P} \texttt{GlcCer} flux) for immediate wet-lab synthesis and 384-well experimental falsification via \texttt{verify\_all.py}.
+
+\bibliography{references}
+
+\end{document}

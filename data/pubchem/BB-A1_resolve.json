@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        9964
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 9964,
+          "SMILES": "C1=CC(=CC=C1C(F)(F)F)N",
+          "ConnectivitySMILES": "C1=CC(=CC=C1C(F)(F)F)N",
+          "InChIKey": "ODGIMMLDVSWADK-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

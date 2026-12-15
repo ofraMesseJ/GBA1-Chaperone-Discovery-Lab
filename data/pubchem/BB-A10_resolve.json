@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        23111887
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 23111887,
+          "SMILES": "C1C2(CN1)COC2",
+          "ConnectivitySMILES": "C1C2(CN1)COC2",
+          "InChIKey": "HPJALMWOZYIZGE-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        1910189
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 1910189,
+          "SMILES": "C1=CN2C(=C(C=N2)C(=O)O)N=C1",
+          "ConnectivitySMILES": "C1=CN2C(=C(C=N2)C(=O)O)N=C1",
+          "InChIKey": "HNYVPKNVKSTVJO-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

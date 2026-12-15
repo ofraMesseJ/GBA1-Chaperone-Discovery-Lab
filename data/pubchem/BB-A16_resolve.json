@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        285645
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 285645,
+          "SMILES": "B(C1=CC=C(C=C1)F)(O)O",
+          "ConnectivitySMILES": "B(C1=CC=C(C=C1)F)(O)O",
+          "InChIKey": "LBUNNMJLXWQQBY-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

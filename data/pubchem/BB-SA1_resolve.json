@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        11370
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 11370,
+          "SMILES": "COC1=CC=CC=C1C(=O)O",
+          "ConnectivitySMILES": "COC1=CC=CC=C1C(=O)O",
+          "InChIKey": "ILUJQPXNXACGAN-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

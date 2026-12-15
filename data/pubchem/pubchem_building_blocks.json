@@ -1,0 +1,292 @@
+{
+  "building_blocks": [
+    {
+      "id": "BB-Q1",
+      "name": "2,4-dichloroquinazoline",
+      "role": "quinazoline_core",
+      "cid": 252886,
+      "smiles": "C1=CC=C2C(=C1)C(=NC(=N2)Cl)Cl",
+      "inchikey": "TUQSVSYUEBNNKQ-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-Q2",
+      "name": "4-chloro-2-methylquinazoline",
+      "role": "quinazoline_core",
+      "cid": 2785421,
+      "smiles": "CC1=NC2=CC=CC=C2C(=N1)Cl",
+      "inchikey": "HAAZMOAXEMIBAJ-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-PP1",
+      "name": "pyrazolo[1,5-a]pyrimidine-3-carboxylic acid",
+      "role": "pyrazolopyrimidine_core",
+      "cid": 1910189,
+      "smiles": "C1=CN2C(=C(C=N2)C(=O)O)N=C1",
+      "inchikey": "HNYVPKNVKSTVJO-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-PP2",
+      "name": "5-methylpyrazolo[1,5-a]pyrimidine-3-carboxylic acid",
+      "role": "pyrazolopyrimidine_core",
+      "cid": 50987756,
+      "smiles": "CC1=NC2=C(C=NN2C=C1)C(=O)O",
+      "inchikey": "CADNVJNUYBVVFU-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-SP1",
+      "name": "spiro[indoline-3,4'-piperidin]-2-one",
+      "role": "spiro_indolinone_core",
+      "cid": 18435788,
+      "smiles": "C1CNCCC12C3=CC=CC=C3NC2=O",
+      "inchikey": "SXOVJOBXZPCKRA-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-BL1",
+      "name": "3,4-dihydroisoquinolin-1(2H)-one",
+      "role": "bicyclic_lactam_core",
+      "cid": 150896,
+      "smiles": "C1CNC(=O)C2=CC=CC=C21",
+      "inchikey": "YWPMKTWUFVOFPL-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-BL2",
+      "name": "5-bromoisoindolin-1-one",
+      "role": "bicyclic_lactam_core",
+      "cid": 22607119,
+      "smiles": "C1C2=C(C=CC(=C2)Br)C(=O)N1",
+      "inchikey": "WJNKJYJCWXMBNV-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-SA1",
+      "name": "2-methoxybenzoic acid",
+      "role": "salicylic_amide_core",
+      "cid": 11370,
+      "smiles": "COC1=CC=CC=C1C(=O)O",
+      "inchikey": "ILUJQPXNXACGAN-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-SA2",
+      "name": "2-hydroxybenzoic acid",
+      "role": "salicylic_amide_core",
+      "cid": 338,
+      "smiles": "C1=CC=C(C(=C1)C(=O)O)O",
+      "inchikey": "YGSDEFSMJLZEOE-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-SA3",
+      "name": "5-fluoro-2-methoxybenzoic acid",
+      "role": "salicylic_amide_core",
+      "cid": 2737364,
+      "smiles": "COC1=C(C=C(C=C1)F)C(=O)O",
+      "inchikey": "WPXFJBPJUGMYOD-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A1",
+      "name": "4-(trifluoromethyl)aniline",
+      "role": "lipophilic_cap",
+      "cid": 9964,
+      "smiles": "C1=CC(=CC=C1C(F)(F)F)N",
+      "inchikey": "ODGIMMLDVSWADK-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A2",
+      "name": "4-fluoroaniline",
+      "role": "fluoroaryl_cap",
+      "cid": 9731,
+      "smiles": "C1=CC(=CC=C1N)F",
+      "inchikey": "KRZCOLNOCZKSDF-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A3",
+      "name": "3-chloro-4-fluoroaniline",
+      "role": "haloaryl_cap",
+      "cid": 9708,
+      "smiles": "C1=CC(=C(C=C1N)Cl)F",
+      "inchikey": "YSEMCVGMNUUNRK-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A4",
+      "name": "bicyclo[1.1.1]pentan-1-amine",
+      "role": "sp3_bridge_cap",
+      "cid": 11469065,
+      "smiles": "C1C2CC1(C2)N",
+      "inchikey": "UZDGSLINNQQTJM-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A5",
+      "name": "3,3-difluorocyclobutan-1-amine",
+      "role": "sp3_fluoro_cap",
+      "cid": 22500951,
+      "smiles": "C1C(CC1(F)F)N",
+      "inchikey": "RKATWUBDSJHPEV-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A6",
+      "name": "1-(trifluoromethyl)cyclopropan-1-amine",
+      "role": "sp3_cf3_cap",
+      "cid": 11651197,
+      "smiles": "C1CC1(C(F)(F)F)N",
+      "inchikey": "FBWOFVFUKXZXKT-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A7",
+      "name": "2-methoxyethan-1-amine",
+      "role": "polar_alkyl_cap",
+      "cid": 8018,
+      "smiles": "COCCN",
+      "inchikey": "ASUDFOJKTJLAIK-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A8",
+      "name": "morpholine",
+      "role": "alicyclic_amine",
+      "cid": 8083,
+      "smiles": "C1COCCN1",
+      "inchikey": "YNAVUWVOSKDBBP-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A9",
+      "name": "4,4-difluoropiperidine",
+      "role": "fluoropiperidine",
+      "cid": 2758352,
+      "smiles": "C1CNCCC1(F)F",
+      "inchikey": "MJOUJKDTBGXKIU-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A10",
+      "name": "2-oxa-6-azaspiro[3.3]heptane",
+      "role": "spiro_oxetane_amine",
+      "cid": 23111887,
+      "smiles": "C1C2(CN1)COC2",
+      "inchikey": "HPJALMWOZYIZGE-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A11",
+      "name": "4-aminophenol",
+      "role": "phenolic_amine",
+      "cid": 403,
+      "smiles": "C1=CC(=CC=C1N)O",
+      "inchikey": "PLIKAWJENQZMHA-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A12",
+      "name": "3,4-dimethoxyaniline",
+      "role": "electron_rich_aniline",
+      "cid": 22770,
+      "smiles": "COC1=C(C=C(C=C1)N)OC",
+      "inchikey": "LGDHZCLREKIGKJ-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A13",
+      "name": "4-nitroaniline",
+      "role": "alert_nitro_aniline",
+      "cid": 7475,
+      "smiles": "C1=CC(=CC=C1N)[N+](=O)[O-]",
+      "inchikey": "TYMLOMAKGOJONV-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A14",
+      "name": "prop-2-yn-1-amine",
+      "role": "alert_alkyne_amine",
+      "cid": 239041,
+      "smiles": "C#CCN",
+      "inchikey": "JKANAVGODYYCQF-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A15",
+      "name": "4-chlorophenylboronic acid",
+      "role": "suzuki_cap",
+      "cid": 74299,
+      "smiles": "B(C1=CC=C(C=C1)Cl)(O)O",
+      "inchikey": "CAYQIZIAYYNFCS-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A16",
+      "name": "4-fluorophenylboronic acid",
+      "role": "suzuki_cap",
+      "cid": 285645,
+      "smiles": "B(C1=CC=C(C=C1)F)(O)O",
+      "inchikey": "LBUNNMJLXWQQBY-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A17",
+      "name": "3-(trifluoromethyl)phenylboronic acid",
+      "role": "suzuki_cap",
+      "cid": 2734388,
+      "smiles": "B(C1=CC(=CC=C1)C(F)(F)F)(O)O",
+      "inchikey": "WOAORAPRPVIATR-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A18",
+      "name": "4-(methylsulfonyl)phenylboronic acid",
+      "role": "suzuki_polar_cap",
+      "cid": 2734364,
+      "smiles": "B(C1=CC=C(C=C1)S(=O)(=O)C)(O)O",
+      "inchikey": "VDUKDQTYMWUSAC-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A19",
+      "name": "benzoic acid",
+      "role": "acyl_cap",
+      "cid": 243,
+      "smiles": "C1=CC=C(C=C1)C(=O)O",
+      "inchikey": "WPYMKLBDIGXBTP-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A20",
+      "name": "4-fluorobenzoic acid",
+      "role": "acyl_cap",
+      "cid": 9973,
+      "smiles": "C1=CC(=CC=C1C(=O)O)F",
+      "inchikey": "BBYDXOIZLAWGSL-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A21",
+      "name": "3-(trifluoromethyl)benzoic acid",
+      "role": "acyl_cap",
+      "cid": 9963,
+      "smiles": "C1=CC(=CC(=C1)C(F)(F)F)C(=O)O",
+      "inchikey": "FQXQBFUUVCDIRK-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A22",
+      "name": "3,4-dihydroxybenzoic acid",
+      "role": "alert_catechol_acid",
+      "cid": 72,
+      "smiles": "C1=CC(=C(C=C1C(=O)O)O)O",
+      "inchikey": "YQUVCSBJEUQKSH-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A23",
+      "name": "1-methyl-1H-pyrazole-4-carboxylic acid",
+      "role": "heteroaryl_acid",
+      "cid": 643160,
+      "smiles": "CN1C=C(C=N1)C(=O)O",
+      "inchikey": "UPPPWUOZCSMDTR-UHFFFAOYSA-N"
+    },
+    {
+      "id": "BB-A24",
+      "name": "5-methylisoxazole-3-carboxylic acid",
+      "role": "heteroaryl_acid",
+      "cid": 76947,
+      "smiles": "CC1=CC(=NO1)C(=O)O",
+      "inchikey": "BNMPIJWVMVNSRD-UHFFFAOYSA-N"
+    },
+    {
+      "id": "CTRL-IFG",
+      "name": "isofagomine",
+      "role": "active_site_control",
+      "cid": 447607,
+      "smiles": "C1C(C(C(CN1)O)O)CO",
+      "inchikey": "QPYJXFZUIJOGNX-HSUXUTPPSA-N"
+    },
+    {
+      "id": "CTRL-NCGC",
+      "name": "NCGC00188758",
+      "role": "allosteric_literature_benchmark",
+      "cid": 46907762,
+      "smiles": "C#Cc1ccc(NC(=O)c2cnn3c(C)cc(C)nc23)cc1",
+      "inchikey": "HVZPJBKUFRREQC-UHFFFAOYSA-N"
+    }
+  ]
+}

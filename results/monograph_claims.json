@@ -1,0 +1,162 @@
+{
+  "mon_id": "MON-11",
+  "claims": [
+    {
+      "name": "total_evaluated",
+      "artifact": "experiments/survivors.json",
+      "json_path": ["total_evaluated"],
+      "expected": 50
+    },
+    {
+      "name": "total_survivors",
+      "artifact": "experiments/survivors.json",
+      "json_path": ["total_survivors"],
+      "expected": 1
+    },
+    {
+      "name": "total_killed",
+      "artifact": "experiments/survivors.json",
+      "json_path": ["total_killed"],
+      "expected": 49
+    },
+    {
+      "name": "gate1_passed_count",
+      "artifact": "results/gate1_cns_chemistry.json",
+      "json_path": ["gate1_passed_count"],
+      "expected": 4
+    },
+    {
+      "name": "gate2_passed_count",
+      "artifact": "results/gate2_dual_ph_selectivity.json",
+      "json_path": ["gate2_passed_after_gate1_count"],
+      "expected": 3
+    },
+    {
+      "name": "gate3_passed_count",
+      "artifact": "results/gate3_mutant_thermal_glycosidase.json",
+      "json_path": ["gate3_passed_after_gates12_count"],
+      "expected": 1
+    },
+    {
+      "name": "gate4_passed_count",
+      "artifact": "results/gate4_trafficking_ode_mc.json",
+      "json_path": ["gate4_passed_after_gates123_count"],
+      "expected": 1
+    },
+    {
+      "name": "inter_pocket_distance_A",
+      "artifact": "data/pockets/gba1_pocket_geometry.json",
+      "json_path": ["inter_pocket_distance_A"],
+      "expected": 19.636,
+      "tol": 0.01
+    },
+    {
+      "name": "known_gba1_ligands_checked",
+      "artifact": "experiments/survivors.json",
+      "json_path": ["literature_and_chemical_novelty", "known_gba1_ligands_checked"],
+      "expected": 303
+    },
+    {
+      "name": "exact_prior_collisions",
+      "artifact": "experiments/survivors.json",
+      "json_path": ["literature_and_chemical_novelty", "exact_prior_collisions"],
+      "expected": 0
+    },
+    {
+      "name": "lead_candidate_id",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_candidate_id"],
+      "expected": "CAND-30"
+    },
+    {
+      "name": "lead_cns_mpo",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_cns_mpo"],
+      "expected": 5.3531,
+      "tol": 0.01
+    },
+    {
+      "name": "lead_log_bb",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_log_bb"],
+      "expected": -0.2789,
+      "tol": 0.001
+    },
+    {
+      "name": "lead_kd_allo_pH74_uM",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_kd_allo_pH74_uM"],
+      "expected": 0.5043,
+      "tol": 0.005
+    },
+    {
+      "name": "lead_le_allo_pH74",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_le_allo_pH74"],
+      "expected": 0.3303,
+      "tol": 0.005
+    },
+    {
+      "name": "lead_ic50_cat_pH52_uM",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_ic50_cat_pH52_uM"],
+      "expected": 1647.8102,
+      "tol": 0.5
+    },
+    {
+      "name": "lead_delta_Tm_N370S_K",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_delta_Tm_N370S_K"],
+      "expected": 3.513,
+      "tol": 0.01
+    },
+    {
+      "name": "lead_delta_Tm_L444P_K",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_delta_Tm_L444P_K"],
+      "expected": 3.349,
+      "tol": 0.01
+    },
+    {
+      "name": "lead_min_glycosidase_selectivity_fold",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_min_glycosidase_selectivity_fold"],
+      "expected": 1146.17,
+      "tol": 1.0
+    },
+    {
+      "name": "lead_l444p_flux_fold",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_l444p_flux_fold"],
+      "expected": 2.6956,
+      "tol": 0.005
+    },
+    {
+      "name": "lead_mc500_prob",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_mc500_prob"],
+      "expected": 0.74,
+      "tol": 0.005
+    },
+    {
+      "name": "lead_max_ecfp4_tanimoto",
+      "artifact": "data/study_summary.json",
+      "json_path": ["lead_max_ecfp4_tanimoto"],
+      "expected": 0.2763,
+      "tol": 0.001
+    },
+    {
+      "name": "echo_total_wells",
+      "artifact": "results/gate5_novelty_and_blueprints.json",
+      "json_path": ["echo_384well_protocol", "total_wells"],
+      "expected": 384
+    },
+    {
+      "name": "echo_simulated_z_prime",
+      "artifact": "results/gate5_novelty_and_blueprints.json",
+      "json_path": ["echo_384well_protocol", "simulated_z_prime"],
+      "expected": 0.812,
+      "tol": 0.005
+    }
+  ]
+}

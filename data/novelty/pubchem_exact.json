@@ -1,0 +1,18 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        0
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 0
+        }
+      ]
+    }
+  }
+}

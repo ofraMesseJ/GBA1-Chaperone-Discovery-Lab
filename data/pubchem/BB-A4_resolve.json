@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        11469065
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 11469065,
+          "SMILES": "C1C2CC1(C2)N",
+          "ConnectivitySMILES": "C1C2CC1(C2)N",
+          "InChIKey": "UZDGSLINNQQTJM-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

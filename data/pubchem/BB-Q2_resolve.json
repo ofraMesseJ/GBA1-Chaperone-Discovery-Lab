@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        2785421
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 2785421,
+          "SMILES": "CC1=NC2=CC=CC=C2C(=N1)Cl",
+          "ConnectivitySMILES": "CC1=NC2=CC=CC=C2C(=N1)Cl",
+          "InChIKey": "HAAZMOAXEMIBAJ-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

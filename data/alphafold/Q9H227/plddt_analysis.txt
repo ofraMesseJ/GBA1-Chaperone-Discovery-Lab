@@ -1,0 +1,12 @@
+
+[*] AlphaFold pLDDT Metrics for Accession: Q9H227
+-----------------------------------------------------------------
+  -> Overall Global pLDDT   : 97.25
+  -> Fraction Very Low (<50): 0.002 (0.2%)
+  -> Fraction Low (50-70)   : 0.004 (0.4%)
+  -> Fraction Confident     : 0.026 (2.6%)
+  -> Fraction Very High     : 0.968 (96.8%)
+-----------------------------------------------------------------
+[*] pLDDT Conclusion:
+  -> Protein is confidently predicted and likely fully ordered/structured.
+

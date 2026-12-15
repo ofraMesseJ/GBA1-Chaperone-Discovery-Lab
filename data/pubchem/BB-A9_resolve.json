@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        2758352
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 2758352,
+          "SMILES": "C1CNCCC1(F)F",
+          "ConnectivitySMILES": "C1CNCCC1(F)F",
+          "InChIKey": "MJOUJKDTBGXKIU-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

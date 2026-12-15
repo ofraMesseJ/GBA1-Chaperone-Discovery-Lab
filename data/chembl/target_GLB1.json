@@ -1,0 +1,417 @@
+{
+  "page_meta": {
+    "limit": 5,
+    "next": null,
+    "offset": 0,
+    "previous": null,
+    "total_count": 1
+  },
+  "targets": [
+    {
+      "cross_references": [],
+      "organism": "Homo sapiens",
+      "pref_name": "Beta-galactosidase",
+      "species_group_flag": false,
+      "target_chembl_id": "CHEMBL2522",
+      "target_components": [
+        {
+          "accession": "P16278",
+          "component_description": "Beta-galactosidase",
+          "component_id": 861,
+          "component_type": "PROTEIN",
+          "relationship": "SINGLE PROTEIN",
+          "target_component_synonyms": [
+            {
+              "component_synonym": "3.2.1.23",
+              "syn_type": "EC_NUMBER"
+            },
+            {
+              "component_synonym": "Acid beta-galactosidase",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "Beta-galactosidase",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "Elastin receptor 1",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "ELNR1",
+              "syn_type": "GENE_SYMBOL_OTHER"
+            },
+            {
+              "component_synonym": "GLB1",
+              "syn_type": "GENE_SYMBOL"
+            },
+            {
+              "component_synonym": "Lactase",
+              "syn_type": "UNIPROT"
+            }
+          ],
+          "target_component_xrefs": [
+            {
+              "xref_id": "P16278",
+              "xref_name": null,
+              "xref_src_db": "AlphaFoldDB"
+            },
+            {
+              "xref_id": "P16278",
+              "xref_name": null,
+              "xref_src_db": "ExpressionAtlas"
+            },
+            {
+              "xref_id": "GO:0005576",
+              "xref_name": "extracellular region",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005615",
+              "xref_name": "extracellular space",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005737",
+              "xref_name": "cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005764",
+              "xref_name": "lysosome",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005773",
+              "xref_name": "vacuole",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005794",
+              "xref_name": "Golgi apparatus",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0016020",
+              "xref_name": "membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0035578",
+              "xref_name": "azurophil granule lumen",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0043202",
+              "xref_name": "lysosomal lumen",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0048471",
+              "xref_name": "perinuclear region of cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0070062",
+              "xref_name": "extracellular exosome",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:1904813",
+              "xref_name": "ficolin-1-rich granule lumen",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0004565",
+              "xref_name": "beta-galactosidase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005515",
+              "xref_name": "protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0016787",
+              "xref_name": "hydrolase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0016798",
+              "xref_name": "hydrolase activity, acting on glycosyl bonds",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0016936",
+              "xref_name": "galactoside binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0042803",
+              "xref_name": "protein homodimerization activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005975",
+              "xref_name": "carbohydrate metabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0006516",
+              "xref_name": "glycoprotein catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0006689",
+              "xref_name": "ganglioside catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0019388",
+              "xref_name": "galactose catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0030200",
+              "xref_name": "heparan sulfate proteoglycan catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0042340",
+              "xref_name": "keratan sulfate catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0046479",
+              "xref_name": "glycosphingolipid catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "HGNC:4298",
+              "xref_name": "GLB1",
+              "xref_src_db": "HGNC"
+            },
+            {
+              "xref_id": "P16278",
+              "xref_name": null,
+              "xref_src_db": "IntAct"
+            },
+            {
+              "xref_id": "IPR001944",
+              "xref_name": "Glycoside_Hdrlase_35",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR008979",
+              "xref_name": "Galactose-bd-like_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR017853",
+              "xref_name": "GH",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR019801",
+              "xref_name": "Glyco_hydro_35_CS",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR026283",
+              "xref_name": "B-gal_1-like",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR031330",
+              "xref_name": "Gly_Hdrlase_35_cat",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR048912",
+              "xref_name": "BetaGal1-like_ABD1",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR048913",
+              "xref_name": "BetaGal_gal-bd",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "PTHR23421",
+              "xref_name": "BETA-GALACTOSIDASE RELATED",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "3THC",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3THD",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3WEZ",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3WF0",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3WF1",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3WF2",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3WF3",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3WF4",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3THC",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3THD",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3WEZ",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3WF0",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3WF1",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3WF2",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3WF3",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3WF4",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "PF01301",
+              "xref_name": "Glyco_hydro_35",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF21317",
+              "xref_name": "BetaGal_ABD_1",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF21467",
+              "xref_name": "BetaGal_gal-bd",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PA28709",
+              "xref_name": "galactosidase beta 1",
+              "xref_src_db": "PharmGKB"
+            },
+            {
+              "xref_id": "P16278",
+              "xref_name": null,
+              "xref_src_db": "Pharos"
+            },
+            {
+              "xref_id": "R-HSA-2022857",
+              "xref_name": "Keratan sulfate degradation",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-2024101",
+              "xref_name": "CS/DS degradation",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-2206308",
+              "xref_name": "MPS IV - Morquio syndrome B (Keratin metabolism)",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-4085001",
+              "xref_name": "Sialic acid metabolism",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-4341670",
+              "xref_name": "Defective NEU1 causes sialidosis",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-6798695",
+              "xref_name": "Neutrophil degranulation",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9840310",
+              "xref_name": "Glycosphingolipid catabolism",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9953111",
+              "xref_name": "MPS IV - Morquio syndrome B (CS/DS degradation)",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "B2R7H8",
+              "xref_name": "Beta-galactosidase",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "B7Z6B0",
+              "xref_name": "Beta-galactosidase",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "P16278",
+              "xref_name": "Beta-galactosidase",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "P16279",
+              "xref_name": "Beta-galactosidase",
+              "xref_src_db": "UniProt"
+            }
+          ]
+        }
+      ],
+      "target_type": "SINGLE PROTEIN",
+      "tax_id": 9606
+    }
+  ],
+  "_license_notice": "Data from the ChEMBL Database. Please review the licensing terms at https://www.ebi.ac.uk/chembl/"
+}

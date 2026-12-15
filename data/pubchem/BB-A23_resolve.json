@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        643160
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 643160,
+          "SMILES": "CN1C=C(C=N1)C(=O)O",
+          "ConnectivitySMILES": "CN1C=C(C=N1)C(=O)O",
+          "InChIKey": "UPPPWUOZCSMDTR-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

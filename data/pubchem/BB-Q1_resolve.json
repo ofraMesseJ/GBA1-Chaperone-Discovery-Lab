@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        252886
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 252886,
+          "SMILES": "C1=CC=C2C(=C1)C(=NC(=N2)Cl)Cl",
+          "ConnectivitySMILES": "C1=CC=C2C(=C1)C(=NC(=N2)Cl)Cl",
+          "InChIKey": "TUQSVSYUEBNNKQ-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

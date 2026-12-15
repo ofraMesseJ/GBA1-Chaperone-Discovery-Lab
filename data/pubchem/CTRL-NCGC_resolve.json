@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        46907762
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 46907762,
+          "SMILES": "CC1=CC(=NC2=C(C=NN12)C(=O)NC3=CC=C(C=C3)C#C)C",
+          "ConnectivitySMILES": "CC1=CC(=NC2=C(C=NN12)C(=O)NC3=CC=C(C=C3)C#C)C",
+          "InChIKey": "HVZPJBKUFRREQC-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

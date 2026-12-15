@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        74299
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 74299,
+          "SMILES": "B(C1=CC=C(C=C1)Cl)(O)O",
+          "ConnectivitySMILES": "B(C1=CC=C(C=C1)Cl)(O)O",
+          "InChIKey": "CAYQIZIAYYNFCS-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        7475
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 7475,
+          "SMILES": "C1=CC(=CC=C1N)[N+](=O)[O-]",
+          "ConnectivitySMILES": "C1=CC(=CC=C1N)[N+](=O)[O-]",
+          "InChIKey": "TYMLOMAKGOJONV-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

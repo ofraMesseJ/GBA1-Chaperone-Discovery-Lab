@@ -1,0 +1,842 @@
+{
+  "variant_id": "4288",
+  "allele_info": {
+    "chromosome": "1",
+    "position_start": "155234452",
+    "position_stop": "155244627",
+    "reference_allele": null,
+    "alternate_allele": null,
+    "cytogenetic_band": "1q22",
+    "dbsnp_rsid": "rs421016"
+  },
+  "conditions": [
+    {
+      "name": "GBA1-related disorders",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "GBA1-related disorder",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "GBA & GBA1-related disorders",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Congenital portal-systemic shunt",
+      "medgen_cui": "C1290495",
+      "omim_id": null,
+      "orphanet_id": "480531",
+      "hpo_terms": []
+    },
+    {
+      "name": "Thoracolumbar scoliosis",
+      "medgen_cui": "C0749379",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0002944",
+        "HP:0002944",
+        "HP:0004567",
+        "HP:0004585"
+      ]
+    },
+    {
+      "name": "Resting tremor",
+      "medgen_cui": "C0234379",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0002322",
+        "HP:0002322"
+      ]
+    },
+    {
+      "name": "Parkinsonism",
+      "medgen_cui": "C0242422",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0001300",
+        "HP:0001300"
+      ]
+    },
+    {
+      "name": "Movement disorder",
+      "medgen_cui": "C0026650",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0100022",
+        "HP:0100022",
+        "HP:0001294"
+      ]
+    },
+    {
+      "name": "Expressionless face",
+      "medgen_cui": "C0813217",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0000338",
+        "HP:0000338",
+        "HP:0008769"
+      ]
+    },
+    {
+      "name": "Parkinson disease, late-onset",
+      "medgen_cui": "C3160718",
+      "omim_id": "168600",
+      "orphanet_id": "411602",
+      "hpo_terms": []
+    },
+    {
+      "name": "Gaucher disease-ophthalmoplegia-cardiovascular calcification syndrome",
+      "medgen_cui": "C1856476",
+      "omim_id": "231005",
+      "orphanet_id": "2072",
+      "hpo_terms": []
+    },
+    {
+      "name": "Gaucher disease type I",
+      "medgen_cui": "C1961835",
+      "omim_id": "230800",
+      "orphanet_id": "77259",
+      "hpo_terms": []
+    },
+    {
+      "name": "Gaucher disease type II",
+      "medgen_cui": "C0268250",
+      "omim_id": "230900",
+      "orphanet_id": "77260",
+      "hpo_terms": []
+    },
+    {
+      "name": "Gaucher disease type III",
+      "medgen_cui": "C0268251",
+      "omim_id": "231000",
+      "orphanet_id": "77261",
+      "hpo_terms": []
+    },
+    {
+      "name": "Perinatal lethal Gaucher disease",
+      "medgen_cui": "C1842704",
+      "omim_id": "608013",
+      "orphanet_id": "85212",
+      "hpo_terms": []
+    },
+    {
+      "name": "Late onset dementia due to Lewy body disease",
+      "medgen_cui": "C0752347",
+      "omim_id": "127750",
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "not specified",
+      "medgen_cui": "CN169374",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "not provided",
+      "medgen_cui": "C3661900",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Adult Gaucher disease",
+      "medgen_cui": "C0017205",
+      "omim_id": null,
+      "orphanet_id": "355",
+      "hpo_terms": []
+    },
+    {
+      "name": "Dementia, Lewy body, susceptibility to",
+      "medgen_cui": "C2676021",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Unknown",
+      "medgen_cui": "C0017205",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Gaucher disease",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "GAUCHER DISEASE, TYPE II",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "GAUCHER DISEASE, TYPE III",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "GAUCHER DISEASE, TYPE I",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "DEMENTIA, LEWY BODY, SUSCEPTIBILITY TO",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Not Provided",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "PARKINSON DISEASE, LATE-ONSET, SUSCEPTIBILITY TO",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "GBA1-related condition",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Not provided",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    }
+  ],
+  "functional_consequences": [],
+  "structural_variant_details": null,
+  "citation_references": [
+    "10649495",
+    "10714667",
+    "10796875",
+    "11336129",
+    "14757438",
+    "15146461",
+    "15605411",
+    "16293621",
+    "16967369",
+    "17427031",
+    "17620502",
+    "17875915",
+    "18022370",
+    "18332251",
+    "18338393",
+    "18347322",
+    "18541817",
+    "18987351",
+    "1899336",
+    "19286695",
+    "1972019",
+    "19846850",
+    "20004703",
+    "20131388",
+    "20301446",
+    "20643691",
+    "20816920",
+    "21106416",
+    "21228398",
+    "21472771",
+    "21700212",
+    "21700325",
+    "21704274",
+    "21742527",
+    "21745757",
+    "21856586",
+    "22006919",
+    "22160715",
+    "22192918",
+    "22220748",
+    "22227073",
+    "22623374",
+    "22713811",
+    "22975760",
+    "2309702",
+    "23227814",
+    "23277556",
+    "23286447",
+    "23430543",
+    "23448517",
+    "2349952",
+    "23588557",
+    "23635853",
+    "23642305",
+    "23676350",
+    "23719189",
+    "2378352",
+    "23783781",
+    "24020503",
+    "24022302",
+    "24095219",
+    "24126159",
+    "24195576",
+    "24522292",
+    "2464926",
+    "25249066",
+    "25333069",
+    "25535748",
+    "2569551",
+    "25909086",
+    "26043810",
+    "26096741",
+    "26868973",
+    "27014572",
+    "27094865",
+    "27123474",
+    "27153395",
+    "27717005",
+    "27802905",
+    "27825739",
+    "27865684",
+    "27896091",
+    "28003644",
+    "28546865",
+    "28686011",
+    "28727984",
+    "2880291",
+    "28851512",
+    "28894968",
+    "28947706",
+    "28969384",
+    "29029963",
+    "29140481",
+    "29396846",
+    "29471591",
+    "29487000",
+    "29527153",
+    "29602947",
+    "29625052",
+    "29625627",
+    "29842932",
+    "29934114",
+    "30146349",
+    "30285649",
+    "30456712",
+    "30537300",
+    "30548430",
+    "30606667",
+    "30662625",
+    "30941926",
+    "31010158",
+    "31077260",
+    "31130284",
+    "31193028",
+    "31216804",
+    "31256856",
+    "31561936",
+    "32014045",
+    "32618053",
+    "32658388",
+    "32714263",
+    "32740907",
+    "32883051",
+    "33083013",
+    "33176831",
+    "33301762",
+    "33402667",
+    "33473340",
+    "3353383",
+    "33763395",
+    "33897756",
+    "33977031",
+    "34073924",
+    "34275192",
+    "34282371",
+    "34645491",
+    "34710740",
+    "34779914",
+    "34820281",
+    "34867278",
+    "34930372",
+    "34991910",
+    "34992599",
+    "35242582",
+    "35606495",
+    "35639160",
+    "35747619",
+    "35810474",
+    "35861376",
+    "35906014",
+    "36034301",
+    "36101816",
+    "36130205",
+    "36150414",
+    "36307859",
+    "36637080",
+    "36683633",
+    "36879366",
+    "37198191",
+    "37238417",
+    "37256495",
+    "37301871",
+    "37312046",
+    "37453004",
+    "37750340",
+    "38509388",
+    "38553911",
+    "7981693",
+    "8160756",
+    "8294487",
+    "8607360",
+    "8929950",
+    "9375849"
+  ],
+  "submissions": [
+    {
+      "submitter_name": "Women's Health and Genetics/Laboratory Corporation of America, LabCorp",
+      "classification": "Pathogenic",
+      "curator_notes": "Variant summary: GBA c.1448T>C (p.Leu483Pro) results in a non-conservative amino acid change located in the Glycosyl hydrolase family 30, beta sandwich domain (IPR033452) of the encoded protein sequence. Five of five in-silico tools predict a damaging effect of the variant on protein function. The variant allele was found at a frequency of 0.0013 in 250058 control chromosomes (gnomAD). c.1448T>C has been reported in the literature in multiple individuals affected with Gaucher Disease (Miocic_ 2005, Malini_2013, Siebert_2013, Tammachote_2013). These data indicate that the variant is very likely to be associated with disease. Functional studies report the variant effect results in decreasing GBA enzyme activity in transfected cells (Alfonso__2004, Malini_2013). 12 ClinVar submitters (evaluation after 2014) cite the variant as pathogenic (n=11) and likely pathogenic (n=1). Based on the evidence outlined above, the variant was classified as pathogenic.",
+      "assertion_criteria": "LabCorp Variant Classification Summary - May 2015",
+      "date_last_evaluated": "2021-04-15"
+    },
+    {
+      "submitter_name": "Fulgent Genetics, Fulgent Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2022-02-08"
+    },
+    {
+      "submitter_name": "Victorian Clinical Genetics Services, Murdoch Childrens Research Institute",
+      "classification": "Pathogenic",
+      "curator_notes": "Based on the classification scheme VCGS_Germline_v1.3.4, this variant is classified as Pathogenic. Following criteria are met: 0102 - Loss of function is a known mechanism of disease in this gene and is associated with Gaucher disease. (I) 0106 - This gene is associated with autosomal recessive disease. (I) 0115 - Variants in this gene are known to have variable expressivity. Intrafamilial variability has been reported (PMID: 31010158). (I) 0200 - Variant is predicted to result in a missense amino acid change from leucine to proline. (I) 0251 - This variant is heterozygous. (I) 0304 - Variant is present in gnomAD <0.01 for a recessive condition (v2; 345 heterozygotes, 0 homozygotes). (SP) 0309 - An alternative amino acid change at the same position has been observed in gnomAD (v2) (2 heterozygotes, 0 homozygotes). (I) 0502 - Missense variant with conflicting in silico predictions and uninformative conservation. (I) 0600 - Variant is located in the annotated Glyco_hydro_30C domain (NCBI, PDB, DECIPHER). (I) 0801 - This variant has strong previous evidence of pathogenicity in unrelated individuals. This variant has been observed in both homozygotes and compound heterozygotes with Gaucher disease (Clinvar; PMID: 24022302, 27014572, 26096741). (SP) 1002 - This variant has moderate functional evidence supporting abnormal protein function. In vitro assays demonstrated 13% residual enzymatic activity (PMID: 24022302). (SP) 1201 - Heterozygous variant detected in trans with a second pathogenic heterozygous variant (NM_000157.3(GBA):c.1342G>C; p.(Asp448His)) in a recessive disease. (SP) 1206 - This variant has been shown to be paternally inherited. (I) Legend: (SP) - Supporting pathogenic, (I) - Information, (SB) - Supporting benign",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2021-05-06"
+    },
+    {
+      "submitter_name": "Department of Pathology and Laboratory Medicine, Sinai Health System",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2023-08-31"
+    },
+    {
+      "submitter_name": "Revvity Omics, Revvity",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2025-07-17"
+    },
+    {
+      "submitter_name": "3billion",
+      "classification": "Pathogenic",
+      "curator_notes": "The variant is observed at an extremely low frequency in the gnomAD v4.0.0 dataset (total allele frequency: 0.010%). Predicted Consequence/Location: Missense variant Functional studies provide strong evidence of the variant having a damaging effect on the gene or gene product (PMID: 15146461, 28969384). In silico tool predictions suggest damaging effect of the variant on gene or gene product [REVEL: 0.86 (>=0.6, sensitivity 0.68 and specificity 0.92); 3Cnet: 0.99 (>=0.6, sensitivity 0.72 and precision 0.9)]. The same nucleotide change resulting in the same amino acid change has been previously reported as pathogenic/likely pathogenic with strong evidence (ClinVar ID: VCV000004288). A different missense change at the same codon (p.Leu483Arg) has been reported as pathogenic/likely pathogenic with strong evidence (ClinVar ID: VCV000093449). Therefore, this variant is classified as Pathogenic according to the recommendation of ACMG/AMP guideline.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-07-10"
+    },
+    {
+      "submitter_name": "Variantyx, Inc.",
+      "classification": "Likely Pathogenic",
+      "curator_notes": "This is a nonsynonymous variant in the GBA gene (OMIM: 606463). Pathogenic variants in this gene have been associated with autosomal dominant susceptibility to Lewy body dementia and late-onset Parkinson disease. The frequency of this variant in affected individuals is significantly increased compared to controls (PMID: 23676350, 25535748, 27094865, 20004703, 29527153, 20131388) (PS4), and an alternate amino acid change at this position (p.Leu483Arg) has been previously reported in similarly affected individuals, which suggests that this residue is biologically important (PMID: 27717005) (PM5). Multiple computational algorithms predict a deleterious effect for this variant (REVEL score: 0.858) (PP3) and the variant has a 0.0294% maximum allele frequency in non-founder control populations (https://gnomad.broadinstitute.org/). Based on the current evidence, this variant is classified as likely pathogenic for autosomal dominant susceptibility to Lewy body dementia and late-onset Parkinson disease.",
+      "assertion_criteria": "Variantyx Assertion Criteria 2022",
+      "date_last_evaluated": "2025-10-30"
+    },
+    {
+      "submitter_name": "Institute of Human Genetics, University of Leipzig Medical Center",
+      "classification": "pathogenic",
+      "curator_notes": "Criteria applied: PS3_SUP,PM2,PM3_VSTR,PM5,PP3",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2026-08-05"
+    },
+    {
+      "submitter_name": "CeGaT Center for Human Genetics Tuebingen",
+      "classification": "Pathogenic",
+      "curator_notes": "GBA1: PM3:Very Strong, PM5, PS3:Moderate, PM2:Supporting",
+      "assertion_criteria": "CeGaT Center For Human Genetics Tuebingen Variant Classification Criteria Version 2",
+      "date_last_evaluated": "2026-03-01"
+    },
+    {
+      "submitter_name": "OMIM",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2013-10-01"
+    },
+    {
+      "submitter_name": "OMIM",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2013-10-01"
+    },
+    {
+      "submitter_name": "OMIM",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2013-10-01"
+    },
+    {
+      "submitter_name": "OMIM",
+      "classification": "risk factor",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2013-10-01"
+    },
+    {
+      "submitter_name": "Baylor Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "CENTOGENE GmbH and LLC - Guiding Precision Medicine",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Baylor Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": "This variant was determined to be pathogenic according to ACMG Guidelines, 2015 [PMID:25741868].",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2020-07-07"
+    },
+    {
+      "submitter_name": "GeneDx",
+      "classification": "Pathogenic",
+      "curator_notes": "Published functional studies demonstrate a damaging effect indicating that this variant is poorly activated by phosphatidylserine, is unstable and has residual enzyme activity of 5-10% of wild type (Grace et al., 1994; Malini et al., 2014); Identified in the heterozygous state in patients with Lewy body dementia and with Parkinson disease with dementia; however, L483P was also identified in the heterozygous state in control individuals used in these studies (Mata et al., 2008; Nalls et al., 2013); In silico analysis, which includes protein predictors and evolutionary conservation, supports a deleterious effect; Previously reported as L444P due to the use of alternate nomenclature; This variant is associated with the following publications: (PMID: 21472771, 21106416, 8294487, 31561936, 23286447, 23227814, 23642305, 21700325, 21700212, 21856586, 22220748, 23635853, 24022302, 22713811, 23783781, 22975760, 20643691, 15146461, 22623374, 23588557, 16293621, 22006919, 25333069, 21742527, 21745757, 22227073, 20131388, 23676350, 24126159, 20004703, 20816920, 18347322, 18987351, 24020503, 25535748, 22160715, 23277556, 22192918, 25249066, 21228398, 8607360, 2880291, 27014572, 18332251, 27094865, 26096741, 27717005, 27153395, 19846850, 27865684, 16967369, 29934114, 11336129, 29625627, 24195576, 29602947, 29140481, 29396846, 28894968, 28003644, 8929950, 10714667, 24095219, 8160756, 30146349, 30548430, 27896091, 29842932, 30537300, 29029963, 29487000, 31193028, 30941926, 30606667, 31216804, 30456712, 31130284, 29471591, 33083013, 32618053, 32883051, 33763395, 33176831, 32658388)",
+      "assertion_criteria": "GeneDx Variant Classification Process June 2021",
+      "date_last_evaluated": "2020-01-13"
+    },
+    {
+      "submitter_name": "CENTOGENE GmbH and LLC - Guiding Precision Medicine",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2021-11-26"
+    },
+    {
+      "submitter_name": "Broad Center for Mendelian Genomics, Broad Institute of MIT and Harvard",
+      "classification": "Pathogenic",
+      "curator_notes": "The p.Leu483Pro variant in GBA has been reported in at least 89 individuals with Gaucher disease (PMID: 17427031, 23719189, 30662625) and has been identified in 0.245% (25/10202) of Ashkenazi Jewish chromosomes by the Genome Aggregation Database (gnomAD, http://gnomad.broadinstitute.org; dbSNP rs421016). Although this variant has been seen in the general population, its frequency is not high enough to rule out a pathogenic role and is consistent with the increased prevalence of Gaucher disease in the Ashkenazi Jewish population. This variant has also been reported in ClinVar (VariationID: 4288) as pathogenic by EGL Genetic Diagnostics, Counsyl, GeneDx, Integrated Genetics, Mayo Clinic Genetic Testing Laboratories, Foundation for Research in Genetics and Endocrinology, and OMIM and as likely pathogenic by Praxis fuer Humangenetik Tuebingen. Animal models in mice have shown that this variant causes Gaucher disease (PMID: 28686011). Computational prediction tools and conservation analyses suggest that this variant may impact the protein, though this information is not predictive enough to determine pathogenicity. One additional likely pathogenic variant, resulting in a different amino acid change at the same position, p.Leu483Arg, has been reported in association with disease in the literature and ClinVar, raising the possibility that a change at this position may not be tolerated (VariationID: 93449; PMID: 27825739). The phenotype of 11 individuals homozygous or compound heterozygous for this variant is highly specific for Gaucher Disease based on beta-glucosidase residual activity <10% of normal, consistent with disease (PMID: 30662625, 23719189). The presence of this variant in 16 affected homozygotes and in combination with reported pathogenic variants (VariationID: 4290, 4293, 4327, 21070, 193611, 4314; PMID: 17427031, 23719189, 30662625) in 67 individuals with Gaucher disease increases the likelihood that the p.Leu483Pro variant is pathogenic. In summary, this variant meets criteria to be classified as pathogenic for Gaucher disease in an autosomal recessive manner based on the presence of the variant in affected individuals and in combination with other pathogenic variants, functional studies, and the phenotype of individuals with this variant being highly specific for Gaucher disease. ACMG/AMP Criteria applied: PM3_very-strong, PS3, PP3, PP4 (Richards 2015).",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2020-01-22"
+    },
+    {
+      "submitter_name": "Greenwood Genetic Center Diagnostic Laboratories, Greenwood Genetic Center",
+      "classification": "Pathogenic",
+      "curator_notes": "PS3, PP3, PM1, PM2, PM5",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2020-11-13"
+    },
+    {
+      "submitter_name": "OMIM",
+      "classification": "risk factor",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2013-10-01"
+    },
+    {
+      "submitter_name": "GeneReviews",
+      "classification": "not provided",
+      "curator_notes": null,
+      "assertion_criteria": "no classification provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Department of Traditional Chinese Medicine, Fujian Provincial Hospital",
+      "classification": "Pathogenic",
+      "curator_notes": "A patient with combined splenomegaly and thrombocytopenia was genetically tested for mutant GBA (NM_001005741): c.1448T>C (p.Leu483Pro), which is a missense mutation in exon 11, for which damage to protein function is predicted by:SIFT: Deleterious; Polyphen2: Possibly damaging; MutationTaster: disease causing automatic. According to the ACMG guidelines, this mutation site meets: PS3: Well-established in vitro or in vivo functional studies supportive of a damaging effect on the gene or gene product; PM1: Located in a mutational hot spot and/or critical and well-established functional domain (e.g. active site of an enzyme) without benign variation; PM3: For recessive disorders, detected in trans with a pathogenic variant; and PP3: Multiple lines of computational evidence support a deleterious effect on the gene or gene product (conservation, evolutionary, splicing impact, etc). This mutation has been reported to cause \"Gaucher disease\"( PMID: 2880291) and is therefore considered \"Pathogenic\".",
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Dr.Nikuei Genetic Center",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Neuberg Centre For Genomic Medicine, NCGM",
+      "classification": "Pathogenic",
+      "curator_notes": "The missense c.1448T>C (p.Leu483Pro) variant has been previously reported in homozygous or compound heterozygous state in individuals affected with Gaucher Disease (Grabowski et al, 2015). Experimental studies have shown that this missense change affects GBA function (Migdalska-Richards A, et. al., 2017). This variant is reported with the allele frequency (0.1%) in the gnomAD Exomes and novel in 1000 Genomes. It is submitted to ClinVar with varying interpretations as Likely Pathogenic/ Pathogenic (multiple submissions). The amino acid Leucine at position 483 is changed to a Proline changing protein sequence and it might alter its composition and physico-chemical properties. The variant is predicted as damaging by SIFT. The residue is conserved by GERP++ and PhyloP across 100 vertebrates. For these reasons, this variant has been classified as Pathogenic.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Genetics Department, Catlab",
+      "classification": "Pathogenic",
+      "curator_notes": "The c.1448T>C variant in the GBA gene has been previously associated to Parkinson disease in a case-control study (odds ratio, OR=13.76, 95% Confidence interval, CI: 1.84-102.92, p=0.001, PMID: 20004703) (PS4) and functional in vivo abd in vitro studies have shown that the variant impairs the activity (PMID: 28969384, 24022302, 8294487) (PS3_strong). Additionally, the variant has an extremely low presence in gnomAD 4.1 (AF= 9.8575e-05) (PM2). The c.1448T>G variant producing an amino acid change in the same position has been previously described as (PM5). With all the available evidence, the variant is classified as pathogenic.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-09-13"
+    },
+    {
+      "submitter_name": "Eurofins Ntd Llc (ga)",
+      "classification": "Pathogenic",
+      "curator_notes": "SCV000225258 was merged into SCV000111209 to remove duplication.; SCV000225257 was merged into SCV000111209 to remove duplication.",
+      "assertion_criteria": "EGL Classification Definitions 2015",
+      "date_last_evaluated": "2017-02-23"
+    },
+    {
+      "submitter_name": "Dasa",
+      "classification": "Pathogenic",
+      "curator_notes": "Well-established in vitro or in vivo functional studies supportive of a damaging effect on the gene or gene product (PMID: 8294487; 15146461; 30285649; 28969384) - PS3_moderate.The c.1448T>C;p.(Leu483Pro) missense variant has been observed in affected individual(s) and ClinVar contains an entry for this variant (ClinVar ID: 4288; PMID: 28727984; PMID: 28947706; PMID: 28894968; PMID: 28546865; PMID: 20301446; PMID: 26096741; PMID: 8929950; PMID: 22713811; PMID: 25249066; PMID: 20816920; PMID: 27094865; PMID: 25535748; PMID: 18987351; PMID: 23588557) - PS4. The variant is located in a mutational hot spot and/or critical and well-established functional domain (Glyco_hydro_30C) - PM1. The variant is present at low allele frequencies population databases (rs421016 \u2013 gnomAD 0.01226%; ABraOM no frequency - http://abraom.ib.usp.br/) - PM2_supporting. The p.(Leu483Pro) was detected in trans with a pathogenic variant (PMID: 24522292) - PM3. Pathogenic missense variant in this residue have been reported (Clinvar ID: 93449) - PM5. Missense variant in GBA that has a low rate of benign missense variation and in which missense variants are a common mechanism of disease - PP2. In summary, the currently available evidence indicates that the variant is pathogenic.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2022-03-05"
+    },
+    {
+      "submitter_name": "Department of Neurology, Qilu Hospital of Shandong University",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG2015",
+      "date_last_evaluated": "2019-06-01"
+    },
+    {
+      "submitter_name": "Juno Genomics, Hangzhou Juno Genomics, Inc",
+      "classification": "Pathogenic",
+      "curator_notes": "For recessive disorders, detected in trans with a pathogenic variant.;Patient's phenotype or family history is highly specific for a disease with a single genetic etiology.;Novel missense change at an amino acid residue where a different missense change determined to be pathogenic has been seen before.;Well-established in vitro or in vivo functional studies supportive of a damaging effect on the gene or gene product.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories",
+      "classification": "Pathogenic",
+      "curator_notes": "The GBA c.1448T>C; p.Leu483Pro variant (rs421016, ClinVar Variation ID: 4288, also known as Leu444Pro for legacy nomenclature), is reported in the literature in the homozygous or compound heterozygous state in numerous individuals affected with Gaucher disease (Grace 1994, Ivanova 2018, Montfort 2004, Saranjam 2013). This variant is found in the general population with an overall allele frequency of 0.12% (345/281386 alleles) in the Genome Aggregation Database (v2.1.1). Despite its occurrence in the population, the p.Leu483Pro variant has also been observed to occur de novo in several affected individuals (Saranjam 2013). Computational analyses predict that this variant is deleterious (REVEL: 0.858). Consistent with predictions, functional studies in both patient-derived cells and cultured cell lines demonstrate enzymatic activity of the variant protein at <10% of normal (Grace 1994, Ivanova 2018, Montfort 2004). Based on available information, this variant is considered to be pathogenic. References: Grace ME et al Analysis of human acid beta-glucosidase by site-directed mutagenesis and heterologous expression. J Biol Chem. 1994 Jan 21;269(3):2283-91. PMID: 8294487. Ivanova MM et al. Individualized screening for chaperone activity in Gaucher disease using multiple patient derived primary cell lines. Am J Transl Res. 2018 Nov 15;10(11):3750-3761. PMID: 30662625. Montfort M et al. Functional analysis of 13 GBA mutant alleles identified in Gaucher disease patients: Pathogenic changes and \"modifier\" polymorphisms. Hum Mutat. 2004 Jun;23(6):567-75. PMID: 15146461. Saranjam H et al. A germline or de novo mutation in two families with Gaucher disease: implications for recessive disorders. Eur J Hum Genet. 2013 Jan;21(1):115-7. PMID: 22713811.",
+      "assertion_criteria": "ARUP Molecular Germline Variant Investigation Process 2024",
+      "date_last_evaluated": "2025-07-22"
+    },
+    {
+      "submitter_name": "Natera, Inc.",
+      "classification": "Pathogenic",
+      "curator_notes": "The c.1448T>C variant in GBA1 is a missense variant predicted to cause substitution of leucine to proline at amino acid 483. This variant is rare in the general population with a frequency below the threshold expected for the associated phenotype(s). This variant has been observed in one or more individuals affected with the associated recessive disease, as either homozygous or compound heterozygous with a second variant (PMID: 31256856). Given the available evidence, this variant is classified as Pathogenic.",
+      "assertion_criteria": "Natera Variant Classification Schema (03/2026)",
+      "date_last_evaluated": "2025-11-17"
+    },
+    {
+      "submitter_name": "Department of Molecular Genetics, Istishari Arab Hospital",
+      "classification": "Pathogenic",
+      "curator_notes": "The GBA1 variant c.1448T>C, p.Leu483Pro results in an amino acid substitution from Leu to Pro at position 483. The variant is observed with very low frequency in the gnomAD v4.1.0 dataset (total allele frequency: <0.001%). This variant was previously reported in patients with Gaucher disease (PMID: 38553911, 38509388, 37750340, 37453004, 37312046, 37301871, 37256495, 37238417, 37198191, 36879366). It is classified as pathogenic according to the recommendations of ACMG/AMP/ClinGen SVI guidelines.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2026-05-06"
+    },
+    {
+      "submitter_name": "PreventionGenetics, part of Exact Sciences",
+      "classification": "Pathogenic",
+      "curator_notes": "The GBA1 c.1448T>C variant is predicted to result in the amino acid substitution p.Leu483Pro. This variant, also known as\u00a0L444P in the literature, is the second most prevalent variant in Gaucher disease (Alfonso et al. 2007. PubMed ID: 17427031) and the most common GBA mutation leading to the Type 3 (GD3) of Gaucher disease (Ivanova et al. 2018. PubMed ID: 30662625). This variant has been observed in the homozygous or compound heterozygous state in\u00a0individuals with Gaucher disease (Tsuji et al. 1987. PubMed ID: 2880291; Grabowski et al. 2015 PubMed ID: 26096741; Alfonso et al. 2007. PubMed ID: 17427031; Tammachote et al. 2013. PubMed ID: 23719189; Ivanova et al. 2018. PubMed ID: 30662625) and in the heterozygous state in individuals with Parkinson disease or dementia with Lewy bodies (Nichols et al. 2009. PubMed ID: 18987351; Dos Santos et al. 2010. PubMed ID: 20816920; Nalls et al. 2013. PubMed ID: 23588557). Beta-glucosidase residual activity in individuals homozygous or compound heterozygous for this variant is reported below <10% of normal, consistent with Gaucher disease (Ivanova et al. 2018. PubMed ID: 30662625; Tammachote et al. 2013. PubMed ID: 23719189). This variant is reported in 0.25% of alleles in individuals of Ashkenazi Jewish descent in gnomAD. This variant is interpreted as pathogenic for Gaucher disease, and a risk factor for Parkinson disease. XXXXXXXXXXXXXXXXXXXXX This variant can be also a part of pathogenic recombinant alleles RecNciI c.[1448T>C;1483G>C;1497G>C] or RecTL c.[1342G>C;1448T>C;1483G>C;1497G>C] . If other variants are also present in the patient, use RecNciI or RecTL variant interpretation text in Variant notes XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2026-07-30"
+    },
+    {
+      "submitter_name": "Department of Pediatrics and Child Health, Lancet General Hospital",
+      "classification": "Pathogenic",
+      "curator_notes": "NM_000157.4(GBA):c.1448T>C (p.Leu483Pro); formerly known as L444P: is a pathogenic variant which is associated with loss of function(LoF) mutation. It is due to a missense mutation as a result of replacement of leucine(Leu) by proline(Pro) at position number 483. It is one of the most commonly identified pathogenic variants associated with type 3 gaucher disease and less commonly associated with types 2 and 1 phenotypes. In vivo studies has also shown that heterozygous GBA1 L444P (p.Leu483Pro) mutation results in cognitive and hippocampal synaptic deficits and it also increases glycosphingosine levels and Hippocampal alpha-Synuclein inclusions (PMC:12073992, 9864632). Furthermore, an in vitro study has also shown that this variant induces severe conformational misfolding of glucocerebrosidase(Gcase) enzyme, driving profound cellular stress and higher risk of aggressive Parkinson\u2019s and Gaucher disease(PMC11898552). Another in vitro study has also shown that L444P (p.Leu444Pro) variant disrupts the beta-glucosidases ability to interact with its critical lipid and protein activators(PMID 8294487). This variant is the most commonly reported mutation in studies involving individuals with Gaucher disease (https://doi.org/10.1186/s40348-025-00200-5, https://doi.org/10.1186/s12881-019-0759-1 ).This variant is reported in ClinVar (variation ID:4288). It is also present in population databases like dbSNP(rs421016) and also very rarely in genomAD(<0.01%). As a result NM_000157.4(GBA):c.1448T>C (p.Leu483Pro) is classified as Pathogenic variant.; Pathogenic; Pathogenic",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2026-03-19"
+    },
+    {
+      "submitter_name": "Kariminejad - Najmabadi Pathology & Genetics Center",
+      "classification": "Pathogenic",
+      "curator_notes": "This variant was identified through clinical carrier screening in an individual without a reported clinical phenotype associated with the condition.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Clinical Genetics Laboratory, University Hospital Schleswig-Holstein",
+      "classification": "Pathogenic",
+      "curator_notes": "ACMG criteria applied: PS4, PP1_Strong, PP3, PP4",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2025-04-17"
+    },
+    {
+      "submitter_name": "Clinical Genetics Service, Universitary Hospital 12 de Octubre",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Centre for Mendelian Genomics, University Medical Centre Ljubljana",
+      "classification": "risk factor",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2017-01-01"
+    },
+    {
+      "submitter_name": "Myriad Genetics, Inc.",
+      "classification": "Pathogenic",
+      "curator_notes": "SCV000485111 was merged into SCV001194224 to remove duplication.; NM_001005741.2(GBA):c.1448T>C(L483P, aka L444P) is classified as pathogenic in the context of Gaucher disease. The L483P variant can be associated with either Type 1, 2 or 3 Gaucher disease. Sources cited for classification include the following: PMID 2880291, 15146461, 21106416, 27123474 and 9375849. Classification of NM_001005741.2(GBA):c.1448T>C(L483P, aka L444P) is based on the following criteria: This is a well-established pathogenic variant in the literature that has been observed more frequently in patients with clinical diagnoses than in healthy populations. Please note: this variant was assessed in the context of healthy population screening.",
+      "assertion_criteria": "Myriad Women's Health Autosomal Recessive and X-Linked Classification Criteria (2019)",
+      "date_last_evaluated": "2019-10-30"
+    },
+    {
+      "submitter_name": "Centre for Mendelian Genomics, University Medical Centre Ljubljana",
+      "classification": "Pathogenic",
+      "curator_notes": "This variant was classified as: Pathogenic. The following ACMG criteria were applied in classifying this variant: PM1,PM5,PP3,PP5,PS1,PS3.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2018-11-02"
+    },
+    {
+      "submitter_name": "Kasturba Medical College, Manipal, Kasturba Medical College, Manipal, Manipal Academy of Higher Education, Manipal, India",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "AiLife Diagnostics, AiLife Diagnostics",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2022-03-21"
+    },
+    {
+      "submitter_name": "Genetics and Molecular Pathology, SA Pathology",
+      "classification": "Pathogenic",
+      "curator_notes": "PS4, PP3, PS3, PP5",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2020-01-21"
+    },
+    {
+      "submitter_name": "Institute of Human Genetics Munich, TUM University Hospital",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "Classification criteria August 2017",
+      "date_last_evaluated": "2020-09-29"
+    },
+    {
+      "submitter_name": "Clinical Laboratory Sciences Program (CLSP), King Saud bin Abdulaziz University for Health Sciences (KSAU-HS)",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2023-04-01"
+    },
+    {
+      "submitter_name": "Kasturba Medical College, Manipal, Kasturba Medical College, Manipal, Manipal Academy of Higher Education, Manipal, India",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Genomic Medicine Center of Excellence, King Faisal Specialist Hospital and Research Centre",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-03-17"
+    },
+    {
+      "submitter_name": "Ambry Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": "The c.1448T>C (p.L483P) alteration is located in exon 11 (coding exon 10) of the GBA gene. This alteration results from a T to C substitution at nucleotide position 1448, causing the leucine (L) at amino acid position 483 to be replaced by a proline (P). Based on data from gnomAD, the C allele has an overall frequency of 0.12% (345/281386) total alleles studied. The highest observed frequency was 0.25% (25/10202) of Ashkenazi Jewish alleles. The c.1448T>C (p.L483P) alteration, legacy name p.L444P, is a common pathogenic variant in GBA (Tsuji, 1988; Asselta, 2014; Malini, 2014). Homozygosity is typically associated with Gaucher disease type 3 (subacute, juvenile onset), while heterozygosity for p.L483P with a different GBA pathogenic variant may be associated with Gaucher disease type 2 (acute, infantile onset). The p.L483P mutation appears to be common in affected individuals of Swedish, Japanese, and Ashkenazi Jewish descent (Stone, 2000; Koprivica, 2000; Hruska, 2008). The p.L483 amino acid is conserved in available vertebrate species. Functional analysis of the L483P mutant protein expressed in HEK293 cells revealed that residual GBA activity was 13% as compared to wild-type (Malini, 2014). This alteration is predicted to be deleterious by in silico analysis. Based on the available evidence, this alteration is classified as pathogenic.",
+      "assertion_criteria": "Ambry Variant Classification Scheme 2023",
+      "date_last_evaluated": "2022-02-01"
+    },
+    {
+      "submitter_name": "Foundation for Research in Genetics and Endocrinology, FRIGE's Institute of Human Genetics",
+      "classification": "Likely pathogenic",
+      "curator_notes": "The observed variant c.1448T>C (p.Leu483Pro) has a minor allele frequency of 0.0034 in 1000 Genomes and 0.003099 in ExAC databases. The in silico prediction of the given variant is disease causing by MutationTaster2, damaging by SIFT and possibly damaging by PolyPhen2. This variant was detected as a compound heterozygous along with another variant c.1448T>G (p.Leu483Arg). The variant c.1448T>G (p.Leu483Arg) was neither found in 1000 Genomes and ExAC databases. The in silico prediction of the given variant is disease causing by MutationTaster2, damaging by SIFT and probably damaging by PolyPhen2.; The bone marrow of the patient showed presence of Gaucher cells. Also the patient had an elevated level of plasma chitotriosidase (34474.2 nmol/ml/hr) and \u00ce\u00b2-Glucosidase enzyme deficiency (0.62 nmol/hr/mg protein).",
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2018-06-29"
+    },
+    {
+      "submitter_name": "Foundation for Research in Genetics and Endocrinology, FRIGE's Institute of Human Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": "The variant NM_000157.4: c.1448T>C(p.L483P) in exon-10 of GBA gene has been seen in heterozygous status. It is the most common mutation in Indian patients affected with Gaucher's Disease.",
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2019-01-03"
+    },
+    {
+      "submitter_name": "Genome-Nilou Lab",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2021-05-18"
+    },
+    {
+      "submitter_name": "Kasturba Medical College, Manipal, Kasturba Medical College, Manipal, Manipal Academy of Higher Education, Manipal, India",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "GenomeConnect - Brain Gene Registry",
+      "classification": "not provided",
+      "curator_notes": "Variant classified as Pathogenic and reported on 12-06-2012 by Baylor College of Medicine. Assertions are reported exactly as they appear on the patient provided laboratory report. GenomeConnect does not attempt to reinterpret the variant. The IDDRC-CTSA National Brain Gene Registry (BGR) is a study funded by the U.S. National Center for Advancing Translational Sciences (NCATS) and includes 13 Intellectual and Developmental Disability Research Center (IDDRC) institutions. The study is led by Principal Investigator Dr. Philip Payne\u202ffrom Washington University. The BGR is a data commons of gene variants paired with subject clinical information. This database helps scientists learn more about genetic changes and their impact on the brain and behavior. Participation in the Brain Gene Registry requires participation in GenomeConnect. More information about the Brain Gene Registry can be found on the study website - https://braingeneregistry.wustl.edu/.; Pathogenic",
+      "assertion_criteria": "no classification provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Mayo Clinic Laboratories, Mayo Clinic",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-12-02"
+    },
+    {
+      "submitter_name": "Labcorp Genetics (formerly Invitae), Labcorp",
+      "classification": "Pathogenic",
+      "curator_notes": "This sequence change replaces leucine, which is neutral and non-polar, with proline, which is neutral and non-polar, at codon 483 of the GBA protein (p.Leu483Pro). The frequency data for this variant in the population databases (gnomAD) is considered unreliable due to the presence of homologous sequence, such as pseudogenes or paralogs, in the genome. This missense change has been observed in individuals with dementia with Lewy bodies, Gaucher disease, and/or Parkinson disease (PMID: 8929950, 18987351, 20816920, 22713811, 23588557, 23676350, 25249066, 25535748, 26096741, 27094865). This variant is also known as p.Leu444Pro. ClinVar contains an entry for this variant (Variation ID: 4288). Invitae Evidence Modeling of protein sequence and biophysical properties (such as structural, functional, and spatial information, amino acid conservation, physicochemical variation, residue mobility, and thermodynamic stability) has been performed for this missense variant. However, the output from this modeling did not meet the statistical confidence thresholds required to predict the impact of this variant on GBA protein function. Experimental studies have shown that this missense change affects GBA function (PMID: 8294487, 15146461, 24020503). This variant disrupts the p.Leu483 amino acid residue in GBA. Other variant(s) that disrupt this residue have been observed in individuals with GBA-related conditions (PMID: 7981693), which suggests that this may be a clinically significant amino acid residue. For these reasons, this variant has been classified as Pathogenic.",
+      "assertion_criteria": "Invitae Variant Classification Sherloc (09022015)",
+      "date_last_evaluated": "2026-01-27"
+    },
+    {
+      "submitter_name": "Department of Pediatrics, Graduate School of Medical Sciences, Kyushu University",
+      "classification": "Uncertain significance",
+      "curator_notes": "This missense variant was identified in a patient with congenital portosystemic shunt (CPSS) through family-based sequencing analysis. The variant is absent or extremely rare in population databases including gnomAD. In silico prediction tools, including CADD, suggest a deleterious effect on the protein. However, the association between this gene and CPSS has not been established. Therefore, the clinical significance of this variant is currently classified as a variant of uncertain significance (VUS).; Notes: None; Reason: Unnecessary conflicting claim for distinct condition when other classifications are more relevant",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2026-02-27"
+    },
+    {
+      "submitter_name": "Rady Children's Institute for Genomic Medicine, Rady Children's Hospital San Diego",
+      "classification": "Pathogenic",
+      "curator_notes": "This variant is also known in the literature as p.Leu444Pro (PMID: 20301446). The c.1448T>C (p.Leu483Pro) variant affects a highly conserved amino acid and is predicted by multiple in silico tools to have a deleterious effect on protein function. This variant has been previously reported as a compound heterozygous and homozygous change in patients with Gaucher disease (PMID: 8929950, 22713811, 26096741). This variant has also been reported in the heterozygous state in individuals with Parkinson disease or Lewy body dementia (PMID: 18987351, 20816920, 23588557, 23676350, 25249066, 25535748, 27094865). Functional studies demonstrate that this variant leads to reduced glucosylceramidase activity (PMID: 8294487, 15146461). The c.1448T>C (p.Leu483Pro) variant is present in the latest version of the gnomAD population database at an allele frequency of 0.01% (159/1612982), and is absent in the homozygous state. The frequency data for variants in the GBA gene in population databases may be unreliable due to the presence of pseudogenes and paralogs (PMID: 20301446). Based on the available evidence, c.1448T>C (p.Leu483Pro) is classified as Pathogenic.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2025-08-01"
+    },
+    {
+      "submitter_name": "Hadassah Hebrew University Medical Center",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Blueprint Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-11-21"
+    }
+  ]
+}

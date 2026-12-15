@@ -1,0 +1,35 @@
+{
+  "gene": "GBA1",
+  "variants": [
+    {
+      "variant_alias": "N370S",
+      "clinvar_variant_id": "4290",
+      "title": "NM_000157.4(GBA1):c.1226A>G (p.Asn409Ser)",
+      "clinical_significance": "Pathogenic/Likely pathogenic; risk factor",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "grch38_coord": "chr1:155234452",
+      "dbsnp_rsid": "rs76763715",
+      "conditions": [
+        "autosomal dominant GBA1-related disorders",
+        "GBA1-related disorders",
+        "GBA1-related disorder",
+        "Parkinson disease, late-onset"
+      ]
+    },
+    {
+      "variant_alias": "L444P",
+      "clinvar_variant_id": "4288",
+      "title": "NM_000157.4(GBA1):c.1448T>C (p.Leu483Pro)",
+      "clinical_significance": "Pathogenic/Likely pathogenic; risk factor",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "grch38_coord": "chr1:155234452",
+      "dbsnp_rsid": "rs421016",
+      "conditions": [
+        "GBA1-related disorders",
+        "GBA1-related disorder",
+        "GBA & GBA1-related disorders",
+        "Congenital portal-systemic shunt"
+      ]
+    }
+  ]
+}

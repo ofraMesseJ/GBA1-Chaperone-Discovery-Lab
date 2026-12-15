@@ -1,0 +1,1707 @@
+{
+  "mon_id": "MON-11",
+  "thermal_model": "unified_two_site_schellman_coupled_to_2NT1_elastic_network_langevin",
+  "offtarget_method": "3D_active_site_pocket_docking_plus_ChEMBL_ECFP4_calibration",
+  "clinvar_variants": [
+    {
+      "variant_alias": "N370S",
+      "clinvar_variant_id": "4290",
+      "title": "NM_000157.4(GBA1):c.1226A>G (p.Asn409Ser)",
+      "clinical_significance": "Pathogenic/Likely pathogenic; risk factor",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "grch38_coord": "chr1:155234452",
+      "dbsnp_rsid": "rs76763715",
+      "conditions": [
+        "autosomal dominant GBA1-related disorders",
+        "GBA1-related disorders",
+        "GBA1-related disorder",
+        "Parkinson disease, late-onset"
+      ]
+    },
+    {
+      "variant_alias": "L444P",
+      "clinvar_variant_id": "4288",
+      "title": "NM_000157.4(GBA1):c.1448T>C (p.Leu483Pro)",
+      "clinical_significance": "Pathogenic/Likely pathogenic; risk factor",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "grch38_coord": "chr1:155234452",
+      "dbsnp_rsid": "rs421016",
+      "conditions": [
+        "GBA1-related disorders",
+        "GBA1-related disorder",
+        "GBA & GBA1-related disorders",
+        "Congenital portal-systemic shunt"
+      ]
+    }
+  ],
+  "gtex_v10_expression_tpm": {
+    "GBA1": {
+      "Brain_Cortex": 10.771,
+      "Brain_Putamen_basal_ganglia": 8.171,
+      "Brain_Substantia_nigra": 9.139,
+      "Liver": 5.159,
+      "Spleen": 21.42
+    },
+    "GBA2": {
+      "Brain_Cortex": 61.641,
+      "Brain_Putamen_basal_ganglia": 28.221,
+      "Brain_Substantia_nigra": 31.526,
+      "Liver": 29.343,
+      "Spleen": 70.597
+    },
+    "GBA3": {
+      "Brain_Cortex": 0.02,
+      "Brain_Putamen_basal_ganglia": 0.0,
+      "Brain_Substantia_nigra": 0.027,
+      "Liver": 28.174,
+      "Spleen": 5.156
+    },
+    "GAA": {
+      "Brain_Cortex": 27.312,
+      "Brain_Putamen_basal_ganglia": 14.886,
+      "Brain_Substantia_nigra": 18.895,
+      "Liver": 27.479,
+      "Spleen": 84.417
+    },
+    "GLB1": {
+      "Brain_Cortex": 9.924,
+      "Brain_Putamen_basal_ganglia": 7.019,
+      "Brain_Substantia_nigra": 7.333,
+      "Liver": 14.075,
+      "Spleen": 33.5
+    }
+  },
+  "openmm_md_baseline": {
+    "backend": "numpy_langevin_cpu",
+    "steps_completed": 1200,
+    "n_walkers": 512,
+    "mean_potential_kj_mol": 0.738459
+  },
+  "langevin_2nt1_baseline": {
+    "n_ca_nodes": 497,
+    "n_elastic_edges": 4858,
+    "states": {
+      "WT_apo": {
+        "mean_rmsf_A": 0.7495,
+        "n370_loop_rmsf_A": 0.7277,
+        "l444_dom2_rmsf_A": 0.8168
+      },
+      "N370S_apo": {
+        "mean_rmsf_A": 0.7738,
+        "n370_loop_rmsf_A": 1.0015,
+        "l444_dom2_rmsf_A": 0.8274
+      },
+      "N370S_cat_bound": {
+        "mean_rmsf_A": 0.769,
+        "n370_loop_rmsf_A": 0.9717,
+        "l444_dom2_rmsf_A": 0.8276
+      },
+      "N370S_allo_bridged": {
+        "mean_rmsf_A": 0.7703,
+        "n370_loop_rmsf_A": 0.9828,
+        "l444_dom2_rmsf_A": 0.8196
+      },
+      "L444P_apo": {
+        "mean_rmsf_A": 0.8437,
+        "n370_loop_rmsf_A": 0.7471,
+        "l444_dom2_rmsf_A": 1.2294
+      },
+      "L444P_cat_bound": {
+        "mean_rmsf_A": 0.8393,
+        "n370_loop_rmsf_A": 0.7242,
+        "l444_dom2_rmsf_A": 1.2294
+      },
+      "L444P_allo_bridged": {
+        "mean_rmsf_A": 0.8389,
+        "n370_loop_rmsf_A": 0.734,
+        "l444_dom2_rmsf_A": 1.215
+      }
+    },
+    "kappa_cat_n370s": 0.1088,
+    "kappa_cat_l444p": 0.08,
+    "kappa_allo_n370s": 0.08,
+    "kappa_allo_l444p": 0.08
+  },
+  "gate3_thresholds": {
+    "min_delta_Tm_N370S_K": 3.0,
+    "min_delta_Tm_L444P_K": 3.0,
+    "min_glycosidase_selectivity_fold": 100.0
+  },
+  "gate3_passed_after_gates12_count": 1,
+  "gate3_passed_after_gates12_ids": [
+    "CAND-30"
+  ],
+  "candidates": [
+    {
+      "candidate_id": "CAND-01",
+      "name": "Quinazoline-BB-A1",
+      "scaffold_class": "Class I (Quinazoline)",
+      "is_control": false,
+      "C_ER_free_uM": 1.3809,
+      "Kd_allo_N370S_uM": 2.1221,
+      "Kd_allo_L444P_uM": 2.3739,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 1.352,
+      "delta_Tm_L444P_K": 1.26,
+      "Ki_GBA2_uM": 769.0477,
+      "Ki_GBA3_uM": 8505.2645,
+      "Ki_GAA_uM": 1842.0814,
+      "Ki_GLB1_uM": 9041.5871,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0595,
+        "GBA3": 0.0147,
+        "GAA": 0.1833,
+        "GLB1": 0.1026
+      },
+      "min_glycosidase_selectivity_fold": 427.63,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 1.35 K < 3.0 K",
+        "dTm_L444P 1.26 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-02",
+      "name": "Quinazoline-BB-A2",
+      "scaffold_class": "Class I (Quinazoline)",
+      "is_control": false,
+      "C_ER_free_uM": 2.4781,
+      "Kd_allo_N370S_uM": 4.5909,
+      "Kd_allo_L444P_uM": 5.1356,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 1.174,
+      "delta_Tm_L444P_K": 1.089,
+      "Ki_GBA2_uM": 1266.0448,
+      "Ki_GBA3_uM": 17808.2331,
+      "Ki_GAA_uM": 561.4187,
+      "Ki_GLB1_uM": 2905.3368,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0494,
+        "GBA3": 0.0156,
+        "GAA": 0.1964,
+        "GLB1": 0.1081
+      },
+      "min_glycosidase_selectivity_fold": 144.3,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 1.17 K < 3.0 K",
+        "dTm_L444P 1.09 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-03",
+      "name": "Quinazoline-BB-A4",
+      "scaffold_class": "Class I (Quinazoline)",
+      "is_control": false,
+      "C_ER_free_uM": 3.6563,
+      "Kd_allo_N370S_uM": 6.5671,
+      "Kd_allo_L444P_uM": 7.3462,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 1.206,
+      "delta_Tm_L444P_K": 1.116,
+      "Ki_GBA2_uM": 437.323,
+      "Ki_GBA3_uM": 8013.7219,
+      "Ki_GAA_uM": 565.3764,
+      "Ki_GLB1_uM": 1176.747,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0857,
+        "GBA3": 0.0469,
+        "GAA": 0.1897,
+        "GLB1": 0.1356
+      },
+      "min_glycosidase_selectivity_fold": 78.58,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 1.21 K < 3.0 K",
+        "dTm_L444P 1.12 K < 3.0 K",
+        "Min glycosidase selectivity 78.6x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-04",
+      "name": "Quinazoline-BB-A5",
+      "scaffold_class": "Class I (Quinazoline)",
+      "is_control": false,
+      "C_ER_free_uM": 3.3531,
+      "Kd_allo_N370S_uM": 6.7812,
+      "Kd_allo_L444P_uM": 7.5858,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 1.095,
+      "delta_Tm_L444P_K": 1.015,
+      "Ki_GBA2_uM": 2184.6303,
+      "Ki_GBA3_uM": 12061.538,
+      "Ki_GAA_uM": 2690.6619,
+      "Ki_GLB1_uM": 2174.6144,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0833,
+        "GBA3": 0.0455,
+        "GAA": 0.1724,
+        "GLB1": 0.1311
+      },
+      "min_glycosidase_selectivity_fold": 378.4,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 1.09 K < 3.0 K",
+        "dTm_L444P 1.01 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-05",
+      "name": "Quinazoline-BB-A6",
+      "scaffold_class": "Class I (Quinazoline)",
+      "is_control": false,
+      "C_ER_free_uM": 2.9657,
+      "Kd_allo_N370S_uM": 14.6707,
+      "Kd_allo_L444P_uM": 16.4113,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.512,
+      "delta_Tm_L444P_K": 0.471,
+      "Ki_GBA2_uM": 9985.3704,
+      "Ki_GBA3_uM": 128697.5585,
+      "Ki_GAA_uM": 1389.4344,
+      "Ki_GLB1_uM": 79056.1753,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0854,
+        "GBA3": 0.0455,
+        "GAA": 0.1833,
+        "GLB1": 0.1412
+      },
+      "min_glycosidase_selectivity_fold": 111.76,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.51 K < 3.0 K",
+        "dTm_L444P 0.47 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-06",
+      "name": "Quinazoline-BB-A7",
+      "scaffold_class": "Class I (Quinazoline)",
+      "is_control": false,
+      "C_ER_free_uM": 3.2219,
+      "Kd_allo_N370S_uM": 196844286564.8474,
+      "Kd_allo_L444P_uM": 220198693445.4226,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.0,
+      "delta_Tm_L444P_K": 0.0,
+      "Ki_GBA2_uM": 57876163879.9557,
+      "Ki_GBA3_uM": 1694447919203.582,
+      "Ki_GAA_uM": 117636070747.5689,
+      "Ki_GLB1_uM": 214346418816.8051,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1013,
+        "GBA3": 0.0308,
+        "GAA": 0.1786,
+        "GLB1": 0.141
+      },
+      "min_glycosidase_selectivity_fold": 0.35,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.00 K < 3.0 K",
+        "dTm_L444P 0.00 K < 3.0 K",
+        "Min glycosidase selectivity 0.3x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-07",
+      "name": "Quinazoline-BB-A8",
+      "scaffold_class": "Class I (Quinazoline)",
+      "is_control": false,
+      "C_ER_free_uM": 4.4048,
+      "Kd_allo_N370S_uM": 41.8665,
+      "Kd_allo_L444P_uM": 46.8337,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 3.743,
+      "delta_Tm_L444P_K": 0.386,
+      "Ki_GBA2_uM": 40.9381,
+      "Ki_GBA3_uM": 209.6858,
+      "Ki_GAA_uM": 34.6789,
+      "Ki_GLB1_uM": 76.118,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0702,
+        "GBA3": 0.0312,
+        "GAA": 0.1404,
+        "GLB1": 0.1186
+      },
+      "min_glycosidase_selectivity_fold": 0.98,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_L444P 0.39 K < 3.0 K",
+        "Min glycosidase selectivity 1.0x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-08",
+      "name": "Quinazoline-BB-A9",
+      "scaffold_class": "Class I (Quinazoline)",
+      "is_control": false,
+      "C_ER_free_uM": 4.4786,
+      "Kd_allo_N370S_uM": 20.8093,
+      "Kd_allo_L444P_uM": 23.2782,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.542,
+      "delta_Tm_L444P_K": 0.498,
+      "Ki_GBA2_uM": 4907.7232,
+      "Ki_GBA3_uM": 5832.5549,
+      "Ki_GAA_uM": 7155.5428,
+      "Ki_GLB1_uM": 44776.2833,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0678,
+        "GBA3": 0.0303,
+        "GAA": 0.1356,
+        "GLB1": 0.1163
+      },
+      "min_glycosidase_selectivity_fold": 278.29,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.54 K < 3.0 K",
+        "dTm_L444P 0.50 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-09",
+      "name": "Quinazoline-BB-A12",
+      "scaffold_class": "Class I (Quinazoline)",
+      "is_control": false,
+      "C_ER_free_uM": 1.4041,
+      "Kd_allo_N370S_uM": 1.1752,
+      "Kd_allo_L444P_uM": 1.3146,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 2.075,
+      "delta_Tm_L444P_K": 1.95,
+      "Ki_GBA2_uM": 529.5869,
+      "Ki_GBA3_uM": 7798.578,
+      "Ki_GAA_uM": 551.5965,
+      "Ki_GLB1_uM": 5225.5066,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0581,
+        "GBA3": 0.0143,
+        "GAA": 0.1587,
+        "GLB1": 0.1124
+      },
+      "min_glycosidase_selectivity_fold": 531.77,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 2.08 K < 3.0 K",
+        "dTm_L444P 1.95 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-10",
+      "name": "Quinazoline-BB-A13",
+      "scaffold_class": "Class I (Quinazoline)",
+      "is_control": false,
+      "C_ER_free_uM": 0.638,
+      "Kd_allo_N370S_uM": 0.2928,
+      "Kd_allo_L444P_uM": 0.3275,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 2.983,
+      "delta_Tm_L444P_K": 2.831,
+      "Ki_GBA2_uM": 215.3067,
+      "Ki_GBA3_uM": 817.0515,
+      "Ki_GAA_uM": 281.204,
+      "Ki_GLB1_uM": 1305.5315,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0581,
+        "GBA3": 0.0143,
+        "GAA": 0.1967,
+        "GLB1": 0.1139
+      },
+      "min_glycosidase_selectivity_fold": 867.82,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 2.98 K < 3.0 K",
+        "dTm_L444P 2.83 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-11",
+      "name": "PyrazoloPyrim-BB-PP1-BB-A2",
+      "scaffold_class": "Class II (Pyrazolopyrimidine)",
+      "is_control": false,
+      "C_ER_free_uM": 2.0955,
+      "Kd_allo_N370S_uM": 8.9752,
+      "Kd_allo_L444P_uM": 10.0401,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.591,
+      "delta_Tm_L444P_K": 0.536,
+      "Ki_GBA2_uM": 735.4707,
+      "Ki_GBA3_uM": 18943.6989,
+      "Ki_GAA_uM": 243.1156,
+      "Ki_GLB1_uM": 26712.9528,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1205,
+        "GBA3": 0.0139,
+        "GAA": 0.1515,
+        "GLB1": 0.1282
+      },
+      "min_glycosidase_selectivity_fold": 31.96,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.59 K < 3.0 K",
+        "dTm_L444P 0.54 K < 3.0 K",
+        "Min glycosidase selectivity 32.0x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-12",
+      "name": "PyrazoloPyrim-BB-PP1-BB-A3",
+      "scaffold_class": "Class II (Pyrazolopyrimidine)",
+      "is_control": false,
+      "C_ER_free_uM": 1.8304,
+      "Kd_allo_N370S_uM": 26.4034,
+      "Kd_allo_L444P_uM": 29.5361,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.192,
+      "delta_Tm_L444P_K": 0.173,
+      "Ki_GBA2_uM": 1932.7722,
+      "Ki_GBA3_uM": 3009.8627,
+      "Ki_GAA_uM": 11979.5806,
+      "Ki_GLB1_uM": 26510.6271,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1124,
+        "GBA3": 0.0128,
+        "GAA": 0.1341,
+        "GLB1": 0.1899
+      },
+      "min_glycosidase_selectivity_fold": 86.38,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.19 K < 3.0 K",
+        "dTm_L444P 0.17 K < 3.0 K",
+        "Min glycosidase selectivity 86.4x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-13",
+      "name": "PyrazoloPyrim-BB-PP1-BB-A4",
+      "scaffold_class": "Class II (Pyrazolopyrimidine)",
+      "is_control": false,
+      "C_ER_free_uM": 2.0597,
+      "Kd_allo_N370S_uM": 11.2353,
+      "Kd_allo_L444P_uM": 12.5682,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.475,
+      "delta_Tm_L444P_K": 0.431,
+      "Ki_GBA2_uM": 150.2605,
+      "Ki_GBA3_uM": 5389.0825,
+      "Ki_GAA_uM": 41.1275,
+      "Ki_GLB1_uM": 1286.8544,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1341,
+        "GBA3": 0.0429,
+        "GAA": 0.1324,
+        "GLB1": 0.1183
+      },
+      "min_glycosidase_selectivity_fold": 4.32,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.47 K < 3.0 K",
+        "dTm_L444P 0.43 K < 3.0 K",
+        "Min glycosidase selectivity 4.3x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-14",
+      "name": "PyrazoloPyrim-BB-PP1-BB-A5",
+      "scaffold_class": "Class II (Pyrazolopyrimidine)",
+      "is_control": false,
+      "C_ER_free_uM": 2.1164,
+      "Kd_allo_N370S_uM": 5.3898,
+      "Kd_allo_L444P_uM": 6.0292,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.916,
+      "delta_Tm_L444P_K": 0.84,
+      "Ki_GBA2_uM": 372.3198,
+      "Ki_GBA3_uM": 55198.1745,
+      "Ki_GAA_uM": 1131.0275,
+      "Ki_GLB1_uM": 3796.7983,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1446,
+        "GBA3": 0.0417,
+        "GAA": 0.1286,
+        "GLB1": 0.1158
+      },
+      "min_glycosidase_selectivity_fold": 81.51,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.92 K < 3.0 K",
+        "dTm_L444P 0.84 K < 3.0 K",
+        "Min glycosidase selectivity 81.5x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-15",
+      "name": "PyrazoloPyrim-BB-PP1-BB-A6",
+      "scaffold_class": "Class II (Pyrazolopyrimidine)",
+      "is_control": false,
+      "C_ER_free_uM": 2.1521,
+      "Kd_allo_N370S_uM": 26.0932,
+      "Kd_allo_L444P_uM": 29.189,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.226,
+      "delta_Tm_L444P_K": 0.204,
+      "Ki_GBA2_uM": 3467.3979,
+      "Ki_GBA3_uM": 102754.389,
+      "Ki_GAA_uM": 1000.4953,
+      "Ki_GLB1_uM": 10305.7279,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.131,
+        "GBA3": 0.0417,
+        "GAA": 0.137,
+        "GLB1": 0.1196
+      },
+      "min_glycosidase_selectivity_fold": 45.24,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.23 K < 3.0 K",
+        "dTm_L444P 0.20 K < 3.0 K",
+        "Min glycosidase selectivity 45.2x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-16",
+      "name": "PyrazoloPyrim-BB-PP1-BB-A8",
+      "scaffold_class": "Class II (Pyrazolopyrimidine)",
+      "is_control": false,
+      "C_ER_free_uM": 1.7335,
+      "Kd_allo_N370S_uM": 18.2105,
+      "Kd_allo_L444P_uM": 20.371,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 2.118,
+      "delta_Tm_L444P_K": 0.28,
+      "Ki_GBA2_uM": 1.346,
+      "Ki_GBA3_uM": 48.8621,
+      "Ki_GAA_uM": 1.6316,
+      "Ki_GLB1_uM": 7.8024,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0964,
+        "GBA3": 0.029,
+        "GAA": 0.1184,
+        "GLB1": 0.1159
+      },
+      "min_glycosidase_selectivity_fold": 0.09,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 2.12 K < 3.0 K",
+        "dTm_L444P 0.28 K < 3.0 K",
+        "Min glycosidase selectivity 0.1x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-17",
+      "name": "PyrazoloPyrim-BB-PP1-BB-A9",
+      "scaffold_class": "Class II (Pyrazolopyrimidine)",
+      "is_control": false,
+      "C_ER_free_uM": 2.9058,
+      "Kd_allo_N370S_uM": 3.3534,
+      "Kd_allo_L444P_uM": 3.7513,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 1.685,
+      "delta_Tm_L444P_K": 1.559,
+      "Ki_GBA2_uM": 314.838,
+      "Ki_GBA3_uM": 8345.9948,
+      "Ki_GAA_uM": 106.4987,
+      "Ki_GLB1_uM": 6878.9031,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0941,
+        "GBA3": 0.0282,
+        "GAA": 0.1154,
+        "GLB1": 0.0978
+      },
+      "min_glycosidase_selectivity_fold": 37.47,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 1.69 K < 3.0 K",
+        "dTm_L444P 1.56 K < 3.0 K",
+        "Min glycosidase selectivity 37.5x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-18",
+      "name": "PyrazoloPyrim-BB-PP1-BB-A10",
+      "scaffold_class": "Class II (Pyrazolopyrimidine)",
+      "is_control": false,
+      "C_ER_free_uM": 1.7335,
+      "Kd_allo_N370S_uM": 0.9859,
+      "Kd_allo_L444P_uM": 1.1029,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 2.669,
+      "delta_Tm_L444P_K": 2.496,
+      "Ki_GBA2_uM": 18.9255,
+      "Ki_GBA3_uM": 27.0227,
+      "Ki_GAA_uM": 37.7731,
+      "Ki_GLB1_uM": 98.5499,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0941,
+        "GBA3": 0.0282,
+        "GAA": 0.1159,
+        "GLB1": 0.1127
+      },
+      "min_glycosidase_selectivity_fold": 22.65,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 2.67 K < 3.0 K",
+        "dTm_L444P 2.50 K < 3.0 K",
+        "Min glycosidase selectivity 22.6x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-19",
+      "name": "PyrazoloPyrim-BB-PP2-BB-A4",
+      "scaffold_class": "Class II (Pyrazolopyrimidine)",
+      "is_control": false,
+      "C_ER_free_uM": 2.1279,
+      "Kd_allo_N370S_uM": 19.1245,
+      "Kd_allo_L444P_uM": 21.3935,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.3,
+      "delta_Tm_L444P_K": 0.271,
+      "Ki_GBA2_uM": 645.0291,
+      "Ki_GBA3_uM": 20623.9554,
+      "Ki_GAA_uM": 614.0984,
+      "Ki_GLB1_uM": 1635.9782,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.131,
+        "GBA3": 0.0563,
+        "GAA": 0.1324,
+        "GLB1": 0.1408
+      },
+      "min_glycosidase_selectivity_fold": 37.89,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.30 K < 3.0 K",
+        "dTm_L444P 0.27 K < 3.0 K",
+        "Min glycosidase selectivity 37.9x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-20",
+      "name": "PyrazoloPyrim-BB-PP1-BB-A14",
+      "scaffold_class": "Class II (Pyrazolopyrimidine)",
+      "is_control": false,
+      "C_ER_free_uM": 1.7121,
+      "Kd_allo_N370S_uM": 12.1017,
+      "Kd_allo_L444P_uM": 13.5375,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.39,
+      "delta_Tm_L444P_K": 0.34,
+      "Ki_GBA2_uM": 262.7816,
+      "Ki_GBA3_uM": 806.3757,
+      "Ki_GAA_uM": 194.804,
+      "Ki_GLB1_uM": 420.8226,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1948,
+        "GBA3": 0.0435,
+        "GAA": 0.1176,
+        "GLB1": 0.1196
+      },
+      "min_glycosidase_selectivity_fold": 18.99,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.39 K < 3.0 K",
+        "dTm_L444P 0.34 K < 3.0 K",
+        "Min glycosidase selectivity 19.0x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-21",
+      "name": "SpiroIndolinone-BB-A19",
+      "scaffold_class": "Class III (Spiro-Indolinone)",
+      "is_control": false,
+      "C_ER_free_uM": 2.5333,
+      "Kd_allo_N370S_uM": 1.1791,
+      "Kd_allo_L444P_uM": 1.3189,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 2.96,
+      "delta_Tm_L444P_K": 2.808,
+      "Ki_GBA2_uM": 176.571,
+      "Ki_GBA3_uM": 23580.8072,
+      "Ki_GAA_uM": 310.706,
+      "Ki_GLB1_uM": 34471.1798,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1111,
+        "GBA3": 0.0448,
+        "GAA": 0.2,
+        "GLB1": 0.1475
+      },
+      "min_glycosidase_selectivity_fold": 176.71,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 2.96 K < 3.0 K",
+        "dTm_L444P 2.81 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-22",
+      "name": "SpiroIndolinone-BB-A20",
+      "scaffold_class": "Class III (Spiro-Indolinone)",
+      "is_control": false,
+      "C_ER_free_uM": 2.423,
+      "Kd_allo_N370S_uM": 1.3203,
+      "Kd_allo_L444P_uM": 1.4769,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 2.705,
+      "delta_Tm_L444P_K": 2.56,
+      "Ki_GBA2_uM": 1740.5598,
+      "Ki_GBA3_uM": 41292.8608,
+      "Ki_GAA_uM": 836.8931,
+      "Ki_GLB1_uM": 14097.3759,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.119,
+        "GBA3": 0.0423,
+        "GAA": 0.2055,
+        "GLB1": 0.1212
+      },
+      "min_glycosidase_selectivity_fold": 747.96,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 2.71 K < 3.0 K",
+        "dTm_L444P 2.56 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-23",
+      "name": "SpiroIndolinone-BB-A21",
+      "scaffold_class": "Class III (Spiro-Indolinone)",
+      "is_control": false,
+      "C_ER_free_uM": 1.6592,
+      "Kd_allo_N370S_uM": 4.8376,
+      "Kd_allo_L444P_uM": 5.4116,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.81,
+      "delta_Tm_L444P_K": 0.749,
+      "Ki_GBA2_uM": 52396.155,
+      "Ki_GBA3_uM": 384233.8937,
+      "Ki_GAA_uM": 80872.1886,
+      "Ki_GLB1_uM": 185680.6645,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0989,
+        "GBA3": 0.039,
+        "GAA": 0.2329,
+        "GLB1": 0.1134
+      },
+      "min_glycosidase_selectivity_fold": 12780.49,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.81 K < 3.0 K",
+        "dTm_L444P 0.75 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-24",
+      "name": "SpiroIndolinone-BB-A22",
+      "scaffold_class": "Class III (Spiro-Indolinone)",
+      "is_control": false,
+      "C_ER_free_uM": 0.4195,
+      "Kd_allo_N370S_uM": 0.8285,
+      "Kd_allo_L444P_uM": 0.9268,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 1.113,
+      "delta_Tm_L444P_K": 1.034,
+      "Ki_GBA2_uM": 463.2853,
+      "Ki_GBA3_uM": 90509.2704,
+      "Ki_GAA_uM": 5536.308,
+      "Ki_GLB1_uM": 15983.124,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1163,
+        "GBA3": 0.0411,
+        "GAA": 0.2162,
+        "GLB1": 0.1176
+      },
+      "min_glycosidase_selectivity_fold": 659.86,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 1.11 K < 3.0 K",
+        "dTm_L444P 1.03 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-25",
+      "name": "SpiroIndolinone-BB-A23",
+      "scaffold_class": "Class III (Spiro-Indolinone)",
+      "is_control": false,
+      "C_ER_free_uM": 1.6417,
+      "Kd_allo_N370S_uM": 0.6799,
+      "Kd_allo_L444P_uM": 0.7606,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 3.155,
+      "delta_Tm_L444P_K": 2.999,
+      "Ki_GBA2_uM": 380.8489,
+      "Ki_GBA3_uM": 37840.7546,
+      "Ki_GAA_uM": 588.0396,
+      "Ki_GLB1_uM": 10496.4348,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1136,
+        "GBA3": 0.0541,
+        "GAA": 0.1948,
+        "GLB1": 0.1277
+      },
+      "min_glycosidase_selectivity_fold": 660.97,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_L444P 3.00 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-26",
+      "name": "SpiroIndolinone-BB-A24",
+      "scaffold_class": "Class III (Spiro-Indolinone)",
+      "is_control": false,
+      "C_ER_free_uM": 1.2104,
+      "Kd_allo_N370S_uM": 1.0818,
+      "Kd_allo_L444P_uM": 1.2102,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 1.987,
+      "delta_Tm_L444P_K": 1.865,
+      "Ki_GBA2_uM": 236.3973,
+      "Ki_GBA3_uM": 232476.3998,
+      "Ki_GAA_uM": 877.0539,
+      "Ki_GLB1_uM": 39479.6246,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0879,
+        "GBA3": 0.0533,
+        "GAA": 0.1923,
+        "GLB1": 0.1486
+      },
+      "min_glycosidase_selectivity_fold": 257.85,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 1.99 K < 3.0 K",
+        "dTm_L444P 1.86 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-27",
+      "name": "SpiroIndolinone-BB-PP1",
+      "scaffold_class": "Class III (Spiro-Indolinone)",
+      "is_control": false,
+      "C_ER_free_uM": 1.0729,
+      "Kd_allo_N370S_uM": 0.3526,
+      "Kd_allo_L444P_uM": 0.3944,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 3.558,
+      "delta_Tm_L444P_K": 3.395,
+      "Ki_GBA2_uM": 72.219,
+      "Ki_GBA3_uM": 117804.4293,
+      "Ki_GAA_uM": 1518.4624,
+      "Ki_GLB1_uM": 74251.666,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0947,
+        "GBA3": 0.037,
+        "GAA": 0.1529,
+        "GLB1": 0.1053
+      },
+      "min_glycosidase_selectivity_fold": 241.7,
+      "gate3_passed": true,
+      "gate3_failure_reasons": []
+    },
+    {
+      "candidate_id": "CAND-28",
+      "name": "SpiroIndolinone-BB-SA1",
+      "scaffold_class": "Class III (Spiro-Indolinone)",
+      "is_control": false,
+      "C_ER_free_uM": 1.8455,
+      "Kd_allo_N370S_uM": 5.5281,
+      "Kd_allo_L444P_uM": 6.1839,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.795,
+      "delta_Tm_L444P_K": 0.732,
+      "Ki_GBA2_uM": 8572.3076,
+      "Ki_GBA3_uM": 9174.6905,
+      "Ki_GAA_uM": 3465.6494,
+      "Ki_GLB1_uM": 12628.9886,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1023,
+        "GBA3": 0.0548,
+        "GAA": 0.1818,
+        "GLB1": 0.1413
+      },
+      "min_glycosidase_selectivity_fold": 739.76,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.80 K < 3.0 K",
+        "dTm_L444P 0.73 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-29",
+      "name": "SpiroIndolinone-BB-SA2",
+      "scaffold_class": "Class III (Spiro-Indolinone)",
+      "is_control": false,
+      "C_ER_free_uM": 1.1955,
+      "Kd_allo_N370S_uM": 2.2136,
+      "Kd_allo_L444P_uM": 2.4762,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 1.171,
+      "delta_Tm_L444P_K": 1.089,
+      "Ki_GBA2_uM": 2278.1508,
+      "Ki_GBA3_uM": 33838.2664,
+      "Ki_GAA_uM": 4097.7345,
+      "Ki_GLB1_uM": 26564.1653,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0941,
+        "GBA3": 0.0429,
+        "GAA": 0.1757,
+        "GLB1": 0.1231
+      },
+      "min_glycosidase_selectivity_fold": 1214.43,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 1.17 K < 3.0 K",
+        "dTm_L444P 1.09 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-30",
+      "name": "SpiroIndolinone-BB-SA3",
+      "scaffold_class": "Class III (Spiro-Indolinone)",
+      "is_control": false,
+      "C_ER_free_uM": 1.7647,
+      "Kd_allo_N370S_uM": 0.5951,
+      "Kd_allo_L444P_uM": 0.6657,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 3.513,
+      "delta_Tm_L444P_K": 3.349,
+      "Ki_GBA2_uM": 3198.1873,
+      "Ki_GBA3_uM": 12041.7566,
+      "Ki_GAA_uM": 578.0151,
+      "Ki_GLB1_uM": 24283.8525,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1075,
+        "GBA3": 0.0641,
+        "GAA": 0.1829,
+        "GLB1": 0.1558
+      },
+      "min_glycosidase_selectivity_fold": 1146.17,
+      "gate3_passed": true,
+      "gate3_failure_reasons": []
+    },
+    {
+      "candidate_id": "CAND-31",
+      "name": "BicyclicLactam-BL1-BB-A15",
+      "scaffold_class": "Class IV (Bicyclic Lactam)",
+      "is_control": false,
+      "C_ER_free_uM": 3.8916,
+      "Kd_allo_N370S_uM": 6.7356,
+      "Kd_allo_L444P_uM": 7.5347,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 1.235,
+      "delta_Tm_L444P_K": 1.149,
+      "Ki_GBA2_uM": 2397.5536,
+      "Ki_GBA3_uM": 111253.5895,
+      "Ki_GAA_uM": 4238.9102,
+      "Ki_GLB1_uM": 14585.3398,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0759,
+        "GBA3": 0.0156,
+        "GAA": 0.197,
+        "GLB1": 0.1111
+      },
+      "min_glycosidase_selectivity_fold": 420.03,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 1.24 K < 3.0 K",
+        "dTm_L444P 1.15 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-32",
+      "name": "BicyclicLactam-BL1-BB-A16",
+      "scaffold_class": "Class IV (Bicyclic Lactam)",
+      "is_control": false,
+      "C_ER_free_uM": 5.7538,
+      "Kd_allo_N370S_uM": 6.92,
+      "Kd_allo_L444P_uM": 7.741,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 1.618,
+      "delta_Tm_L444P_K": 1.513,
+      "Ki_GBA2_uM": 2337.5879,
+      "Ki_GBA3_uM": 90083.3044,
+      "Ki_GAA_uM": 4383.2831,
+      "Ki_GLB1_uM": 13227.3533,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0759,
+        "GBA3": 0.0156,
+        "GAA": 0.1724,
+        "GLB1": 0.1017
+      },
+      "min_glycosidase_selectivity_fold": 398.61,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 1.62 K < 3.0 K",
+        "dTm_L444P 1.51 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-33",
+      "name": "BicyclicLactam-BL1-BB-A17",
+      "scaffold_class": "Class IV (Bicyclic Lactam)",
+      "is_control": false,
+      "C_ER_free_uM": 2.8609,
+      "Kd_allo_N370S_uM": 4.2839,
+      "Kd_allo_L444P_uM": 4.7921,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 1.378,
+      "delta_Tm_L444P_K": 1.285,
+      "Ki_GBA2_uM": 10005.0575,
+      "Ki_GBA3_uM": 734876.8837,
+      "Ki_GAA_uM": 67513.6728,
+      "Ki_GLB1_uM": 97431.5498,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0706,
+        "GBA3": 0.0143,
+        "GAA": 0.2462,
+        "GLB1": 0.1
+      },
+      "min_glycosidase_selectivity_fold": 2755.91,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 1.38 K < 3.0 K",
+        "dTm_L444P 1.28 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-34",
+      "name": "BicyclicLactam-BL1-BB-A18",
+      "scaffold_class": "Class IV (Bicyclic Lactam)",
+      "is_control": false,
+      "C_ER_free_uM": 2.4112,
+      "Kd_allo_N370S_uM": 1.0566,
+      "Kd_allo_L444P_uM": 1.1819,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 3.059,
+      "delta_Tm_L444P_K": 2.906,
+      "Ki_GBA2_uM": 668.3071,
+      "Ki_GBA3_uM": 13699.4158,
+      "Ki_GAA_uM": 1135.8302,
+      "Ki_GLB1_uM": 2028.6753,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0723,
+        "GBA3": 0.0299,
+        "GAA": 0.2029,
+        "GLB1": 0.1279
+      },
+      "min_glycosidase_selectivity_fold": 746.38,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_L444P 2.91 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-35",
+      "name": "BicyclicLactam-BL2-BB-A2",
+      "scaffold_class": "Class IV (Bicyclic Lactam)",
+      "is_control": false,
+      "C_ER_free_uM": 2.9207,
+      "Kd_allo_N370S_uM": 4.0108,
+      "Kd_allo_L444P_uM": 4.4867,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 1.471,
+      "delta_Tm_L444P_K": 1.372,
+      "Ki_GBA2_uM": 358.3591,
+      "Ki_GBA3_uM": 25584.2042,
+      "Ki_GAA_uM": 1730.5118,
+      "Ki_GLB1_uM": 2424.2614,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.075,
+        "GBA3": 0.0312,
+        "GAA": 0.15,
+        "GLB1": 0.0909
+      },
+      "min_glycosidase_selectivity_fold": 105.43,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 1.47 K < 3.0 K",
+        "dTm_L444P 1.37 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-36",
+      "name": "BicyclicLactam-BL2-BB-A4",
+      "scaffold_class": "Class IV (Bicyclic Lactam)",
+      "is_control": false,
+      "C_ER_free_uM": 3.4537,
+      "Kd_allo_N370S_uM": 16.7361,
+      "Kd_allo_L444P_uM": 18.7217,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.527,
+      "delta_Tm_L444P_K": 0.48,
+      "Ki_GBA2_uM": 896.2654,
+      "Ki_GBA3_uM": 10447.9571,
+      "Ki_GAA_uM": 867.7772,
+      "Ki_GLB1_uM": 4563.8347,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0864,
+        "GBA3": 0.0462,
+        "GAA": 0.1552,
+        "GLB1": 0.1045
+      },
+      "min_glycosidase_selectivity_fold": 61.18,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.53 K < 3.0 K",
+        "dTm_L444P 0.48 K < 3.0 K",
+        "Min glycosidase selectivity 61.2x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-37",
+      "name": "BicyclicLactam-BL2-BB-A5",
+      "scaffold_class": "Class IV (Bicyclic Lactam)",
+      "is_control": false,
+      "C_ER_free_uM": 3.3751,
+      "Kd_allo_N370S_uM": 26.8985,
+      "Kd_allo_L444P_uM": 30.0898,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.332,
+      "delta_Tm_L444P_K": 0.304,
+      "Ki_GBA2_uM": 1710.5896,
+      "Ki_GBA3_uM": 9252.9124,
+      "Ki_GAA_uM": 2410.6309,
+      "Ki_GLB1_uM": 1822.9767,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0952,
+        "GBA3": 0.0448,
+        "GAA": 0.1351,
+        "GLB1": 0.1014
+      },
+      "min_glycosidase_selectivity_fold": 75.04,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.33 K < 3.0 K",
+        "dTm_L444P 0.30 K < 3.0 K",
+        "Min glycosidase selectivity 75.0x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-38",
+      "name": "BicyclicLactam-BL2-BB-A6",
+      "scaffold_class": "Class IV (Bicyclic Lactam)",
+      "is_control": false,
+      "C_ER_free_uM": 3.2141,
+      "Kd_allo_N370S_uM": 68.4343,
+      "Kd_allo_L444P_uM": 76.5537,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.131,
+      "delta_Tm_L444P_K": 0.119,
+      "Ki_GBA2_uM": 8882.7585,
+      "Ki_GBA3_uM": 171785.8647,
+      "Ki_GAA_uM": 4806.7998,
+      "Ki_GLB1_uM": 48331.3124,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0976,
+        "GBA3": 0.0448,
+        "GAA": 0.15,
+        "GLB1": 0.1014
+      },
+      "min_glycosidase_selectivity_fold": 82.88,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.13 K < 3.0 K",
+        "dTm_L444P 0.12 K < 3.0 K",
+        "Min glycosidase selectivity 82.9x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-39",
+      "name": "BicyclicLactam-BL2-BB-A8",
+      "scaffold_class": "Class IV (Bicyclic Lactam)",
+      "is_control": false,
+      "C_ER_free_uM": 3.6273,
+      "Kd_allo_N370S_uM": 13.2348,
+      "Kd_allo_L444P_uM": 14.805,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 1.404,
+      "delta_Tm_L444P_K": 0.632,
+      "Ki_GBA2_uM": 13.2096,
+      "Ki_GBA3_uM": 559.988,
+      "Ki_GAA_uM": 10.2344,
+      "Ki_GLB1_uM": 65.9266,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0741,
+        "GBA3": 0.0308,
+        "GAA": 0.2462,
+        "GLB1": 0.1061
+      },
+      "min_glycosidase_selectivity_fold": 0.91,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 1.40 K < 3.0 K",
+        "dTm_L444P 0.63 K < 3.0 K",
+        "Min glycosidase selectivity 0.9x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-40",
+      "name": "BicyclicLactam-BL2-BB-A9",
+      "scaffold_class": "Class IV (Bicyclic Lactam)",
+      "is_control": false,
+      "C_ER_free_uM": 5.2214,
+      "Kd_allo_N370S_uM": 8.2346,
+      "Kd_allo_L444P_uM": 9.2116,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 1.326,
+      "delta_Tm_L444P_K": 1.235,
+      "Ki_GBA2_uM": 1674.6447,
+      "Ki_GBA3_uM": 21832.7678,
+      "Ki_GAA_uM": 846.8588,
+      "Ki_GLB1_uM": 34001.5611,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.0723,
+        "GBA3": 0.0299,
+        "GAA": 0.2388,
+        "GLB1": 0.087
+      },
+      "min_glycosidase_selectivity_fold": 121.35,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 1.33 K < 3.0 K",
+        "dTm_L444P 1.24 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-41",
+      "name": "SalicylicAmide-BB-SA1-BB-A1",
+      "scaffold_class": "Class V (Salicylic Amide)",
+      "is_control": false,
+      "C_ER_free_uM": 2.2583,
+      "Kd_allo_N370S_uM": 0.8569,
+      "Kd_allo_L444P_uM": 0.9586,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 3.305,
+      "delta_Tm_L444P_K": 3.146,
+      "Ki_GBA2_uM": 1569.3964,
+      "Ki_GBA3_uM": 19170.8004,
+      "Ki_GAA_uM": 6497.5341,
+      "Ki_GLB1_uM": 4388.9137,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1266,
+        "GBA3": 0.0299,
+        "GAA": 0.2097,
+        "GLB1": 0.1279
+      },
+      "min_glycosidase_selectivity_fold": 2161.11,
+      "gate3_passed": true,
+      "gate3_failure_reasons": []
+    },
+    {
+      "candidate_id": "CAND-42",
+      "name": "SalicylicAmide-BB-SA1-BB-A3",
+      "scaffold_class": "Class V (Salicylic Amide)",
+      "is_control": false,
+      "C_ER_free_uM": 2.5357,
+      "Kd_allo_N370S_uM": 31.6857,
+      "Kd_allo_L444P_uM": 35.445,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.217,
+      "delta_Tm_L444P_K": 0.198,
+      "Ki_GBA2_uM": 6463.234,
+      "Ki_GBA3_uM": 42104.2131,
+      "Ki_GAA_uM": 13351.7286,
+      "Ki_GLB1_uM": 39969.416,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1084,
+        "GBA3": 0.0286,
+        "GAA": 0.1667,
+        "GLB1": 0.1918
+      },
+      "min_glycosidase_selectivity_fold": 240.7,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.22 K < 3.0 K",
+        "dTm_L444P 0.20 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-43",
+      "name": "SalicylicAmide-BB-SA1-BB-A4",
+      "scaffold_class": "Class V (Salicylic Amide)",
+      "is_control": false,
+      "C_ER_free_uM": 4.344,
+      "Kd_allo_N370S_uM": 6.8618,
+      "Kd_allo_L444P_uM": 7.6759,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 1.326,
+      "delta_Tm_L444P_K": 1.233,
+      "Ki_GBA2_uM": 416.048,
+      "Ki_GBA3_uM": 9267.3935,
+      "Ki_GAA_uM": 255.3817,
+      "Ki_GLB1_uM": 844.1656,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1447,
+        "GBA3": 0.0635,
+        "GAA": 0.1781,
+        "GLB1": 0.1587
+      },
+      "min_glycosidase_selectivity_fold": 43.92,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 1.33 K < 3.0 K",
+        "dTm_L444P 1.23 K < 3.0 K",
+        "Min glycosidase selectivity 43.9x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-44",
+      "name": "SalicylicAmide-BB-SA1-BB-A6",
+      "scaffold_class": "Class V (Salicylic Amide)",
+      "is_control": false,
+      "C_ER_free_uM": 3.9935,
+      "Kd_allo_N370S_uM": 11.0284,
+      "Kd_allo_L444P_uM": 12.3369,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.848,
+      "delta_Tm_L444P_K": 0.785,
+      "Ki_GBA2_uM": 3090.6851,
+      "Ki_GBA3_uM": 88146.6583,
+      "Ki_GAA_uM": 1375.6068,
+      "Ki_GLB1_uM": 29228.5097,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.141,
+        "GBA3": 0.0615,
+        "GAA": 0.1846,
+        "GLB1": 0.1687
+      },
+      "min_glycosidase_selectivity_fold": 147.19,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.85 K < 3.0 K",
+        "dTm_L444P 0.79 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-45",
+      "name": "SalicylicAmide-BB-SA1-BB-A11",
+      "scaffold_class": "Class V (Salicylic Amide)",
+      "is_control": false,
+      "C_ER_free_uM": 1.6874,
+      "Kd_allo_N370S_uM": 3.9105,
+      "Kd_allo_L444P_uM": 4.3745,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.982,
+      "delta_Tm_L444P_K": 0.908,
+      "Ki_GBA2_uM": 209.4181,
+      "Ki_GBA3_uM": 6196.3947,
+      "Ki_GAA_uM": 74.9657,
+      "Ki_GLB1_uM": 3661.2084,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1184,
+        "GBA3": 0.0317,
+        "GAA": 0.2,
+        "GLB1": 0.1341
+      },
+      "min_glycosidase_selectivity_fold": 22.62,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.98 K < 3.0 K",
+        "dTm_L444P 0.91 K < 3.0 K",
+        "Min glycosidase selectivity 22.6x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-46",
+      "name": "SalicylicAmide-BB-SA2-BB-A1",
+      "scaffold_class": "Class V (Salicylic Amide)",
+      "is_control": false,
+      "C_ER_free_uM": 1.5739,
+      "Kd_allo_N370S_uM": 1.6279,
+      "Kd_allo_L444P_uM": 1.8211,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 1.799,
+      "delta_Tm_L444P_K": 1.686,
+      "Ki_GBA2_uM": 467.8347,
+      "Ki_GBA3_uM": 11061.4978,
+      "Ki_GAA_uM": 1018.2117,
+      "Ki_GLB1_uM": 14697.2337,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1184,
+        "GBA3": 0.0156,
+        "GAA": 0.2034,
+        "GLB1": 0.1268
+      },
+      "min_glycosidase_selectivity_fold": 339.11,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 1.80 K < 3.0 K",
+        "dTm_L444P 1.69 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-47",
+      "name": "SalicylicAmide-BB-SA2-BB-A4",
+      "scaffold_class": "Class V (Salicylic Amide)",
+      "is_control": false,
+      "C_ER_free_uM": 2.6307,
+      "Kd_allo_N370S_uM": 13.0792,
+      "Kd_allo_L444P_uM": 14.631,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.521,
+      "delta_Tm_L444P_K": 0.469,
+      "Ki_GBA2_uM": 224.8675,
+      "Ki_GBA3_uM": 9852.1971,
+      "Ki_GAA_uM": 259.9415,
+      "Ki_GLB1_uM": 3204.1794,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.137,
+        "GBA3": 0.05,
+        "GAA": 0.1964,
+        "GLB1": 0.1455
+      },
+      "min_glycosidase_selectivity_fold": 20.29,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.52 K < 3.0 K",
+        "dTm_L444P 0.47 K < 3.0 K",
+        "Min glycosidase selectivity 20.3x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-48",
+      "name": "SalicylicAmide-BB-SA2-BB-A12",
+      "scaffold_class": "Class V (Salicylic Amide)",
+      "is_control": false,
+      "C_ER_free_uM": 1.2289,
+      "Kd_allo_N370S_uM": 0.5441,
+      "Kd_allo_L444P_uM": 0.6087,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 3.047,
+      "delta_Tm_L444P_K": 2.889,
+      "Ki_GBA2_uM": 94.6563,
+      "Ki_GBA3_uM": 3363.444,
+      "Ki_GAA_uM": 195.6091,
+      "Ki_GLB1_uM": 712.2854,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1139,
+        "GBA3": 0.0303,
+        "GAA": 0.2254,
+        "GLB1": 0.1385
+      },
+      "min_glycosidase_selectivity_fold": 205.28,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_L444P 2.89 K < 3.0 K"
+      ]
+    },
+    {
+      "candidate_id": "CAND-49",
+      "name": "SalicylicAmide-BB-SA3-BB-A5",
+      "scaffold_class": "Class V (Salicylic Amide)",
+      "is_control": false,
+      "C_ER_free_uM": 4.1257,
+      "Kd_allo_N370S_uM": 8.389,
+      "Kd_allo_L444P_uM": 9.3843,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 1.092,
+      "delta_Tm_L444P_K": 1.011,
+      "Ki_GBA2_uM": 1447.3025,
+      "Ki_GBA3_uM": 38106.272,
+      "Ki_GAA_uM": 513.9138,
+      "Ki_GLB1_uM": 7887.3275,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1646,
+        "GBA3": 0.0746,
+        "GAA": 0.2133,
+        "GLB1": 0.1818
+      },
+      "min_glycosidase_selectivity_fold": 72.29,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 1.09 K < 3.0 K",
+        "dTm_L444P 1.01 K < 3.0 K",
+        "Min glycosidase selectivity 72.3x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CAND-50",
+      "name": "SalicylicAmide-BB-SA3-BB-A9",
+      "scaffold_class": "Class V (Salicylic Amide)",
+      "is_control": false,
+      "C_ER_free_uM": 5.1426,
+      "Kd_allo_N370S_uM": 24.8462,
+      "Kd_allo_L444P_uM": 27.7941,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.524,
+      "delta_Tm_L444P_K": 0.481,
+      "Ki_GBA2_uM": 3819.2982,
+      "Ki_GBA3_uM": 82634.0268,
+      "Ki_GAA_uM": 7088.0753,
+      "Ki_GLB1_uM": 64095.4025,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1235,
+        "GBA3": 0.0597,
+        "GAA": 0.2,
+        "GLB1": 0.1667
+      },
+      "min_glycosidase_selectivity_fold": 181.39,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.52 K < 3.0 K",
+        "dTm_L444P 0.48 K < 3.0 K"
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "candidate_id": "CTRL-IFG",
+      "name": "isofagomine",
+      "scaffold_class": "Control (Active-Site Iminosugar)",
+      "is_control": true,
+      "C_ER_free_uM": 0.4947,
+      "Kd_allo_N370S_uM": 15206.1401,
+      "Kd_allo_L444P_uM": 17010.2584,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 7.8,
+      "delta_Tm_L444P_K": 2.837,
+      "Ki_GBA2_uM": 0.0502,
+      "Ki_GBA3_uM": 0.5931,
+      "Ki_GAA_uM": 0.0333,
+      "Ki_GLB1_uM": 0.0304,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.4286,
+        "GBA3": 0.2273,
+        "GAA": 0.4444,
+        "GLB1": 1.0
+      },
+      "min_glycosidase_selectivity_fold": 0.0,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_L444P 2.84 K < 3.0 K",
+        "Min glycosidase selectivity 0.0x < 100x"
+      ]
+    },
+    {
+      "candidate_id": "CTRL-NCGC",
+      "name": "NCGC00188758",
+      "scaffold_class": "Control (Allosteric Benchmark)",
+      "is_control": true,
+      "C_ER_free_uM": 1.9276,
+      "Kd_allo_N370S_uM": 7.0617,
+      "Kd_allo_L444P_uM": 7.8995,
+      "bridge_coupling_L444P": 1.0,
+      "kappa_allo_N370S": 1.2556,
+      "kappa_allo_L444P": 1.2808,
+      "delta_Tm_N370S_K": 0.667,
+      "delta_Tm_L444P_K": 0.615,
+      "Ki_GBA2_uM": 564.4902,
+      "Ki_GBA3_uM": 61086.5336,
+      "Ki_GAA_uM": 4048.5359,
+      "Ki_GLB1_uM": 4408.5099,
+      "max_chembl_tanimoto": {
+        "GBA2": 0.1529,
+        "GBA3": 0.0263,
+        "GAA": 0.1111,
+        "GLB1": 0.1481
+      },
+      "min_glycosidase_selectivity_fold": 94.33,
+      "gate3_passed": false,
+      "gate3_failure_reasons": [
+        "dTm_N370S 0.67 K < 3.0 K",
+        "dTm_L444P 0.61 K < 3.0 K",
+        "Min glycosidase selectivity 94.3x < 100x"
+      ]
+    }
+  ]
+}

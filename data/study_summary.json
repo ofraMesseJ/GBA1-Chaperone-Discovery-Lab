@@ -1,0 +1,21 @@
+{
+  "mon_id": "MON-11",
+  "division": "therapeutics-biology",
+  "lead_candidate_id": "CAND-30",
+  "lead_name": "SpiroIndolinone-BB-SA3",
+  "total_evaluated": 50,
+  "total_survivors": 1,
+  "total_killed": 49,
+  "lead_cns_mpo": 5.3531,
+  "lead_log_bb": -0.2789,
+  "lead_kd_allo_pH74_uM": 0.5043,
+  "lead_le_allo_pH74": 0.3303,
+  "lead_ic50_cat_pH52_uM": 1647.8102,
+  "lead_delta_Tm_N370S_K": 3.513,
+  "lead_delta_Tm_L444P_K": 3.349,
+  "lead_min_glycosidase_selectivity_fold": 1146.17,
+  "lead_l444p_flux_fold": 2.6956,
+  "lead_mc500_prob": 0.74,
+  "lead_max_ecfp4_tanimoto": 0.2763,
+  "verified_margin_sigma": 4.97
+}

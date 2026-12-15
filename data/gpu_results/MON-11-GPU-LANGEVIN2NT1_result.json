@@ -1,0 +1,56 @@
+{
+  "job_id": "MON-11-GPU-LANGEVIN2NT1",
+  "mon_id": "MON-11",
+  "job_type": "script_payload",
+  "status": "completed",
+  "input_sha256": "48cd5c2dcec55e751c95d42829061ac060cea58eeb6f2796960c68dd5424b624",
+  "metrics": {
+    "n_ca_nodes": 497,
+    "n_elastic_edges": 4858,
+    "states": {
+      "WT_apo": {
+        "mean_rmsf_A": 0.7495,
+        "n370_loop_rmsf_A": 0.7277,
+        "l444_dom2_rmsf_A": 0.8168
+      },
+      "N370S_apo": {
+        "mean_rmsf_A": 0.7738,
+        "n370_loop_rmsf_A": 1.0015,
+        "l444_dom2_rmsf_A": 0.8274
+      },
+      "N370S_cat_bound": {
+        "mean_rmsf_A": 0.769,
+        "n370_loop_rmsf_A": 0.9717,
+        "l444_dom2_rmsf_A": 0.8276
+      },
+      "N370S_allo_bridged": {
+        "mean_rmsf_A": 0.7703,
+        "n370_loop_rmsf_A": 0.9828,
+        "l444_dom2_rmsf_A": 0.8196
+      },
+      "L444P_apo": {
+        "mean_rmsf_A": 0.8437,
+        "n370_loop_rmsf_A": 0.7471,
+        "l444_dom2_rmsf_A": 1.2294
+      },
+      "L444P_cat_bound": {
+        "mean_rmsf_A": 0.8393,
+        "n370_loop_rmsf_A": 0.7242,
+        "l444_dom2_rmsf_A": 1.2294
+      },
+      "L444P_allo_bridged": {
+        "mean_rmsf_A": 0.8389,
+        "n370_loop_rmsf_A": 0.734,
+        "l444_dom2_rmsf_A": 1.215
+      }
+    },
+    "kappa_cat_n370s": 0.1088,
+    "kappa_cat_l444p": 0.08,
+    "kappa_allo_n370s": 0.08,
+    "kappa_allo_l444p": 0.08
+  },
+  "device": "cpu",
+  "completed_utc": "2026-12-15T12:07:26Z",
+  "output_sha256": "a8921579e0141dcaf2c32484f7864e25d9a474e0a859636361a453558049ae92",
+  "error": null
+}

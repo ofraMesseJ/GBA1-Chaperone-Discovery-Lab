@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        239041
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 239041,
+          "SMILES": "C#CCN",
+          "ConnectivitySMILES": "C#CCN",
+          "InChIKey": "JKANAVGODYYCQF-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

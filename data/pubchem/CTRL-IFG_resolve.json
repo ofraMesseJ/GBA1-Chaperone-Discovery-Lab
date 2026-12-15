@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        447607
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 447607,
+          "SMILES": "C1[C@@H]([C@H]([C@@H](CN1)O)O)CO",
+          "ConnectivitySMILES": "C1C(C(C(CN1)O)O)CO",
+          "InChIKey": "QPYJXFZUIJOGNX-HSUXUTPPSA-N"
+        }
+      ]
+    }
+  }
+}

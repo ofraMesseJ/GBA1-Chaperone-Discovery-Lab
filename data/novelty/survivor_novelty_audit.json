@@ -1,0 +1,10 @@
+{
+  "lead_candidate_id": "CAND-30",
+  "inchikey": "BDOPPUZXUPUUKH-UHFFFAOYSA-N",
+  "pubchem_exact_cids": [],
+  "chembl_exact_ids": [],
+  "europepmc_exact_hits": 0,
+  "max_ecfp4_tanimoto": 0.2763,
+  "nearest_known_ligand": "CHEMBL1336839",
+  "novelty_verified": true
+}

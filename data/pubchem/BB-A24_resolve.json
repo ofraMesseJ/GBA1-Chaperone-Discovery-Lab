@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        76947
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 76947,
+          "SMILES": "CC1=CC(=NO1)C(=O)O",
+          "ConnectivitySMILES": "CC1=CC(=NO1)C(=O)O",
+          "InChIKey": "BNMPIJWVMVNSRD-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

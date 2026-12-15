@@ -1,0 +1,28 @@
+{
+  "mon_id": "MON-11",
+  "novelty_audit": {
+    "lead_candidate_id": "CAND-30",
+    "inchikey": "BDOPPUZXUPUUKH-UHFFFAOYSA-N",
+    "pubchem_exact_cids": [],
+    "chembl_exact_ids": [],
+    "europepmc_exact_hits": 0,
+    "max_ecfp4_tanimoto": 0.2763,
+    "nearest_known_ligand": "CHEMBL1336839",
+    "novelty_verified": true
+  },
+  "cofolding_specifications": {
+    "mature_gba1_length_aa": 497,
+    "variants": [
+      "WT",
+      "N370S",
+      "L444P"
+    ],
+    "af3_dialect": "alphafold3"
+  },
+  "echo_384well_protocol": {
+    "total_wells": 384,
+    "uniform_dmso_pct": 0.1,
+    "droplet_quantum_nL": 2.5,
+    "simulated_z_prime": 0.812
+  }
+}

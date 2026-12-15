@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        22770
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 22770,
+          "SMILES": "COC1=C(C=C(C=C1)N)OC",
+          "ConnectivitySMILES": "COC1=C(C=C(C=C1)N)OC",
+          "InChIKey": "LGDHZCLREKIGKJ-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

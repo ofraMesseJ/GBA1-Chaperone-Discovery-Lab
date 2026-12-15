@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        8018
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 8018,
+          "SMILES": "COCCN",
+          "ConnectivitySMILES": "COCCN",
+          "InChIKey": "ASUDFOJKTJLAIK-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

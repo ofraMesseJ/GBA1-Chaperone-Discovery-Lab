@@ -1,0 +1,363 @@
+{
+  "page_meta": {
+    "limit": 5,
+    "next": null,
+    "offset": 0,
+    "previous": null,
+    "total_count": 1
+  },
+  "targets": [
+    {
+      "cross_references": [],
+      "organism": "Homo sapiens",
+      "pref_name": "Cytosolic beta-glucosidase",
+      "species_group_flag": false,
+      "target_chembl_id": "CHEMBL3865",
+      "target_components": [
+        {
+          "accession": "Q9H227",
+          "component_description": "Cytosolic beta-glucosidase",
+          "component_id": 2183,
+          "component_type": "PROTEIN",
+          "relationship": "SINGLE PROTEIN",
+          "target_component_synonyms": [
+            {
+              "component_synonym": "3.2.1.21",
+              "syn_type": "EC_NUMBER"
+            },
+            {
+              "component_synonym": "3.2.1.45",
+              "syn_type": "EC_NUMBER"
+            },
+            {
+              "component_synonym": "3.2.1.46",
+              "syn_type": "EC_NUMBER"
+            },
+            {
+              "component_synonym": "CBG",
+              "syn_type": "GENE_SYMBOL_OTHER"
+            },
+            {
+              "component_synonym": "CBGL1",
+              "syn_type": "GENE_SYMBOL_OTHER"
+            },
+            {
+              "component_synonym": "Cytosolic beta-glucosidase",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "Cytosolic beta-glucosidase-like protein 1",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "Cytosolic galactosylceramidase",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "Cytosolic GCase",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "Cytosolic glucosylceramidase",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "Cytosolic glycosylceramidase",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "GBA3",
+              "syn_type": "GENE_SYMBOL"
+            },
+            {
+              "component_synonym": "Glucosidase beta acid 3",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "Glucosylceramidase beta 3",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "Klotho-related protein",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "KLrP",
+              "syn_type": "UNIPROT"
+            }
+          ],
+          "target_component_xrefs": [
+            {
+              "xref_id": "Q9H227",
+              "xref_name": null,
+              "xref_src_db": "AlphaFoldDB"
+            },
+            {
+              "xref_id": "GO:0005737",
+              "xref_name": "cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005829",
+              "xref_name": "cytosol",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0016020",
+              "xref_name": "membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:1902494",
+              "xref_name": "catalytic complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0004336",
+              "xref_name": "galactosylceramidase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0004348",
+              "xref_name": "glucosylceramidase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0004553",
+              "xref_name": "hydrolase activity, hydrolyzing O-glycosyl compounds",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0004565",
+              "xref_name": "beta-galactosidase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005515",
+              "xref_name": "protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0008422",
+              "xref_name": "beta-glucosidase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0016798",
+              "xref_name": "hydrolase activity, acting on glycosyl bonds",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0017042",
+              "xref_name": "glycosylceramidase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005975",
+              "xref_name": "carbohydrate metabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0006629",
+              "xref_name": "lipid metabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0006680",
+              "xref_name": "glucosylceramide catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0006683",
+              "xref_name": "galactosylceramide catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0009313",
+              "xref_name": "oligosaccharide catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0016139",
+              "xref_name": "glycoside catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0046477",
+              "xref_name": "glycosylceramide catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0046479",
+              "xref_name": "glycosphingolipid catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0050821",
+              "xref_name": "protein stabilization",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1901805",
+              "xref_name": "beta-glucoside catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1903017",
+              "xref_name": "positive regulation of exo-alpha-sialidase activity",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "HGNC:19069",
+              "xref_name": "GBA3",
+              "xref_src_db": "HGNC"
+            },
+            {
+              "xref_id": "Q9H227",
+              "xref_name": null,
+              "xref_src_db": "IntAct"
+            },
+            {
+              "xref_id": "IPR001360",
+              "xref_name": "Glyco_hydro_1",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR017853",
+              "xref_name": "GH",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR033132",
+              "xref_name": "GH_1_N_CS",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "PTHR10353",
+              "xref_name": "GLYCOSYL HYDROLASE",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "PTHR10353:SF291",
+              "xref_name": "CYTOSOLIC BETA-GLUCOSIDASE",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "2E9L",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "2E9M",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "2JFE",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "2ZOX",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3VKK",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "2E9L",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "2E9M",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "2JFE",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "2ZOX",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3VKK",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "PF00232",
+              "xref_name": "Glyco_hydro_1",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PA134861643",
+              "xref_name": "glucosylceramidase beta 3 (gene/pseudogene)",
+              "xref_src_db": "PharmGKB"
+            },
+            {
+              "xref_id": "Q9H227",
+              "xref_name": null,
+              "xref_src_db": "Pharos"
+            },
+            {
+              "xref_id": "R-HSA-9840310",
+              "xref_name": "Glycosphingolipid catabolism",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "Q32LY7",
+              "xref_name": "Cytosolic beta-glucosidase",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q3MIH4",
+              "xref_name": "Cytosolic beta-glucosidase",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q53GG8",
+              "xref_name": "Cytosolic beta-glucosidase",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q6NSF4",
+              "xref_name": "Cytosolic beta-glucosidase",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q8NHT8",
+              "xref_name": "Cytosolic beta-glucosidase",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q9H227",
+              "xref_name": "Cytosolic beta-glucosidase",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q9H3T4",
+              "xref_name": "Cytosolic beta-glucosidase",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q9H4C6",
+              "xref_name": "Cytosolic beta-glucosidase",
+              "xref_src_db": "UniProt"
+            }
+          ]
+        }
+      ],
+      "target_type": "SINGLE PROTEIN",
+      "tax_id": 9606
+    }
+  ],
+  "_license_notice": "Data from the ChEMBL Database. Please review the licensing terms at https://www.ebi.ac.uk/chembl/"
+}

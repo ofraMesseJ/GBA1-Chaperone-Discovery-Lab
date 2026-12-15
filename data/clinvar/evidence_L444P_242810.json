@@ -1,0 +1,305 @@
+{
+  "variant_id": "242810",
+  "allele_info": {
+    "chromosome": "1",
+    "position_start": "155234452",
+    "position_stop": "155244627",
+    "reference_allele": null,
+    "alternate_allele": null,
+    "cytogenetic_band": "1q22",
+    "dbsnp_rsid": "rs367968666"
+  },
+  "conditions": [
+    {
+      "name": "Gaucher disease type I",
+      "medgen_cui": "C1961835",
+      "omim_id": "230800",
+      "orphanet_id": "77259",
+      "hpo_terms": []
+    },
+    {
+      "name": "Gaucher disease type II",
+      "medgen_cui": "C0268250",
+      "omim_id": "230900",
+      "orphanet_id": "77260",
+      "hpo_terms": []
+    },
+    {
+      "name": "Gaucher disease type III",
+      "medgen_cui": "C0268251",
+      "omim_id": "231000",
+      "orphanet_id": "77261",
+      "hpo_terms": []
+    },
+    {
+      "name": "Gaucher disease-ophthalmoplegia-cardiovascular calcification syndrome",
+      "medgen_cui": "C1856476",
+      "omim_id": "231005",
+      "orphanet_id": "2072",
+      "hpo_terms": []
+    },
+    {
+      "name": "Adult Gaucher disease",
+      "medgen_cui": "C0017205",
+      "omim_id": null,
+      "orphanet_id": "355",
+      "hpo_terms": []
+    },
+    {
+      "name": "not specified",
+      "medgen_cui": "CN169374",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Idiopathic Parkinsonism",
+      "medgen_cui": "C0030567",
+      "omim_id": "PS168600",
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Perinatal lethal Gaucher disease",
+      "medgen_cui": "C1842704",
+      "omim_id": "608013",
+      "orphanet_id": "85212",
+      "hpo_terms": []
+    },
+    {
+      "name": "GBA1-related disorder",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "not provided",
+      "medgen_cui": "C3661900",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Unknown",
+      "medgen_cui": null,
+      "omim_id": "230800",
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Gaucher disease",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Not Provided",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Not provided",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "GBA1-related condition",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    }
+  ],
+  "functional_consequences": [],
+  "structural_variant_details": null,
+  "citation_references": [
+    "10649495",
+    "15605411",
+    "15690354",
+    "16830265",
+    "18429048",
+    "19167250",
+    "19383421",
+    "19459886",
+    "20301446",
+    "21745757",
+    "22812582",
+    "23426826",
+    "25435509",
+    "26847548",
+    "27094865",
+    "31026225",
+    "32547927",
+    "33473340",
+    "35845720",
+    "36609826",
+    "37009750",
+    "38153678",
+    "38881158",
+    "39034353",
+    "40848607",
+    "7475546"
+  ],
+  "submissions": [
+    {
+      "submitter_name": "Mayo Clinic Laboratories, Mayo Clinic",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2017-05-10"
+    },
+    {
+      "submitter_name": "Baylor Genetics",
+      "classification": "Likely pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Centre for Mendelian Genomics, University Medical Centre Ljubljana",
+      "classification": "Pathogenic",
+      "curator_notes": "This variant was classified as: Pathogenic. The following ACMG criteria were applied in classifying this variant: PS1,PM3,PS3,PP5.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2016-01-01"
+    },
+    {
+      "submitter_name": "Broad Center for Mendelian Genomics, Broad Institute of MIT and Harvard",
+      "classification": "Uncertain significance",
+      "curator_notes": "The p.His294Gln variant in GBA has been reported in at least 34 individuals with Gaucher disease (PMID: 19459886, 18429048, 25435509, 26847548) and has been identified in 0.058% (6/10370) of Ashkenazi Jewish chromosomes by the Genome Aggregation Database (gnomAD, http://gnomad.broadinstitute.org; dbSNP rs367968666). Although this variant has been seen in the general population, its frequency is low enough to be consistent with a recessive carrier frequency. This variant has also been reported in ClinVar (VariationID: 242810) as a VUS by Integrated Genetics and Praxis fuer Humangenetik Tuebingen and as pathogenic by Mayo Clinic Genetic Testing Laboratories. Computational prediction tools do not provide strong support for or against an impact to the protein. The His at position 294 is not highly conserved in mammals and evolutionary distant species, and 16 species (Chinese hamster, the golden hamster, and most birds) carry a Gln, raising the possibility that this change at this position may be tolerated. This variant was found exclusively in cis with another pathogenic variant, suggesting that it may not cause disease independently (PMID: 19459886, 18429048, 25435509, 26847548; Variation ID: 4293). In vitro functional studies provide some evidence that the p.His294Gln variant may not independently impact protein function. Additionally, this variant is shown to further decrease the residual activity of the p.Asp448His variant when the variants are on the same allele, suggesting that the variant may increase disease severity when in cis with the pathogenic p.Asp448His variant (PMID: 18429048). However, these types of assays may not accurately represent biological function. In summary, while the clinical significance of the p.His294Gln variant is uncertain, these data suggest that it is more likely to be benign but is expected to increase disease severity as part of the complex allele [p.Asp448His;p.His294Glln]. ACMG/AMP Criteria applied: BS3, BP2, PM2 (Richards 2015).",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2020-01-14"
+    },
+    {
+      "submitter_name": "Baylor Genetics",
+      "classification": "Uncertain significance",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Eurofins Ntd Llc (ga)",
+      "classification": "other",
+      "curator_notes": null,
+      "assertion_criteria": "EGL ClinVar v180209 classification definitions",
+      "date_last_evaluated": "2018-05-04"
+    },
+    {
+      "submitter_name": "Genome-Nilou Lab",
+      "classification": "Likely pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2021-06-10"
+    },
+    {
+      "submitter_name": "Women's Health and Genetics/Laboratory Corporation of America, LabCorp",
+      "classification": "Uncertain significance",
+      "curator_notes": "Variant summary: GBA1 c.882T>G (p.His294Gln) results in a non-conservative amino acid change located in the Glycosyl hydrolase family 30, TIM-barrel domain (IPR033453) of the encoded protein sequence. The variant was absent in 1613960 control chromosomes. The available data on variant occurrences in the general population are insufficient to allow any conclusion about variant significance. c.882T>G (also known as H255Q) is commonly reported in patients with Gaucher disease as a part of complex allele (examples: Miocic_2005, Santamaria_2008, Kumar_2013, Kumar_2013, Gragnaniello_2023). A few instances of H294Q variant in isolation has been reported in Parkinsons disease patients (Kalinderi_2009, Benitez_2016, Ridova_2022, Palomba_ 2023, Szlepak_2024, Sorrentino_2024, Gagliardi_2025, Bonato_2025). In the expression studies, constructs bearing the H294Q in isolation retained a significant residual enzymatic activity (~ 56.4% and ~76% of the wild type value) (Santamaria_2008, Snchez-Oll_2009). The same studies reported that D448H mutant severely reduces the enzymatic activity. Thus D448H could be the driver mutation in the complex allele. Further, one of those studies showed that the double mutant p.[D448H;H294Q] causes more pronounced functional impairment than p.D448H mutant alone (Santamaria_2008), suggesting that the H294Q could be a modifier of D488H variant which is consistent with clinical findings. The following publications have been ascertained in the context of this evaluation (PMID: 27094865, 37009750, 19383421, 22812582, 15605411, 21745757, 36609826, 35845720, 19167250, 18429048, 10649495, 40848607, 39034353, 38153678, 38881158). ClinVar contains an entry for this variant (Variation ID: 242810). Based on the evidence outlined above, the variant was classified as uncertain significance.",
+      "assertion_criteria": "LabCorp Variant Classification Summary - May 2015",
+      "date_last_evaluated": "2026-06-17"
+    },
+    {
+      "submitter_name": "CeGaT Center for Human Genetics Tuebingen",
+      "classification": "Pathogenic",
+      "curator_notes": "GBA1: PM3:Very Strong, PM2",
+      "assertion_criteria": "CeGaT Center For Human Genetics Tuebingen Variant Classification Criteria Version 2",
+      "date_last_evaluated": "2026-09-01"
+    },
+    {
+      "submitter_name": "Natera, Inc.",
+      "classification": "Uncertain significance",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2018-05-09"
+    },
+    {
+      "submitter_name": "Mendelics",
+      "classification": "Uncertain significance",
+      "curator_notes": null,
+      "assertion_criteria": "Mendelics Assertion Criteria 2019",
+      "date_last_evaluated": "2022-05-04"
+    },
+    {
+      "submitter_name": "GeneReviews",
+      "classification": "not provided",
+      "curator_notes": null,
+      "assertion_criteria": "no classification provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "GeneDx",
+      "classification": "Uncertain significance",
+      "curator_notes": "It is unknown if the H294Q variant is disease causing in the absence of the D448H variant; In silico analysis, which includes protein predictors and evolutionary conservation, supports that this variant does not alter protein structure/function; Previously reported as H255Q using alternative nomenclature; This variant is associated with the following publications: (PMID: 15605411, 25933391, 29980418, 27094865, 32591474, 15690354, 27717005, 21745757, 19459886, 28727984, 18429048, 29699937, 31160058, 29887346, 32623306, 32702516, 32605119, 32618053, 34426522, 32658388, 33473340, 10649495)",
+      "assertion_criteria": "GeneDx Variant Classification Process June 2021",
+      "date_last_evaluated": "2022-08-03"
+    },
+    {
+      "submitter_name": "Laboratory of Medical Genetics, National & Kapodistrian University of Athens",
+      "classification": "Pathogenic",
+      "curator_notes": "PS1, PM1, PM2, PP2, PP5",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2022-09-28"
+    },
+    {
+      "submitter_name": "Genomic Medicine Center of Excellence, King Faisal Specialist Hospital and Research Centre",
+      "classification": "Likely benign",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-03-25"
+    },
+    {
+      "submitter_name": "Ambry Genetics",
+      "classification": "Uncertain significance",
+      "curator_notes": "The c.882T>G (p.H294Q) alteration is located in exon 8 (coding exon 7) of the GBA gene. This alteration results from a T to G substitution at nucleotide position 882, causing the histidine (H) at amino acid position 294 to be replaced by a glutamine (Q). Based on insufficient or conflicting evidence, the clinical significance of this alteration remains unclear.",
+      "assertion_criteria": "Ambry Variant Classification Scheme 2023",
+      "date_last_evaluated": "2022-04-18"
+    },
+    {
+      "submitter_name": "Revvity Omics, Revvity",
+      "classification": "Uncertain significance",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2020-11-23"
+    },
+    {
+      "submitter_name": "Medical Genetics, Faculty of Medicine, Dokuz Eyl\u00fcl University",
+      "classification": "Uncertain risk allele",
+      "curator_notes": "The GBA1 p.His294Gln variant, previously referred to as H255Q, has been described mainly as part of the D448H-H294Q double-mutant allele, a non-pseudogene complex allele reported in Gaucher disease. H294Q alone is not generally considered sufficient to cause Gaucher disease, but experimental studies suggest that it may enhance the deleterious effect of D448H when present in cis. The D448H-H294Q allele has been reported predominantly in Balkan and Adriatic-region populations and has also been detected in patients with Parkinson\u2019s disease in several cohorts. In the present study, H294Q was observed together with D448H in a Turkish patient with Parkinson\u2019s disease; however, the allelic phase was not determined. The patient had onset at 46 years, initial tremor, tremor-dominant motor subtype, hyposmia, depression, cognitive impairment, and positive family history. Overall, the clinical significance of H294Q alone in Parkinson\u2019s disease remains uncertain, whereas its relevance may depend on co-occurrence with D448H as part of a complex allele.",
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2026-06-03"
+    },
+    {
+      "submitter_name": "3billion",
+      "classification": "Likely pathogenic",
+      "curator_notes": "The variant is observed at an extremely low frequency in the gnomAD v4.1.0 dataset (total allele frequency: 0.018%). Predicted Consequence/Location: Missense variant In silico tool predictions suggest damaging effect of the variant on gene or gene product [REVEL: 0.61 (>=0.6, sensitivity 0.68 and specificity 0.92); 3Cnet: 0.99 (> 0.75, sensitivity 0.96 and precision 0.92)]. The same nucleotide change resulting in the same amino acid change has been previously reported as pathogenic/likely pathogenic with strong evidence (ClinVar ID: VCV000242810 /PMID: 10649495). Therefore, this variant is classified as Likely pathogenic according to the recommendation of ACMG/AMP guideline.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2025-11-30"
+    },
+    {
+      "submitter_name": "Blueprint Genetics",
+      "classification": "Uncertain significance",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-11-12"
+    },
+    {
+      "submitter_name": "PreventionGenetics, part of Exact Sciences",
+      "classification": "Uncertain significance",
+      "curator_notes": "The GBA1 c.882T>G variant is predicted to result in the amino acid substitution p.His294Gln. This variant is commonly reported as part of a non-pseudogene complex allele with c.1342G>C (p.Asp448His, also known as D409H) in cis and another pathogenic variant in trans as causative for Gaucher disease (see for example, Filocamo et al. 2005. PubMed ID: 15690354; Kumar et al. 2013. PubMed ID: 22812582; Cullifi et al. 2026. PubMed ID: 41536045). The c.882T>G variant was presumably observed as an isolated variant in two individuals with Gaucher disease type 1; one case was reported in trans with the complex recombinant allele frequently described as RecTL or RecC [c.1342G>C; c.1448T>C; c.1448T>C; c1483G>C; c.1497G>C] (Stone et al. 2000. PubMed ID: 10649495) and in other was trans to a different GBA1 variant (Karaca et al. 2012. PubMed ID: 23426826). However, the presence or absence of the c.1342G>C variant was unknown in both reports. To our knowledge, there are no other reports of the c.882T>G in the homozygous or compound heterozygous state, without c.1342G>C in cis, in patients affected with Gaucher disease. The c.882T>G variant by itself in the heterozygous state or in cis with another GBA1 variant has been reported in individuals with Parkinson disease (see for example, Kalinderi et al. 2009. PubMed ID: 19383421; Ra\u010dki et al. 2024. PubMed ID: 38397244; Gagliardi et al. 2025. PubMed ID: 40848607), has been noted to be one of the most common variants in Western Asia or Europe (Koros et al. 2024. PubMed ID: 39766872), and has been noted to segregate with variable presentations of Parkinson disease within families (Szlep\u00e1k et al. 2023. PubMed ID: 38153678; Sorrentino et al. 2024. PubMed ID: 38881158). Functional studies of GBA enzymatic activity in vitro reveal that the complex allele [c.882T>G; c.1342G>C] is more severely impaired than either c.882T>G or c.1342G>C in isolation, and that c.1342G>C by itself is more severely impaired than c.882T>G (Santamaria et al. 2008. PubMed ID: 18429048), which is consistent with clinical findings. This variant is reported in 0.058% of alleles in individuals of Ashkenazi Jewish descent in gnomAD and has conflicting classifications ranging from likely benign to pathogenic in ClinVar (Variation ID: 242810). While the non-pseudogene complex allele [c.882T>G; c.1342G>C] is pathogenic, the clinical significance of the c.882T>G variant in isolation is uncertain at this time due to insufficient functional and genetic evidence.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2026-08-21"
+    },
+    {
+      "submitter_name": "Kariminejad - Najmabadi Pathology & Genetics Center",
+      "classification": "Likely Pathogenic",
+      "curator_notes": "This variant was identified through clinical carrier screening in an individual without a reported clinical phenotype associated with the condition.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    }
+  ]
+}

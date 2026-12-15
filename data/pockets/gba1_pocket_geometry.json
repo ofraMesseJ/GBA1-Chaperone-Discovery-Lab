@@ -1,0 +1,47 @@
+{
+  "catalytic_pdb": "2NSX",
+  "catalytic_chain": "B",
+  "allosteric_pdb": "2NT1",
+  "allosteric_chain": "A",
+  "catalytic_residues_mature": [
+    127,
+    179,
+    234,
+    235,
+    313,
+    340,
+    381,
+    396
+  ],
+  "allosteric_residues_mature": [
+    316,
+    317,
+    359,
+    370,
+    402,
+    444,
+    467,
+    487
+  ],
+  "catalytic_centroid_A": [
+    10.686,
+    -10.134,
+    40.231
+  ],
+  "allosteric_centroid_A": [
+    -4.369,
+    0.914,
+    56.453
+  ],
+  "inter_pocket_distance_A": 19.636,
+  "n370_ca_2nt1_A": [
+    -9.883,
+    9.212,
+    50.665
+  ],
+  "l444_ca_2nt1_A": [
+    -0.922,
+    8.615,
+    62.992
+  ]
+}
